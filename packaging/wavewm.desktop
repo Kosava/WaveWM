@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=WaveWM
+Comment=Lightweight X11 window manager written in Rust
+Comment[sr@latin]=Lagan X11 menadžer prozora napisan u Rustu
+Comment[sr]=Лаган X11 менаџер прозора написан у Rustu
+Exec=wavewm-session
+TryExec=wavewm-session
+Type=Application
+DesktopNames=WaveWM

@@ -1,0 +1,37 @@
+/target/
+/build/
+*.pkg.tar.*
+# makepkg radni folderi (samo u korijenu — crates/*/src su izvorni kod!)
+/pkg/
+/src/
+
+# Python
+__pycache__/
+*.pyc
+# editori
+*.swp
+*~
+.idea/
+.vscode/
+# makepkg u packaging/aur/* (izvorni tarball, git klon, radni folderi)
+/packaging/aur/*/src/
+/packaging/aur/*/pkg/
+/packaging/aur/*/*.tar.gz
+/packaging/aur/wavewm-git/wavewm/
+
+# lokalno: logovi, tajne, alati za razvoj (da se nikad slučajno ne commituju)
+*.log
+.env
+.env.*
+*.pem
+*.key
+compile_commands.json
+.cache/
+.clangd
+CMakeUserPresets.json
+*.orig
+*.rej
+.directory
+.DS_Store
+/.claude/
+/aur-*/

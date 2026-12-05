@@ -1,0 +1,10 @@
+# Čita verziju iz [workspace.package] u korenskom Cargo.toml (jedini izvor verzije).
+# Korišćenje (pre project()):  include(${CMAKE_CURRENT_SOURCE_DIR}/../cmake/wavewm_version.cmake)
+file(READ "${CMAKE_CURRENT_LIST_DIR}/../Cargo.toml" _wavewm_cargo)
+string(REGEX MATCH "\\[workspace\\.package\\][^\\[]*version[ \t]*=[ \t]*\"([0-9]+\\.[0-9]+\\.[0-9]+)(-[0-9A-Za-z.]+)?\"" _m "${_wavewm_cargo}")
+if(NOT CMAKE_MATCH_1)
+    message(FATAL_ERROR "Ne mogu da pročitam verziju iz ${CMAKE_CURRENT_LIST_DIR}/../Cargo.toml ([workspace.package] version)")
+endif()
+set(WAVEWM_VERSION "${CMAKE_MATCH_1}")                       # brojčani deo za project(VERSION …)
+set(WAVEWM_VERSION_FULL "${CMAKE_MATCH_1}${CMAKE_MATCH_2}")   # ceo, npr. 0.3.0 ili 0.4.0-beta.1 (--version, postavke)
+set_property(DIRECTORY APPEND PROPERTY CMAKE_CONFIGURE_DEPENDS "${CMAKE_CURRENT_LIST_DIR}/../Cargo.toml")

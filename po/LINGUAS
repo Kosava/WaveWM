@@ -1,0 +1,11 @@
+# Jezici koje WaveWM ima (gettext LINGUAS). Engleski je izvorni i nema katalog.
+# Novi jezik: po/<kod>.po (od wavewm.pot) + red ovde. Sve ostalo (Rust, Qt, postavke) se pravi iz ovog spiska.
+de
+es
+fr
+pl
+pt_BR
+ru
+sr@latin
+sr
+uk

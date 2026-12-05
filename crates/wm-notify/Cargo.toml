@@ -1,0 +1,25 @@
+[package]
+name    = "wm-notify"
+version.workspace = true
+license.workspace = true
+edition.workspace = true
+
+# wavewm-notify: obavještenja (org.freedesktop.Notifications) u stilu teme, gore desno ispod panela
+[[bin]]
+name = "wavewm-notify"
+path = "src/main.rs"
+
+[dependencies]
+wm-i18n     = { path = "../wm-i18n" }
+x11rb      = { workspace = true, features = ["randr"] }
+log        = { workspace = true }
+env_logger = { workspace = true }
+anyhow     = { workspace = true }
+wm-ui      = { path = "../wm-ui" }
+wm-theme   = { path = "../wm-theme" }
+wm-config  = { path = "../wm-config" }
+cairo-rs   = { version = "0.20", features = ["png"] }
+pango      = "0.20"
+pangocairo = "0.20"
+zbus       = { version = "5", default-features = false, features = ["blocking-api", "async-io"] }
+libc       = "0.2"

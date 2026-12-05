@@ -1,0 +1,53 @@
+#!/bin/sh
+# wavewm-set-default-language — set WaveWM's system-wide default language.
+#
+#   wavewm-set-default-language de_DE.UTF-8         # explicit locale or code (see: wavewm --language-code)
+#   wavewm-set-default-language                     # derive it from LANG in /etc/locale.conf
+#
+# Writes the top-level `language` key of /etc/xdg/wavewm/appearance.toml. Users who never picked a
+# language (Settings → System → Language = Automatic) get this one; a user's own choice always wins.
+# Meant for installers (Calamares shellprocess, archinstall hooks) and distribution images.
+set -eu
+
+ROOT="${WAVEWM_ROOT:-}"            # optional target root (e.g. /tmp/calamares-root) when not chrooted
+FILE="$ROOT/etc/xdg/wavewm/appearance.toml"
+
+tag="${1:-}"
+if [ -z "$tag" ] && [ -r "$ROOT/etc/locale.conf" ]; then
+    tag=$(sed -n 's/^LANG=//p' "$ROOT/etc/locale.conf" | tr -d '"' | head -n 1)
+fi
+
+# Oznaku jezika određuje sam WaveWM (ista pravila i isti spisak jezika kao pri pokretanju, po/LINGUAS);
+# ako wavewm nije u PATH-u (npr. van chroot-a), radi se samo osnovno mapiranje.
+case "$tag" in
+    auto)                   value=auto ;;
+    C|C.*|POSIX|"")         value=en ;;
+    *)
+        if command -v "${WAVEWM_BIN:-wavewm}" >/dev/null 2>&1; then
+            value=$("${WAVEWM_BIN:-wavewm}" --language-code "$tag") || value=auto   # nije prevedeno: prati locale
+        else
+            case "$tag" in
+                sr@latin|sr_*@latin*|sh|sh_*) value=sr@latin ;;
+                sr|sr_*)                      value=sr ;;
+                en|en_*)                      value=en ;;
+                *)                            value=auto ;;
+            esac
+        fi ;;
+esac
+
+# u fajl (i u sed izraz) ide samo kod jezika: slova, „_“ i „@“
+case "$value" in
+    *[!A-Za-z_@]*|"") value=auto ;;
+esac
+
+mkdir -p "$(dirname "$FILE")"
+if [ -f "$FILE" ] && grep -q '^[[:space:]]*language[[:space:]]*=' "$FILE"; then
+    sed -i "s/^[[:space:]]*language[[:space:]]*=.*/language = \"$value\"/" "$FILE"
+else
+    # top-level keys must come before the first [section]
+    tmp=$(mktemp)
+    { echo "language = \"$value\""; [ -f "$FILE" ] && cat "$FILE"; } > "$tmp"
+    mv "$tmp" "$FILE"
+fi
+chmod 644 "$FILE"
+echo "WaveWM default language: $value ($FILE)"

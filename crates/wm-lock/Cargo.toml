@@ -1,0 +1,22 @@
+[package]
+name    = "wm-lock"
+version.workspace = true
+license.workspace = true
+edition.workspace = true
+
+# wavewm-lock: zaključavanje ekrana (Win+L) u stilu teme — zamućena pozadina, sat, lozinka preko PAM-a
+[[bin]]
+name = "wavewm-lock"
+path = "src/main.rs"
+
+[dependencies]
+wm-i18n     = { path = "../wm-i18n" }
+x11rb      = { workspace = true, features = ["randr", "render"] }
+log        = { workspace = true }
+env_logger = { workspace = true }
+anyhow     = { workspace = true }
+wm-ui      = { path = "../wm-ui" }
+wm-theme   = { path = "../wm-theme" }
+wm-config  = { path = "../wm-config" }
+cairo-rs   = { version = "0.20", features = ["png"] }
+libc       = "0.2"

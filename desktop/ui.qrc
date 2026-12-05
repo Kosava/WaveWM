@@ -1,0 +1,7 @@
+<RCC>
+    <qresource prefix="/ui">
+        <file alias="Desktop.qml">qml/Desktop.qml</file>
+        <file alias="Menu.qml">qml/Menu.qml</file>
+        <file alias="Polkit.qml">qml/Polkit.qml</file>
+    </qresource>
+</RCC>

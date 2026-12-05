@@ -1,0 +1,5 @@
+#
+# PAM za wavewm-lock (zaključavanje ekrana, Win+L). Kao i i3lock/swaylock koristi
+# podešavanja prijave (/etc/pam.d/login → system-local-login → system-auth).
+#
+auth include login

@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=WaveWM Settings
+Name[sr@latin]=WaveWM postavke
+Name[sr]=WaveWM поставке
+Comment=Themes, wallpaper, fonts, keyboard, mouse, widgets and more for WaveWM
+Comment[sr@latin]=Teme, pozadina, fontovi, tastatura, miš, widgeti i ostalo za WaveWM
+Comment[sr]=Теме, позадина, фонтови, тастатура, миш, виџети и остало за WaveWM
+Exec=wavewm-settings
+Icon=wavewm
+Categories=Settings;DesktopSettings;Qt;
+Keywords=wallpaper;theme;font;mouse;keyboard;shortcuts;language;wavewm;pozadina;tema;prečice;jezik;

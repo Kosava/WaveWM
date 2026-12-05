@@ -1,0 +1,33 @@
+[package]
+name    = "wm-core"
+version.workspace = true
+license.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "wavewm"
+path = "src/main.rs"
+
+[dependencies]
+wm-i18n     = { path = "../wm-i18n" }
+x11rb       = { workspace = true, features = ["cursor", "resource_manager", "render", "randr", "composite", "dpms", "screensaver"] }
+log         = { workspace = true }
+env_logger  = { workspace = true }
+anyhow      = { workspace = true }
+thiserror   = { workspace = true }
+wm-theme    = { path = "../wm-theme" }
+wm-config   = { path = "../wm-config" }
+wm-titlebar = { path = "../wm-titlebar" }
+wm-ui       = { path = "../wm-ui" }
+signal-hook = "0.4.6"
+cairo-rs    = { version = "0.20", features = ["png"] }
+pango       = "0.20"
+pangocairo  = "0.20"
+# SVG ikone (Papirus, Adwaita…) za runner i Alt+Tab; čisti Rust, bez librsvg
+resvg       = { version = "0.45", default-features = false }
+libc        = "0.2"
+# pozadina bez feh-a: JPEG, PNG, WebP, BMP (čisti Rust)
+image       = { version = "0.25", default-features = false, features = ["jpeg", "png", "webp", "bmp"] }
+serde       = { workspace = true }
+serde_json  = { workspace = true }
+toml        = { workspace = true }

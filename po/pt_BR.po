@@ -1,0 +1,3824 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: WaveWM\n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Language-Name: Português (Brasil)\n"
+
+#: settings/qml/Main.qml:23
+msgid "WaveWM Settings"
+msgstr "Configurações do WaveWM"
+
+#: settings/qml/Main.qml:58
+msgid "never"
+msgstr "nunca"
+
+#: settings/qml/Main.qml:58
+#: settings/qml/Main.qml:59
+#: settings/qml/Main.qml:2338
+#, qt-format
+msgid "%1 min"
+msgstr "%1 min"
+
+#: settings/qml/Main.qml:59
+#, qt-format
+msgid "%1 h"
+msgstr "%1 h"
+
+#: settings/qml/Main.qml:61
+msgid "Off"
+msgstr "Desligado"
+
+#: settings/qml/Main.qml:61
+msgid "Slight (recommended)"
+msgstr "Leve (recomendado)"
+
+#: settings/qml/Main.qml:62
+msgid "Medium"
+msgstr "Médio"
+
+#: settings/qml/Main.qml:62
+msgid "Full (sharp, coarse)"
+msgstr "Completo (nítido, grosseiro)"
+
+#: settings/qml/Main.qml:63
+msgid "Grayscale (OLED, unusual panels)"
+msgstr "Tons de cinza (OLED, telas incomuns)"
+
+#: settings/qml/Main.qml:63
+msgid "RGB (most LCD screens)"
+msgstr "RGB (a maioria das telas LCD)"
+
+#: settings/qml/Main.qml:64
+msgid "BGR"
+msgstr "BGR"
+
+#: settings/qml/Main.qml:64
+msgid "Vertical RGB"
+msgstr "RGB vertical"
+
+#: settings/qml/Main.qml:64
+msgid "Vertical BGR"
+msgstr "BGR vertical"
+
+#: settings/qml/Main.qml:65
+msgid "No filter"
+msgstr "Sem filtro"
+
+#: settings/qml/Main.qml:65
+#: settings/qml/Main.qml:1870
+#: settings/qml/Main.qml:3011
+msgid "Default"
+msgstr "Padrão"
+
+#: settings/qml/Main.qml:65
+msgid "Light"
+msgstr "Leve"
+
+#: settings/qml/Main.qml:66
+msgid "Leave as is"
+msgstr "Não alterar"
+
+#: settings/qml/Main.qml:66
+msgid "qt6ct"
+msgstr "qt6ct"
+
+#: settings/qml/Main.qml:67
+msgid "Kvantum (via qt6ct)"
+msgstr "Kvantum (via qt6ct)"
+
+#: settings/qml/Main.qml:67
+msgid "Follow GTK theme"
+msgstr "Seguir o tema GTK"
+
+#: settings/qml/Main.qml:74
+msgid "Clock and date"
+msgstr "Relógio e data"
+
+#: settings/qml/Main.qml:74
+msgid "A large clock and today's date."
+msgstr "Um relógio grande e a data de hoje."
+
+#: settings/qml/Main.qml:75
+#: settings/qml/Main.qml:136
+#: settings/qml/Main.qml:2027
+msgid "Weather"
+msgstr "Clima"
+
+#: settings/qml/Main.qml:75
+msgid "Current weather and a 3-day forecast; click the widget to refresh."
+msgstr "O tempo atual e a previsão para 3 dias; clique no widget para atualizar."
+
+#: settings/qml/Main.qml:76
+#: settings/qml/Main.qml:137
+#: desktop/src/menuitems.cpp:94
+msgid "System"
+msgstr "Sistema"
+
+#: settings/qml/Main.qml:76
+msgid "Rings for CPU, memory and temperature; updated every 2 s."
+msgstr "Anéis de CPU, memória e temperatura; atualizados a cada 2 s."
+
+#: settings/qml/Main.qml:77
+msgid "Pomodoro"
+msgstr "Pomodoro"
+
+#: settings/qml/Main.qml:77
+msgid "A timer for focused work blocks, with breaks, a notification and a sound."
+msgstr "Um cronômetro para blocos de trabalho focado, com pausas, notificação e som."
+
+#: settings/qml/Main.qml:78
+#: desktop/qml/Desktop.qml:771
+msgid "Countdown"
+msgstr "Contagem regressiva"
+
+#: settings/qml/Main.qml:78
+msgid "Time left until a deadline, a trip or a holiday."
+msgstr "Quanto falta para um prazo, uma viagem ou um feriado."
+
+#: settings/qml/Main.qml:79
+#: desktop/qml/Desktop.qml:1129
+msgid "Note"
+msgstr "Nota"
+
+#: settings/qml/Main.qml:79
+msgid "A sticky note: click and type, it saves itself."
+msgstr "Um bilhete adesivo: clique e digite, ele se salva sozinho."
+
+#: settings/qml/Main.qml:80
+msgid "To-do list"
+msgstr "Lista de tarefas"
+
+#: settings/qml/Main.qml:80
+msgid "A short task list: Enter adds, the circle completes, double-click edits."
+msgstr "Uma lista curta de tarefas: Enter adiciona, o círculo conclui, clique duplo edita."
+
+#: settings/qml/Main.qml:81
+#: desktop/qml/Desktop.qml:811
+msgid "World clock"
+msgstr "Relógio mundial"
+
+#: settings/qml/Main.qml:81
+msgid "The time in other cities, the hour difference and day/night."
+msgstr "A hora em outras cidades, a diferença de fuso e dia/noite."
+
+#: settings/qml/Main.qml:82
+#: desktop/qml/Desktop.qml:875
+msgid "Shifts"
+msgstr "Turnos"
+
+#: settings/qml/Main.qml:82
+msgid "A repeating shift rotation: today, tomorrow and the next 7 days."
+msgstr "Uma escala de turnos que se repete: hoje, amanhã e os próximos 7 dias."
+
+#: settings/qml/Main.qml:83
+msgid "Tea timer"
+msgstr "Cronômetro de chá"
+
+#: settings/qml/Main.qml:83
+msgid "Click a kind of tea; when it's done you get a notification and a sound."
+msgstr "Clique em um tipo de chá; quando estiver pronto, você recebe uma notificação e um som."
+
+#: settings/qml/Main.qml:84
+#: settings/qml/Main.qml:2803
+#: desktop/src/desktopbackend.cpp:902
+msgid "Quote of the day"
+msgstr "Citação do dia"
+
+#: settings/qml/Main.qml:84
+msgid "A new quote or proverb every day (or your own word of the day); click for the next one."
+msgstr "Uma nova citação ou provérbio a cada dia (ou a sua palavra do dia); clique para ver a próxima."
+
+#: settings/qml/Main.qml:118
+msgid "Appearance"
+msgstr "Aparência"
+
+#: settings/qml/Main.qml:119
+#: settings/qml/Main.qml:1024
+msgid "Theme"
+msgstr "Tema"
+
+#: settings/qml/Main.qml:119
+msgid "colors titlebar title bar buttons theme"
+msgstr "cores barra de título botões tema colors titlebar theme"
+
+#: settings/qml/Main.qml:120
+msgid "Wallpaper"
+msgstr "Papel de parede"
+
+#: settings/qml/Main.qml:120
+msgid "image picture slideshow wallpaper background folder monitor"
+msgstr "imagem foto apresentação papel de parede fundo pasta monitor wallpaper"
+
+#: settings/qml/Main.qml:121
+msgid "Fonts"
+msgstr "Fontes"
+
+#: settings/qml/Main.qml:121
+msgid "text font hinting antialiasing dpi"
+msgstr "texto fonte hinting suavização antialiasing dpi font"
+
+#: settings/qml/Main.qml:122
+#: settings/qml/Main.qml:1021
+msgid "Cursor"
+msgstr "Cursor"
+
+#: settings/qml/Main.qml:122
+msgid "pointer mouse size cursor theme"
+msgstr "ponteiro mouse tamanho tema do cursor cursor"
+
+#: settings/qml/Main.qml:123
+msgid "Application style"
+msgstr "Estilo dos aplicativos"
+
+#: settings/qml/Main.qml:123
+msgid "qt gtk qt6ct kvantum icons application style"
+msgstr "qt gtk qt6ct kvantum ícones estilo dos aplicativos"
+
+#: settings/qml/Main.qml:124
+msgid "Windows"
+msgstr "Janelas"
+
+#: settings/qml/Main.qml:125
+msgid "Behavior"
+msgstr "Comportamento"
+
+#: settings/qml/Main.qml:125
+msgid "focus snap tiling title bar border alt tab animations osd"
+msgstr "foco encaixe lado a lado barra de título borda alt tab animações osd snap"
+
+#: settings/qml/Main.qml:126
+#: settings/qml/Main.qml:3019
+msgid "Workspaces"
+msgstr "Áreas de trabalho"
+
+#: settings/qml/Main.qml:126
+msgid "desktops count names workspaces"
+msgstr "áreas quantidade nomes áreas de trabalho desktops workspaces"
+
+#: settings/qml/Main.qml:127
+msgid "Rules"
+msgstr "Regras"
+
+#: settings/qml/Main.qml:127
+msgid "rules application class title always on top"
+msgstr "regras aplicativo classe título sempre no topo rules"
+
+#: settings/qml/Main.qml:128
+msgid "Keyboard & Mouse"
+msgstr "Teclado e mouse"
+
+#: settings/qml/Main.qml:129
+msgid "Keyboard"
+msgstr "Teclado"
+
+#: settings/qml/Main.qml:129
+msgid "layout language cyrillic latin caps lock"
+msgstr "layout idioma cirílico latino caps lock"
+
+#: settings/qml/Main.qml:130
+#: settings/qml/Main.qml:979
+msgid "Mouse & Touchpad"
+msgstr "Mouse e touchpad"
+
+#: settings/qml/Main.qml:130
+msgid "speed scroll left-handed tap touchpad"
+msgstr "velocidade rolagem canhoto toque touchpad"
+
+#: settings/qml/Main.qml:131
+msgid "Shortcuts"
+msgstr "Atalhos"
+
+#: settings/qml/Main.qml:131
+msgid "shortcuts keys combinations win super hotkeys"
+msgstr "atalhos teclas combinações win super hotkeys shortcuts"
+
+#: settings/qml/Main.qml:132
+msgid "Desktop"
+msgstr "Área de trabalho"
+
+#: settings/qml/Main.qml:133
+#: settings/qml/Main.qml:2091
+msgid "Widgets"
+msgstr "Widgets"
+
+#: settings/qml/Main.qml:133
+msgid "widget clock system pomodoro note todo shifts tea quote world clock"
+msgstr "widget relógio sistema pomodoro nota tarefas turnos chá citação relógio mundial"
+
+#: settings/qml/Main.qml:134
+msgid "Icons"
+msgstr "Ícones"
+
+#: settings/qml/Main.qml:134
+msgid "icons desktop files grid"
+msgstr "ícones área de trabalho arquivos grade icons desktop"
+
+#: settings/qml/Main.qml:135
+msgid "Menu"
+msgstr "Menu"
+
+#: settings/qml/Main.qml:135
+msgid "menu right click openbox categories"
+msgstr "menu clique direito openbox categorias"
+
+#: settings/qml/Main.qml:136
+msgid "weather forecast city temperature runner"
+msgstr "clima tempo previsão cidade temperatura lançador runner weather"
+
+#: settings/qml/Main.qml:138
+#: settings/qml/Main.qml:1969
+msgid "Screen"
+msgstr "Tela"
+
+#: settings/qml/Main.qml:138
+msgid "blank lock screensaver screen saver dpms idle"
+msgstr "apagar bloquear proteção de tela dpms inatividade lock screensaver"
+
+#: settings/qml/Main.qml:139
+#: settings/qml/Main.qml:1903
+msgid "Notifications"
+msgstr "Notificações"
+
+#: settings/qml/Main.qml:139
+msgid "notifications do not disturb"
+msgstr "notificações não perturbe notifications"
+
+#: settings/qml/Main.qml:140
+#: desktop/src/menuitems.cpp:23
+msgid "Applications"
+msgstr "Aplicativos"
+
+#: settings/qml/Main.qml:140
+msgid "default terminal browser files polkit password"
+msgstr "padrão terminal navegador arquivos polkit senha default"
+
+#: settings/qml/Main.qml:141
+msgid "Startup"
+msgstr "Inicialização"
+
+#: settings/qml/Main.qml:141
+msgid "autostart login startup programs"
+msgstr "autostart login inicialização programas startup"
+
+#: settings/qml/Main.qml:142
+#: settings/qml/Main.qml:1858
+msgid "Screenshots"
+msgstr "Capturas de tela"
+
+#: settings/qml/Main.qml:142
+msgid "screenshot capture video recording print"
+msgstr "captura de tela gravação vídeo print screenshot"
+
+#: settings/qml/Main.qml:143
+#: settings/qml/Main.qml:3071
+msgid "Language"
+msgstr "Idioma"
+
+#: settings/qml/Main.qml:143
+msgid "language translation english serbian locale"
+msgstr "idioma tradução português inglês locale language"
+
+#: settings/qml/Main.qml:187
+#: settings/qml/Main.qml:968
+#: settings/qml/Main.qml:1430
+msgid "leave"
+msgstr "não alterar"
+
+#: settings/qml/Main.qml:187
+#: desktop/qml/Desktop.qml:1368
+msgid "yes"
+msgstr "sim"
+
+#: settings/qml/Main.qml:187
+#: desktop/qml/Desktop.qml:1368
+msgid "no"
+msgstr "não"
+
+#: settings/qml/Main.qml:190
+#, qt-format
+msgid "class: %1"
+msgstr "classe: %1"
+
+#: settings/qml/Main.qml:191
+#, qt-format
+msgid "title contains: %1"
+msgstr "título contém: %1"
+
+#: settings/qml/Main.qml:193
+#, qt-format
+msgid "workspace %1"
+msgstr "área de trabalho %1"
+
+#: settings/qml/Main.qml:195
+msgid "always on top"
+msgstr "sempre no topo"
+
+#: settings/qml/Main.qml:195
+msgid "never on top"
+msgstr "nunca no topo"
+
+#: settings/qml/Main.qml:196
+msgid "on all workspaces"
+msgstr "em todas as áreas de trabalho"
+
+#: settings/qml/Main.qml:196
+msgid "on one workspace only"
+msgstr "em só uma área de trabalho"
+
+#: settings/qml/Main.qml:197
+msgid "with title bar"
+msgstr "com barra de título"
+
+#: settings/qml/Main.qml:197
+msgid "without title bar"
+msgstr "sem barra de título"
+
+#: settings/qml/Main.qml:198
+msgid "maximized"
+msgstr "maximizada"
+
+#: settings/qml/Main.qml:198
+msgid "not maximized"
+msgstr "não maximizada"
+
+#: settings/qml/Main.qml:199
+msgid "hidden from the panel"
+msgstr "oculta no painel"
+
+#: settings/qml/Main.qml:199
+msgid "shown in the panel"
+msgstr "visível no painel"
+
+#: settings/qml/Main.qml:200
+msgid "nothing changes"
+msgstr "nada muda"
+
+#: settings/qml/Main.qml:465
+msgid "Search…  (Ctrl+F)"
+msgstr "Pesquisar…  (Ctrl+F)"
+
+#: settings/qml/Main.qml:508
+#: crates/wm-core/src/runner/mod.rs:498
+msgid "Nothing found."
+msgstr "Nada encontrado."
+
+#: settings/qml/Main.qml:633
+msgid "Window themes"
+msgstr "Temas de janela"
+
+#: settings/qml/Main.qml:634
+msgid "The theme sets the title bar (gradient, title, buttons), window borders and panel colors. Click a theme to select it; \"Apply\" puts it on screen."
+msgstr "O tema define a barra de título (degradê, título, botões), as bordas das janelas e as cores do painel. Clique em um tema para escolhê-lo; “Aplicar” o mostra na tela."
+
+#: settings/qml/Main.qml:638
+msgid "Search themes…"
+msgstr "Pesquisar temas…"
+
+#: settings/qml/Main.qml:683
+msgid "Desktop wallpaper"
+msgstr "Papel de parede da área de trabalho"
+
+#: settings/qml/Main.qml:684
+msgid "The WM sets the wallpaper itself (no feh needed), separately for each monitor; transparent terminals and the panel see it too. With no image or folder chosen, the WM leaves the background alone."
+msgstr "O WM define o papel de parede sozinho (sem feh), separadamente para cada monitor; terminais transparentes e o painel também o veem. Sem imagem ou pasta escolhida, o WM não mexe no fundo."
+
+#: settings/qml/Main.qml:687
+msgid "Single image"
+msgstr "Uma imagem"
+
+#: settings/qml/Main.qml:688
+msgid "From folders"
+msgstr "De pastas"
+
+#: settings/qml/Main.qml:698
+msgid "/path/to/image.jpg"
+msgstr "/caminho/para/imagem.jpg"
+
+#: settings/qml/Main.qml:704
+#: settings/qml/Main.qml:1869
+#: settings/qml/Main.qml:3010
+msgid "Choose…"
+msgstr "Escolher…"
+
+#: settings/qml/Main.qml:705
+#: settings/qml/Main.qml:719
+#: settings/qml/Main.qml:1284
+msgid "Remove"
+msgstr "Remover"
+
+#: settings/qml/Main.qml:723
+msgid "Add folder…"
+msgstr "Adicionar pasta…"
+
+#: settings/qml/Main.qml:727
+msgid "Add WaveWM wallpapers"
+msgstr "Adicionar papéis de parede do WaveWM"
+
+#: settings/qml/Main.qml:732
+msgid "Add a folder with images. Every subfolder is its own category (e.g. Nature / Mountains)."
+msgstr "Adicione uma pasta com imagens. Cada subpasta é uma categoria própria (ex.: Natureza / Montanhas)."
+
+#: settings/qml/Main.qml:733
+msgid "Images: JPEG, PNG, WebP, BMP. Subfolders are categories."
+msgstr "Imagens: JPEG, PNG, WebP, BMP. Subpastas são categorias."
+
+#: settings/qml/Main.qml:738
+msgid "Category"
+msgstr "Categoria"
+
+#: settings/qml/Main.qml:745
+msgid "Order"
+msgstr "Ordem"
+
+#: settings/qml/Main.qml:749
+msgid "Random"
+msgstr "Aleatória"
+
+#: settings/qml/Main.qml:749
+msgid "In order"
+msgstr "Em sequência"
+
+#: settings/qml/Main.qml:756
+msgid "Change image"
+msgstr "Trocar imagem"
+
+#: settings/qml/Main.qml:762
+msgid "Never (change by hand)"
+msgstr "Nunca (troca manual)"
+
+#: settings/qml/Main.qml:762
+msgid "every 5 minutes"
+msgstr "a cada 5 minutos"
+
+#: settings/qml/Main.qml:763
+msgid "every 15 minutes"
+msgstr "a cada 15 minutos"
+
+#: settings/qml/Main.qml:763
+msgid "every 30 minutes"
+msgstr "a cada 30 minutos"
+
+#: settings/qml/Main.qml:764
+msgid "every hour"
+msgstr "a cada hora"
+
+#: settings/qml/Main.qml:764
+msgid "every 3 hours"
+msgstr "a cada 3 horas"
+
+#: settings/qml/Main.qml:765
+msgid "every 12 hours"
+msgstr "a cada 12 horas"
+
+#: settings/qml/Main.qml:765
+msgid "once a day"
+msgstr "uma vez por dia"
+
+#: settings/qml/Main.qml:768
+#, qt-format
+msgid "every %1 min"
+msgstr "a cada %1 min"
+
+#: settings/qml/Main.qml:774
+msgid "A different image on each monitor"
+msgstr "Uma imagem diferente em cada monitor"
+
+#: settings/qml/Main.qml:784
+msgid "Fit"
+msgstr "Ajuste"
+
+#: settings/qml/Main.qml:791
+msgid "Fill"
+msgstr "Preencher"
+
+#: settings/qml/Main.qml:792
+msgid "Stretch"
+msgstr "Esticar"
+
+#: settings/qml/Main.qml:793
+msgid "Fit (max)"
+msgstr "Ajustar (máx.)"
+
+#: settings/qml/Main.qml:794
+msgid "Center"
+msgstr "Centralizar"
+
+#: settings/qml/Main.qml:795
+msgid "Tile"
+msgstr "Lado a lado"
+
+#: settings/qml/Main.qml:800
+msgid "Background color"
+msgstr "Cor de fundo"
+
+#: settings/qml/Main.qml:810
+msgid "Next image"
+msgstr "Próxima imagem"
+
+#: settings/qml/Main.qml:814
+#: settings/qml/Main.qml:2006
+msgid "\"Apply\" first"
+msgstr "Primeiro “Aplicar”"
+
+#: settings/qml/Main.qml:814
+msgid "Shortcut: the \"Next wallpaper\" action on the Shortcuts tab"
+msgstr "Atalho: a ação “Próximo papel de parede” na aba Atalhos"
+
+#: settings/qml/Main.qml:868
+msgid "Double-click: use only this image"
+msgstr "Clique duplo: usar só esta imagem"
+
+#: settings/qml/Main.qml:875
+msgid "No images in the chosen folders"
+msgstr "Nenhuma imagem nas pastas escolhidas"
+
+#: settings/qml/Main.qml:875
+msgid "No image chosen"
+msgstr "Nenhuma imagem escolhida"
+
+#: settings/qml/Main.qml:883
+msgid "Font"
+msgstr "Fonte"
+
+#: settings/qml/Main.qml:884
+msgid "Used for window titles and GTK applications. Empty means the theme's font; size 0 means the theme's size. Recommended: Inter."
+msgstr "Usada nos títulos das janelas e nos aplicativos GTK. Vazio significa a fonte do tema; tamanho 0 significa o tamanho do tema. Recomendada: Inter."
+
+#: settings/qml/Main.qml:886
+msgid "Family"
+msgstr "Família"
+
+#: settings/qml/Main.qml:890
+msgid "(from theme)"
+msgstr "(do tema)"
+
+#: settings/qml/Main.qml:896
+#: settings/qml/Main.qml:1034
+#: settings/qml/Main.qml:1433
+msgid "Size"
+msgstr "Tamanho"
+
+#: settings/qml/Main.qml:901
+#: settings/qml/Main.qml:1332
+#: settings/qml/Main.qml:1342
+msgid "from theme"
+msgstr "do tema"
+
+#: settings/qml/Main.qml:919
+msgid "Window title — The quick brown fox"
+msgstr "Título da janela — À noite, vovô Kowalsky vê o ímã cair"
+
+#: settings/qml/Main.qml:927
+msgid "Tune font rendering (sharpness and weight, like on Ubuntu)"
+msgstr "Ajustar a renderização de fontes (nitidez e peso, como no Ubuntu)"
+
+#: settings/qml/Main.qml:937
+msgid "Antialiasing"
+msgstr "Suavização"
+
+#: settings/qml/Main.qml:939
+msgid "Hinting"
+msgstr "Hinting"
+
+#: settings/qml/Main.qml:947
+msgid "Subpixel order"
+msgstr "Ordem dos subpixels"
+
+#: settings/qml/Main.qml:955
+msgid "LCD filter"
+msgstr "Filtro LCD"
+
+#: settings/qml/Main.qml:963
+msgid "DPI"
+msgstr "DPI"
+
+#: settings/qml/Main.qml:973
+msgid "Written to fontconfig, Xft and GTK. GTK applications pick up the change live (XSETTINGS), Qt applications after a restart."
+msgstr "Gravado no fontconfig, Xft e GTK. Os aplicativos GTK aplicam a mudança na hora (XSETTINGS); os Qt, após reiniciar."
+
+#: settings/qml/Main.qml:980
+msgid "Configured through xinput (libinput). If you turn the first option off, the WM doesn't touch mouse settings and the system ones apply."
+msgstr "Configurado via xinput (libinput). Se você desligar a primeira opção, o WM não mexe nas configurações do mouse e valem as do sistema."
+
+#: settings/qml/Main.qml:982
+msgid "Apply these settings at every start"
+msgstr "Aplicar estas configurações a cada início"
+
+#: settings/qml/Main.qml:991
+msgid "Pointer speed"
+msgstr "Velocidade do ponteiro"
+
+#: settings/qml/Main.qml:1001
+msgid "Natural scrolling (reversed)"
+msgstr "Rolagem natural (invertida)"
+
+#: settings/qml/Main.qml:1006
+msgid "Left-handed (swap buttons)"
+msgstr "Para canhotos (inverter botões)"
+
+#: settings/qml/Main.qml:1011
+msgid "Tap to click (touchpad)"
+msgstr "Tocar para clicar (touchpad)"
+
+#: settings/qml/Main.qml:1022
+msgid "Applies to the WM right away (the arrow on the desktop, resize cursors). Running applications pick it up after a restart."
+msgstr "Vale na hora para o WM (seta na área de trabalho, cursores de redimensionar). Os aplicativos abertos o adotam após reiniciar."
+
+#: settings/qml/Main.qml:1028
+#: settings/qml/Main.qml:2936
+msgid "(system)"
+msgstr "(sistema)"
+
+#: settings/qml/Main.qml:1038
+msgid "system"
+msgstr "sistema"
+
+#: settings/qml/Main.qml:1048
+msgid "Keyboard layout"
+msgstr "Layout do teclado"
+
+#: settings/qml/Main.qml:1049
+msgid "Set with setxkbmap at every WM start and on \"Apply\". If you turn the first option off, the WM doesn't touch the keyboard and the system layout applies."
+msgstr "Definido com setxkbmap a cada início do WM e ao “Aplicar”. Se você desligar a primeira opção, o WM não mexe no teclado e vale o layout do sistema."
+
+#: settings/qml/Main.qml:1051
+msgid "Apply these settings"
+msgstr "Aplicar estas configurações"
+
+#: settings/qml/Main.qml:1060
+msgid "Layouts (the first one is the default)"
+msgstr "Layouts (o primeiro é o padrão)"
+
+#: settings/qml/Main.qml:1095
+msgid "Add layout…"
+msgstr "Adicionar layout…"
+
+#: settings/qml/Main.qml:1099
+#: settings/qml/Main.qml:1215
+#: settings/qml/Main.qml:1558
+msgid "Add"
+msgstr "Adicionar"
+
+#: settings/qml/Main.qml:1106
+msgid "Switch layouts with"
+msgstr "Alternar layouts com"
+
+#: settings/qml/Main.qml:1116
+msgid "Caps Lock acts as Escape"
+msgstr "Caps Lock funciona como Escape"
+
+#: settings/qml/Main.qml:1120
+msgid "Try typing here (after \"Apply\")"
+msgstr "Experimente digitar aqui (após “Aplicar”)"
+
+#: settings/qml/Main.qml:1156
+msgid "Keyboard shortcuts"
+msgstr "Atalhos de teclado"
+
+#: settings/qml/Main.qml:1157
+msgid "For example Win+B starts the browser, Win+F the file manager. Your shortcuts override the defaults. Changes apply after \"Apply\"."
+msgstr "Por exemplo, Win+B abre o navegador e Win+F o gerenciador de arquivos. Seus atalhos substituem os padrões. As mudanças valem após “Aplicar”."
+
+#: settings/qml/Main.qml:1167
+msgid "New shortcut"
+msgstr "Novo atalho"
+
+#: settings/qml/Main.qml:1167
+msgid "Edit shortcut"
+msgstr "Editar atalho"
+
+#: settings/qml/Main.qml:1176
+msgid "Press a key combination…"
+msgstr "Pressione uma combinação de teclas…"
+
+#: settings/qml/Main.qml:1177
+msgid "Click and press the keys"
+msgstr "Clique e pressione as teclas"
+
+#: settings/qml/Main.qml:1198
+msgid "command, e.g. firefox"
+msgstr "comando, ex.: firefox"
+
+#: settings/qml/Main.qml:1198
+msgid "workspace number"
+msgstr "número da área de trabalho"
+
+#: settings/qml/Main.qml:1215
+msgid "Save"
+msgstr "Salvar"
+
+#: settings/qml/Main.qml:1221
+#: settings/qml/Main.qml:1470
+#: settings/qml/Main.qml:1783
+msgid "Cancel"
+msgstr "Cancelar"
+
+#: settings/qml/Main.qml:1272
+msgid "replaces: "
+msgstr "substitui:"
+
+#: settings/qml/Main.qml:1277
+#: settings/qml/Main.qml:1523
+#: settings/qml/Main.qml:1845
+msgid "Edit"
+msgstr "Editar"
+
+#: settings/qml/Main.qml:1284
+msgid "Disable"
+msgstr "Desativar"
+
+#: settings/qml/Main.qml:1292
+#: settings/qml/Main.qml:2708
+#: settings/qml/Main.qml:3168
+msgid "Revert"
+msgstr "Reverter"
+
+#: settings/qml/Main.qml:1304
+msgid "Window behavior"
+msgstr "Comportamento das janelas"
+
+#: settings/qml/Main.qml:1305
+msgid "Applies right after \"Apply\". Overrides [general] in config.toml."
+msgstr "Vale logo após “Aplicar”. Substitui [general] do config.toml."
+
+#: settings/qml/Main.qml:1307
+msgid "Focus follows the mouse (the window under the pointer gets focus)"
+msgstr "O foco segue o mouse (a janela sob o ponteiro recebe o foco)"
+
+#: settings/qml/Main.qml:1312
+msgid "Clicking a window focuses and raises it"
+msgstr "Clicar em uma janela lhe dá o foco e a traz para frente"
+
+#: settings/qml/Main.qml:1317
+msgid "Dragging a window to a screen edge snaps it (left/right/corners); to the top maximizes it"
+msgstr "Arrastar uma janela até a borda da tela a encaixa (esquerda/direita/cantos); até o topo, a maximiza"
+
+#: settings/qml/Main.qml:1322
+#: settings/qml/Main.qml:1724
+msgid "Right-click menu on the desktop"
+msgstr "Menu de clique direito na área de trabalho"
+
+#: settings/qml/Main.qml:1327
+msgid "Title bar height"
+msgstr "Altura da barra de título"
+
+#: settings/qml/Main.qml:1338
+msgid "Border width"
+msgstr "Largura da borda"
+
+#: settings/qml/Main.qml:1347
+msgid "Alt+Tab and runner (Alt+F2)"
+msgstr "Alt+Tab e lançador (Alt+F2)"
+
+#: settings/qml/Main.qml:1349
+msgid "Alt+Tab shows window thumbnails (otherwise only icons)"
+msgstr "Alt+Tab mostra miniaturas das janelas (senão só ícones)"
+
+#: settings/qml/Main.qml:1354
+msgid "Alt+Tab shows windows from all workspaces"
+msgstr "Alt+Tab mostra janelas de todas as áreas de trabalho"
+
+#: settings/qml/Main.qml:1359
+msgid "Alt+Tab groups windows of the same application (Alt+` picks among them)"
+msgstr "Alt+Tab agrupa janelas do mesmo aplicativo (Alt+` escolhe entre elas)"
+
+#: settings/qml/Main.qml:1364
+msgid "Short fade-in for the runner and Alt+Tab (visible with a compositor, e.g. picom)"
+msgstr "Surgimento suave do lançador e do Alt+Tab (visível com um compositor, ex.: picom)"
+
+#: settings/qml/Main.qml:1369
+msgid "Volume and brightness bar (OSD) after media keys"
+msgstr "Barra de volume e brilho (OSD) após as teclas multimídia"
+
+#: settings/qml/Main.qml:1374
+msgid "A new window doesn't steal focus while you type in another one (it gets an attention mark in the panel)"
+msgstr "Uma janela nova não rouba o foco enquanto você digita em outra (recebe uma marca de atenção no painel)"
+
+#: settings/qml/Main.qml:1379
+msgid "Transparent windows (e.g. a terminal) stay transparent inside the frame — needs a compositor, e.g. picom"
+msgstr "Janelas transparentes (ex.: um terminal) continuam transparentes dentro da moldura — requer um compositor, ex.: picom"
+
+#: settings/qml/Main.qml:1383
+msgid "Double-clicking the title maximizes, Alt + left click moves, Alt + right click resizes. Super+arrows snap a window to half the screen (change it under \"Shortcuts\"). Menu items live in ~/.config/wavewm/menu.toml."
+msgstr "Clique duplo no título maximiza, Alt + clique esquerdo move, Alt + clique direito redimensiona. Super+setas encaixam uma janela em meia tela (mude em “Atalhos”). Os itens do menu ficam em ~/.config/wavewm/menu.toml."
+
+#: settings/qml/Main.qml:1408
+msgid "Application rules"
+msgstr "Regras por aplicativo"
+
+#: settings/qml/Main.qml:1409
+msgid "A rule applies to windows opened after \"Apply\". The first matching rule wins, so order them from specific to general. See a window's class with: xprop WM_CLASS (then click the window); the instance name works too, case-insensitive."
+msgstr "Uma regra vale para janelas abertas após “Aplicar”. A primeira regra que combinar vence, então ordene do específico ao geral. Veja a classe de uma janela com: xprop WM_CLASS (depois clique na janela); o nome da instância também funciona, sem diferenciar maiúsculas."
+
+#: settings/qml/Main.qml:1420
+msgid "Class or name, e.g. steam"
+msgstr "Classe ou nome, ex.: steam"
+
+#: settings/qml/Main.qml:1421
+msgid "Part of the title (optional)"
+msgstr "Parte do título (opcional)"
+
+#: settings/qml/Main.qml:1426
+msgid "Workspace"
+msgstr "Área de trabalho"
+
+#: settings/qml/Main.qml:1454
+msgid "Always on top"
+msgstr "Sempre no topo"
+
+#: settings/qml/Main.qml:1456
+msgid "On all workspaces"
+msgstr "Em todas as áreas"
+
+#: settings/qml/Main.qml:1458
+msgid "Title bar"
+msgstr "Barra de título"
+
+#: settings/qml/Main.qml:1460
+msgid "Maximized"
+msgstr "Maximizada"
+
+#: settings/qml/Main.qml:1462
+msgid "Hidden from panel"
+msgstr "Oculta no painel"
+
+#: settings/qml/Main.qml:1474
+#: settings/qml/Main.qml:1771
+msgid "Save changes"
+msgstr "Salvar alterações"
+
+#: settings/qml/Main.qml:1474
+msgid "Add rule"
+msgstr "Adicionar regra"
+
+#: settings/qml/Main.qml:1496
+msgid "No rules."
+msgstr "Nenhuma regra."
+
+#: settings/qml/Main.qml:1537
+msgid "Startup applications"
+msgstr "Aplicativos de inicialização"
+
+#: settings/qml/Main.qml:1538
+msgid "These programs start when the WM starts (not on \"Apply\"). Programs from config.toml are listed here but are changed in that file."
+msgstr "Estes programas iniciam junto com o WM (não ao “Aplicar”). Programas do config.toml aparecem aqui, mas são alterados nesse arquivo."
+
+#: settings/qml/Main.qml:1546
+msgid "Choose an installed application…"
+msgstr "Escolher um aplicativo instalado…"
+
+#: settings/qml/Main.qml:1553
+msgid "or type a command, e.g. nm-applet"
+msgstr "ou digite um comando, ex.: nm-applet"
+
+#: settings/qml/Main.qml:1574
+msgid "No startup applications."
+msgstr "Nenhum aplicativo de inicialização."
+
+#: settings/qml/Main.qml:1597
+msgid "From config.toml (read-only)"
+msgstr "Do config.toml (somente leitura)"
+
+#: settings/qml/Main.qml:1622
+msgid "Default applications"
+msgstr "Aplicativos padrão"
+
+#: settings/qml/Main.qml:1623
+msgid "What opens links, folders and files. Written to the standard ~/.config/mimeapps.list, so it applies to xdg-open, file managers, Firefox, GTK and Qt applications. Super+Enter, Super+W and Super+E open the chosen terminal, browser and file manager. The list shows applications that declare they open that kind of file."
+msgstr "O que abre links, pastas e arquivos. Gravado no arquivo padrão ~/.config/mimeapps.list, então vale para xdg-open, gerenciadores de arquivos, Firefox e aplicativos GTK e Qt. Super+Enter, Super+W e Super+E abrem o terminal, o navegador e o gerenciador de arquivos escolhidos. A lista mostra os aplicativos que declaram abrir esse tipo de arquivo."
+
+#: settings/qml/Main.qml:1668
+msgid "(no installed application)"
+msgstr "(nenhum aplicativo instalado)"
+
+#: settings/qml/Main.qml:1669
+msgid "(not set — choose…)"
+msgstr "(não definido — escolher…)"
+
+#: settings/qml/Main.qml:1700
+msgid "Themed administrator password dialog (wavewm-polkit) — when a program asks for administrator rights (pkexec, mounting a disk…)"
+msgstr "Janela de senha de administrador no tema (wavewm-polkit) — quando um programa pede direitos de administrador (pkexec, montar um disco…)"
+
+#: settings/qml/Main.qml:1704
+msgid "The password is checked by polkit itself (the system helper and PAM), not by this dialog. Turn it off if you use another agent (polkit-gnome, lxqt-policykit) from autostart; takes effect at the next login."
+msgstr "A senha é verificada pelo próprio polkit (o auxiliar do sistema e o PAM), não por esta janela. Desligue se você usa outro agente (polkit-gnome, lxqt-policykit) na inicialização; vale a partir do próximo login."
+
+#: settings/qml/Main.qml:1725
+msgid "Click an item to edit it (e.g. another terminal), or add a new one. \"Like Openbox\" puts application categories (Graphics, Internet, Office…) with all installed applications at the top and your items below. Takes effect the next time the menu opens, after \"Apply\"."
+msgstr "Clique em um item para editá-lo (ex.: outro terminal) ou adicione um novo. “Como o Openbox” coloca no topo as categorias de aplicativos (Gráficos, Internet, Escritório…) com todos os aplicativos instalados, e seus itens abaixo. Vale na próxima vez que o menu abrir, após “Aplicar”."
+
+#: settings/qml/Main.qml:1729
+msgid "Menu style"
+msgstr "Estilo do menu"
+
+#: settings/qml/Main.qml:1732
+msgid "Simple: only the items below"
+msgstr "Simples: só os itens abaixo"
+
+#: settings/qml/Main.qml:1733
+msgid "Like Openbox: application categories on top, then the items below"
+msgstr "Como o Openbox: categorias de aplicativos no topo, depois os itens abaixo"
+
+#: settings/qml/Main.qml:1734
+msgid "An \"Applications\" submenu with categories, then the items below"
+msgstr "Um submenu “Aplicativos” com categorias, depois os itens abaixo"
+
+#: settings/qml/Main.qml:1740
+msgid "Restore default menu"
+msgstr "Restaurar o menu padrão"
+
+#: settings/qml/Main.qml:1747
+msgid "The menu is customized (saved in appearance.toml)."
+msgstr "O menu está personalizado (salvo em appearance.toml)."
+
+#: settings/qml/Main.qml:1747
+msgid "Using the default menu; any change customizes it."
+msgstr "Usando o menu padrão; qualquer mudança o personaliza."
+
+#: settings/qml/Main.qml:1758
+msgid "Choose application…"
+msgstr "Escolher aplicativo…"
+
+#: settings/qml/Main.qml:1762
+#: settings/qml/Main.qml:2900
+msgid "Name"
+msgstr "Nome"
+
+#: settings/qml/Main.qml:1766
+msgid "Command (e.g. kitty)"
+msgstr "Comando (ex.: kitty)"
+
+#: settings/qml/Main.qml:1788
+msgid "Separator"
+msgstr "Separador"
+
+#: settings/qml/Main.qml:1824
+msgid "──── separator ────"
+msgstr "──── separador ────"
+
+#: settings/qml/Main.qml:1859
+msgid "Print = full screen, Alt+Print = active window, Shift+Print = area with the mouse, Ctrl+Print = start/stop video recording (needs ffmpeg). Change the keys on the \"Shortcuts\" tab. From a terminal: wavewm --shot full|window|area, wavewm --record full|window|area."
+msgstr "Print = tela inteira, Alt+Print = janela ativa, Shift+Print = área com o mouse, Ctrl+Print = iniciar/parar gravação de vídeo (requer ffmpeg). Mude as teclas na aba “Atalhos”. Pelo terminal: wavewm --shot full|window|area, wavewm --record full|window|area."
+
+#: settings/qml/Main.qml:1862
+#: settings/qml/Main.qml:3003
+#: desktop/src/desktopbackend.cpp:620
+msgid "Folder"
+msgstr "Pasta"
+
+#: settings/qml/Main.qml:1866
+msgid "~/Pictures/Screenshots (default)"
+msgstr "~/Pictures/Screenshots (padrão)"
+
+#: settings/qml/Main.qml:1873
+msgid "Delay (seconds)"
+msgstr "Atraso (segundos)"
+
+#: settings/qml/Main.qml:1881
+msgid "Copy the screenshot to the clipboard (needs xclip)"
+msgstr "Copiar a captura para a área de transferência (requer xclip)"
+
+#: settings/qml/Main.qml:1886
+msgid "Notify when the screenshot is saved (needs notify-send)"
+msgstr "Notificar quando a captura for salva (requer notify-send)"
+
+#: settings/qml/Main.qml:1891
+msgid "Video: frames per second"
+msgstr "Vídeo: quadros por segundo"
+
+#: settings/qml/Main.qml:1904
+msgid "wavewm-notify shows application notifications (messages, downloads, screenshots) in your theme's colors. Hovering a card pauses it, a click opens it, × closes it, a right click just closes it. Critical notifications (e.g. battery) stay until you close them."
+msgstr "O wavewm-notify mostra as notificações dos aplicativos (mensagens, downloads, capturas de tela) nas cores do seu tema. Passar o mouse sobre um cartão o pausa, um clique o abre, × o fecha, um clique direito apenas fecha. Notificações críticas (ex.: bateria) ficam até você fechá-las."
+
+#: settings/qml/Main.qml:1906
+msgid "Use WaveWM notifications (turn off if you prefer dunst or another daemon)"
+msgstr "Usar as notificações do WaveWM (desligue se preferir o dunst ou outro serviço)"
+
+#: settings/qml/Main.qml:1910
+msgid "While this is on, dunst and similar daemons are skipped in autostart. Switching takes effect at the next login."
+msgstr "Enquanto isto estiver ligado, o dunst e serviços parecidos são ignorados na inicialização. A troca vale a partir do próximo login."
+
+#: settings/qml/Main.qml:1917
+msgid "Position"
+msgstr "Posição"
+
+#: settings/qml/Main.qml:1919
+#: settings/qml/Main.qml:2210
+msgid "Top left"
+msgstr "Superior esquerdo"
+
+#: settings/qml/Main.qml:1919
+#: settings/qml/Main.qml:2210
+msgid "Top right"
+msgstr "Superior direito"
+
+#: settings/qml/Main.qml:1920
+#: settings/qml/Main.qml:2211
+msgid "Bottom left"
+msgstr "Inferior esquerdo"
+
+#: settings/qml/Main.qml:1920
+#: settings/qml/Main.qml:2211
+msgid "Bottom right"
+msgstr "Inferior direito"
+
+#: settings/qml/Main.qml:1931
+msgid "Duration (seconds)"
+msgstr "Duração (segundos)"
+
+#: settings/qml/Main.qml:1937
+msgid "stay until closed"
+msgstr "ficam até fechar"
+
+#: settings/qml/Main.qml:1937
+msgid "(+4 s if they have buttons)"
+msgstr "(+4 s se tiverem botões)"
+
+#: settings/qml/Main.qml:1940
+msgid "Maximum on screen"
+msgstr "Máximo na tela"
+
+#: settings/qml/Main.qml:1946
+msgid "the rest wait in a queue"
+msgstr "as demais esperam na fila"
+
+#: settings/qml/Main.qml:1949
+msgid "Do not disturb — show only critical notifications"
+msgstr "Não perturbe — mostrar só notificações críticas"
+
+#: settings/qml/Main.qml:1955
+msgid "Send a test notification"
+msgstr "Enviar uma notificação de teste"
+
+#: settings/qml/Main.qml:1957
+msgid "Sent. (Changes apply after \"Apply\".)"
+msgstr "Enviada. (As mudanças valem após “Aplicar”.)"
+
+#: settings/qml/Main.qml:1957
+msgid "Neither wavewm-notify nor notify-send was found."
+msgstr "Nem wavewm-notify nem notify-send foram encontrados."
+
+#: settings/qml/Main.qml:1962
+msgid "From scripts: wavewm-notify --send \"Title\" \"Text\" [--urgency critical] [--icon name] — or notify-send. Lock the screen with Win+L (wavewm-lock)."
+msgstr "Em scripts: wavewm-notify --send \"Título\" \"Texto\" [--urgency critical] [--icon nome] — ou notify-send. Bloqueie a tela com Win+L (wavewm-lock)."
+
+#: settings/qml/Main.qml:1970
+msgid "Times count from the last mouse movement or key press. The X server itself blanks the screen (DPMS), so it wakes up on the first movement."
+msgstr "Os tempos contam a partir do último movimento do mouse ou tecla pressionada. O próprio servidor X apaga a tela (DPMS), então ela acende no primeiro movimento."
+
+#: settings/qml/Main.qml:1973
+msgid "Blank the screen after"
+msgstr "Apagar a tela após"
+
+#: settings/qml/Main.qml:1975
+msgid "Lock after"
+msgstr "Bloquear após"
+
+#: settings/qml/Main.qml:1979
+msgid "Win+L also blanks the screen right away"
+msgstr "Win+L também apaga a tela na hora"
+
+#: settings/qml/Main.qml:1984
+msgid "Don't blank or lock while a window is fullscreen (video, game)"
+msgstr "Não apagar nem bloquear enquanto uma janela estiver em tela cheia (vídeo, jogo)"
+
+#: settings/qml/Main.qml:1988
+msgid "Firefox, Chromium, VLC and the like report playing video even in a window, so the screen stays on then (through wavewm-notify)."
+msgstr "Firefox, Chromium, VLC e similares avisam que há vídeo tocando mesmo em janela, então a tela fica acesa (via wavewm-notify)."
+
+#: settings/qml/Main.qml:1990
+msgid "Screensaver"
+msgstr "Proteção de tela"
+
+#: settings/qml/Main.qml:1991
+msgid "Any program (e.g. your own screensaver): the WM starts it after inactivity and stops it as soon as you move the mouse or press a key. Ideally it opens a fullscreen window."
+msgstr "Qualquer programa (ex.: sua própria proteção de tela): o WM o inicia após um tempo de inatividade e o encerra assim que você mexe o mouse ou pressiona uma tecla. O ideal é que abra uma janela em tela cheia."
+
+#: settings/qml/Main.qml:1998
+msgid "command, e.g. ~/bin/my-saver --fullscreen"
+msgstr "comando, ex.: ~/bin/minha-protecao --fullscreen"
+
+#: settings/qml/Main.qml:2002
+msgid "Try"
+msgstr "Testar"
+
+#: settings/qml/Main.qml:2006
+msgid "Start it now; it stops on the first mouse movement"
+msgstr "Iniciar agora; para no primeiro movimento do mouse"
+
+#: settings/qml/Main.qml:2012
+msgid "Start after"
+msgstr "Iniciar após"
+
+#: settings/qml/Main.qml:2017
+msgid "Blank screen now"
+msgstr "Apagar a tela agora"
+
+#: settings/qml/Main.qml:2018
+msgid "From a terminal: wavewm --screen status | blank | saver"
+msgstr "Pelo terminal: wavewm --screen status | blank | saver"
+
+#: settings/qml/Main.qml:2028
+msgid "Temperature and forecast (Open-Meteo, no account; needs internet and curl). The same city as in WavePanel, or your own. The weather widget is turned on under \"Widgets\"."
+msgstr "Temperatura e previsão (Open-Meteo, sem conta; requer internet e curl). A mesma cidade do WavePanel ou uma própria. O widget de clima é ativado em “Widgets”."
+
+#: settings/qml/Main.qml:2030
+#: desktop/qml/Desktop.qml:1360
+msgid "Location"
+msgstr "Local"
+
+#: settings/qml/Main.qml:2034
+msgid "Same as WavePanel"
+msgstr "Igual ao WavePanel"
+
+#: settings/qml/Main.qml:2039
+msgid "Own city"
+msgstr "Cidade própria"
+
+#: settings/qml/Main.qml:2047
+msgid "City"
+msgstr "Cidade"
+
+#: settings/qml/Main.qml:2047
+msgid "City (if WavePanel has none)"
+msgstr "Cidade (se o WavePanel não tiver)"
+
+#: settings/qml/Main.qml:2052
+msgid "e.g. Berlin"
+msgstr "ex.: Curitiba"
+
+#: settings/qml/Main.qml:2062
+msgid "Try now"
+msgstr "Testar agora"
+
+#: settings/qml/Main.qml:2074
+msgid "Where it is shown"
+msgstr "Onde aparece"
+
+#: settings/qml/Main.qml:2076
+msgid "Runner (Alt+F2): type your city or \"weather\" — \"weather Paris\" for another city"
+msgstr "Lançador (Alt+F2): digite sua cidade ou “tempo” — “tempo Recife” para outra cidade"
+
+#: settings/qml/Main.qml:2094
+#, qt-format
+msgid "%1 of %2 on"
+msgstr "%1 de %2 ligados"
+
+#: settings/qml/Main.qml:2174
+msgid "no widgets"
+msgstr "nenhum widget"
+
+#: settings/qml/Main.qml:2193
+msgid "Column in a corner"
+msgstr "Coluna em um canto"
+
+#: settings/qml/Main.qml:2199
+msgid "Free (drag with the mouse)"
+msgstr "Livre (arrastar com o mouse)"
+
+#: settings/qml/Main.qml:2206
+msgid "Starting corner"
+msgstr "Canto inicial"
+
+#: settings/qml/Main.qml:2206
+msgid "Column position"
+msgstr "Posição da coluna"
+
+#: settings/qml/Main.qml:2217
+msgid "On the desktop, hover a widget and drag it by the ⠿ handle (top right) wherever you like — the position is remembered. Widgets you haven't moved stay in a column from the chosen corner."
+msgstr "Na área de trabalho, passe o mouse sobre um widget e arraste-o pela alça ⠿ (canto superior direito) para onde quiser — a posição é lembrada. Os widgets que você não moveu ficam em uma coluna a partir do canto escolhido."
+
+#: settings/qml/Main.qml:2218
+msgid "Click a corner in the picture. Widgets stack one below another and continue in the next column when they don't fit (never under the panel). Change the order with the ▲▼ arrows on the cards."
+msgstr "Clique em um canto da imagem. Os widgets ficam um abaixo do outro e continuam na coluna seguinte quando não cabem (nunca embaixo do painel). Mude a ordem com as setas ▲▼ nos cartões."
+
+#: settings/qml/Main.qml:2226
+#, qt-format
+msgid "Placed by hand: %1"
+msgstr "Posicionados à mão: %1"
+
+#: settings/qml/Main.qml:2226
+msgid "No widget has been moved yet."
+msgstr "Nenhum widget foi movido ainda."
+
+#: settings/qml/Main.qml:2230
+msgid "Arrange again"
+msgstr "Organizar de novo"
+
+#: settings/qml/Main.qml:2275
+msgid "Move up in the column"
+msgstr "Subir na coluna"
+
+#: settings/qml/Main.qml:2281
+msgid "Move down in the column"
+msgstr "Descer na coluna"
+
+#: settings/qml/Main.qml:2317
+#, qt-format
+msgid "City: %1 (own), %2"
+msgstr "Cidade: %1 (própria), %2"
+
+#: settings/qml/Main.qml:2318
+#, qt-format
+msgid "City as in WavePanel, %1"
+msgstr "Cidade como no WavePanel, %1"
+
+#: settings/qml/Main.qml:2321
+msgid "City and source…"
+msgstr "Cidade e fonte…"
+
+#: settings/qml/Main.qml:2335
+msgid "Work"
+msgstr "Trabalho"
+
+#: settings/qml/Main.qml:2342
+#: desktop/qml/Desktop.qml:675
+#: desktop/src/widgets.cpp:226
+msgid "Break"
+msgstr "Pausa"
+
+#: settings/qml/Main.qml:2349
+#: desktop/qml/Desktop.qml:675
+#: desktop/src/widgets.cpp:226
+msgid "Long break"
+msgstr "Pausa longa"
+
+#: settings/qml/Main.qml:2356
+msgid "After"
+msgstr "Após"
+
+#: settings/qml/Main.qml:2359
+#, qt-format
+msgid "%1 sessions"
+msgstr "%1 sessões"
+
+#: settings/qml/Main.qml:2365
+#, qt-format
+msgid "One round: %1 × %2 min of work with %3 min breaks, then a %4 min long break. Breaks start by themselves; you start the next work session with the button on the widget."
+msgstr "Uma rodada: %1 × %2 min de trabalho com pausas de %3 min, depois uma pausa longa de %4 min. As pausas começam sozinhas; você inicia a próxima sessão de trabalho com o botão no widget."
+
+#: settings/qml/Main.qml:2405
+msgid "choose or type a city…"
+msgstr "escolha ou digite uma cidade…"
+
+#: settings/qml/Main.qml:2414
+msgid "Add city"
+msgstr "Adicionar cidade"
+
+#: settings/qml/Main.qml:2420
+#, qt-format
+msgid "Unknown time zone \"%1\" (or it is already in the list)."
+msgstr "Fuso horário desconhecido “%1” (ou já está na lista)."
+
+#: settings/qml/Main.qml:2427
+msgid "Pick a city from the list or type a zone as Continent/City (e.g. Asia/Kathmandu). Up to 8 cities."
+msgstr "Escolha uma cidade da lista ou digite um fuso no formato Continente/Cidade (ex.: Asia/Kathmandu). Até 8 cidades."
+
+#: settings/qml/Main.qml:2453
+#, qt-format
+msgid "As scheduled (%1)"
+msgstr "Conforme a escala (%1)"
+
+#: settings/qml/Main.qml:2459
+msgid "Today is this day of the cycle"
+msgstr "Hoje é este dia do ciclo"
+
+#: settings/qml/Main.qml:2495
+msgid "Remove this day from the cycle"
+msgstr "Remover este dia do ciclo"
+
+#: settings/qml/Main.qml:2503
+msgid "Work pattern"
+msgstr "Modelo de trabalho"
+
+#: settings/qml/Main.qml:2508
+msgid "Custom pattern"
+msgstr "Escala própria"
+
+#: settings/qml/Main.qml:2517
+msgid "Custom pattern: build the cycle below, day by day."
+msgstr "Escala própria: monte o ciclo abaixo, dia a dia."
+
+#: settings/qml/Main.qml:2522
+msgid "Cycle — click a day to change its type or to mark it as today"
+msgstr "Ciclo — clique em um dia para mudar o tipo ou marcá-lo como hoje"
+
+#: settings/qml/Main.qml:2549
+msgid "today"
+msgstr "hoje"
+
+#: settings/qml/Main.qml:2575
+msgid "Add a day to the cycle"
+msgstr "Adicionar um dia ao ciclo"
+
+#: settings/qml/Main.qml:2581
+msgid "Click the day that is today and choose \"Today is this day of the cycle\"."
+msgstr "Clique no dia que é hoje e escolha “Hoje é este dia do ciclo”."
+
+#: settings/qml/Main.qml:2588
+msgid "Working hours"
+msgstr "Horário de trabalho"
+
+#: settings/qml/Main.qml:2628
+msgid "Calendar — click a day for a swap, vacation, sick leave… (that day only)"
+msgstr "Calendário — clique em um dia para uma troca, férias, atestado… (só esse dia)"
+
+#: settings/qml/Main.qml:2637
+#: common/shifts.h:186
+#: crates/wm-core/src/weather.rs:118
+msgid "Mon"
+msgstr "seg"
+
+#: settings/qml/Main.qml:2637
+#: common/shifts.h:186
+#: crates/wm-core/src/weather.rs:118
+msgid "Tue"
+msgstr "ter"
+
+#: settings/qml/Main.qml:2637
+#: common/shifts.h:186
+#: crates/wm-core/src/weather.rs:118
+msgid "Wed"
+msgstr "qua"
+
+#: settings/qml/Main.qml:2637
+#: common/shifts.h:186
+#: crates/wm-core/src/weather.rs:118
+msgid "Thu"
+msgstr "qui"
+
+#: settings/qml/Main.qml:2637
+#: common/shifts.h:186
+#: crates/wm-core/src/weather.rs:118
+msgid "Fri"
+msgstr "sex"
+
+#: settings/qml/Main.qml:2637
+#: common/shifts.h:186
+#: crates/wm-core/src/weather.rs:118
+msgid "Sat"
+msgstr "sáb"
+
+#: settings/qml/Main.qml:2637
+#: common/shifts.h:186
+#: crates/wm-core/src/weather.rs:118
+msgid "Sun"
+msgstr "dom"
+
+#: settings/qml/Main.qml:2689
+#, qt-format
+msgid " (changed; scheduled: %1)"
+msgstr " (alterado; na escala: %1)"
+
+#: settings/qml/Main.qml:2703
+#, qt-format
+msgid "%1 %2.%3. — %4 (scheduled: %5)"
+msgstr "%1 %2/%3 — %4 (na escala: %5)"
+
+#: settings/qml/Main.qml:2717
+msgid "Advanced (cycle as text, first day)"
+msgstr "Avançado (ciclo como texto, primeiro dia)"
+
+#: settings/qml/Main.qml:2728
+msgid "Cycle"
+msgstr "Ciclo"
+
+#: settings/qml/Main.qml:2732
+#, qt-format
+msgid "e.g. %1"
+msgstr "ex.: %1"
+
+#: settings/qml/Main.qml:2736
+msgid "First day of the cycle"
+msgstr "Primeiro dia do ciclo"
+
+#: settings/qml/Main.qml:2741
+msgid "2026-11-28"
+msgstr "2026-11-28"
+
+#: settings/qml/Main.qml:2747
+#: settings/qml/Main.qml:2919
+msgid "✗ can't read this date"
+msgstr "✗ data não reconhecida"
+
+#: settings/qml/Main.qml:2754
+#, qt-format
+msgid "Codes: %1; anything else is shown as typed."
+msgstr "Códigos: %1; qualquer outra coisa aparece como foi digitada."
+
+#: settings/qml/Main.qml:2785
+msgid "+ Add tea"
+msgstr "+ Adicionar chá"
+
+#: settings/qml/Main.qml:2790
+msgid "The widget has a button for each kind (up to 6). The timer survives restarts; when it ends you get a notification and a sound."
+msgstr "O widget tem um botão para cada tipo (até 6). O cronômetro sobrevive a reinícios; ao terminar, você recebe uma notificação e um som."
+
+#: settings/qml/Main.qml:2799
+msgid "Title"
+msgstr "Título"
+
+#: settings/qml/Main.qml:2809
+msgid "Source"
+msgstr "Fonte"
+
+#: settings/qml/Main.qml:2811
+msgid "Built-in quotes"
+msgstr "Citações embutidas"
+
+#: settings/qml/Main.qml:2817
+msgid "My file"
+msgstr "Meu arquivo"
+
+#: settings/qml/Main.qml:2829
+#, qt-format
+msgid "%1 lines in the file"
+msgstr "linhas no arquivo: %1"
+
+#: settings/qml/Main.qml:2829
+msgid "the file is empty or missing (built-in quotes are used until then)"
+msgstr "o arquivo está vazio ou não existe (até lá, usam-se as citações embutidas)"
+
+#: settings/qml/Main.qml:2833
+msgid "Open file…"
+msgstr "Abrir arquivo…"
+
+#: settings/qml/Main.qml:2840
+#, qt-format
+msgid "File: %1 — one line = one quote; the author (or the meaning, for a word of the day) goes after \" — \". That's also how you get a Word of the Day: change the title to \"Word of the day\"."
+msgstr "Arquivo: %1 — uma linha = uma citação; o autor (ou o significado, para uma palavra do dia) vem depois de “ — ”. É assim também que se tem uma palavra do dia: mude o título para “Palavra do dia”."
+
+#: settings/qml/Main.qml:2841
+msgid "About 55 proverbs and sayings of ancient authors; the same all day, the next one tomorrow."
+msgstr "Cerca de 55 provérbios e pensamentos de autores antigos; o mesmo o dia todo, o próximo amanhã."
+
+#: settings/qml/Main.qml:2851
+msgid "Color"
+msgstr "Cor"
+
+#: settings/qml/Main.qml:2853
+msgid "yellow"
+msgstr "amarela"
+
+#: settings/qml/Main.qml:2853
+msgid "green"
+msgstr "verde"
+
+#: settings/qml/Main.qml:2854
+msgid "blue"
+msgstr "azul"
+
+#: settings/qml/Main.qml:2854
+msgid "pink"
+msgstr "rosa"
+
+#: settings/qml/Main.qml:2855
+msgid "theme"
+msgstr "a do tema"
+
+#: settings/qml/Main.qml:2879
+msgid "The text lives in ~/.local/share/wavewm/note.txt — you can also edit it in an editor and the widget follows. Esc finishes typing."
+msgstr "O texto fica em ~/.local/share/wavewm/note.txt — você também pode editá-lo em um editor e o widget acompanha. Esc termina a digitação."
+
+#: settings/qml/Main.qml:2887
+msgid "Show completed tasks too (struck through, below open ones)"
+msgstr "Mostrar também as tarefas concluídas (riscadas, abaixo das abertas)"
+
+#: settings/qml/Main.qml:2891
+msgid "Tasks live in ~/.local/share/wavewm/todo.json. On the widget: Enter adds, the circle completes, double-click edits, × deletes, \"Clear completed\" removes done ones."
+msgstr "As tarefas ficam em ~/.local/share/wavewm/todo.json. No widget: Enter adiciona, o círculo conclui, clique duplo edita, × apaga, “Limpar concluídas” remove as feitas."
+
+#: settings/qml/Main.qml:2903
+msgid "e.g. New Year"
+msgstr "ex.: Ano-Novo"
+
+#: settings/qml/Main.qml:2907
+msgid "Date and time"
+msgstr "Data e hora"
+
+#: settings/qml/Main.qml:2911
+msgid "2026-12-31 23:59 or 31.12.2026. 23:59"
+msgstr "2026-12-31 23:59 ou 31.12.2026. 23:59"
+
+#: settings/qml/Main.qml:2918
+msgid "Without a time = midnight of that day."
+msgstr "Sem hora = meia-noite desse dia."
+
+#: settings/qml/Main.qml:2929
+msgid "Desktop icons"
+msgstr "Ícones da área de trabalho"
+
+#: settings/qml/Main.qml:2930
+msgid "Shows applications and files from the Desktop folder. Icons are drawn by wavewm-desktop, which the WM starts when you turn this on."
+msgstr "Mostra aplicativos e arquivos da pasta Desktop. Os ícones são desenhados pelo wavewm-desktop, que o WM inicia quando você liga isto."
+
+#: settings/qml/Main.qml:2932
+msgid "Icon theme"
+msgstr "Tema de ícones"
+
+#: settings/qml/Main.qml:2941
+msgid "Used for desktop icons and GTK applications (e.g. Papirus). Running applications pick it up after a restart."
+msgstr "Usado nos ícones da área de trabalho e nos aplicativos GTK (ex.: Papirus). Os aplicativos abertos o adotam após reiniciar."
+
+#: settings/qml/Main.qml:2943
+msgid "Show icons"
+msgstr "Mostrar ícones"
+
+#: settings/qml/Main.qml:2956
+msgid "Aligned and locked"
+msgstr "Alinhados e travados"
+
+#: settings/qml/Main.qml:2956
+msgid "A grid, row by row. Icons can't be moved."
+msgstr "Uma grade, linha por linha. Os ícones não podem ser movidos."
+
+#: settings/qml/Main.qml:2957
+msgid "Free"
+msgstr "Livres"
+
+#: settings/qml/Main.qml:2957
+msgid "Drag an icon wherever you like; the spot is remembered."
+msgstr "Arraste um ícone para onde quiser; o lugar é lembrado."
+
+#: settings/qml/Main.qml:2994
+msgid "Icon size"
+msgstr "Tamanho dos ícones"
+
+#: settings/qml/Main.qml:3007
+msgid "~/Desktop (default)"
+msgstr "~/Desktop (padrão)"
+
+#: settings/qml/Main.qml:3020
+msgid "The count and names apply right after \"Apply\". Windows on removed workspaces move to the last remaining one. Super+1…9 switch workspaces."
+msgstr "A quantidade e os nomes valem logo após “Aplicar”. As janelas das áreas removidas vão para a última restante. Super+1…9 trocam de área de trabalho."
+
+#: settings/qml/Main.qml:3022
+msgid "Number of workspaces"
+msgstr "Número de áreas de trabalho"
+
+#: settings/qml/Main.qml:3034
+#: settings/src/shortcuts.cpp:178
+#, qt-format
+msgid "Workspace %1"
+msgstr "Área de trabalho %1"
+
+#: settings/qml/Main.qml:3047
+msgid "Qt and GTK applications"
+msgstr "Aplicativos Qt e GTK"
+
+#: settings/qml/Main.qml:3049
+msgid "The WM publishes the font, DPI, cursor and icons to GTK applications live (XSETTINGS)"
+msgstr "O WM passa a fonte, o DPI, o cursor e os ícones aos aplicativos GTK na hora (XSETTINGS)"
+
+#: settings/qml/Main.qml:3053
+msgid "Turn off if you already run xsettingsd or gnome-settings-daemon. With XSETTINGS, GTK applications follow changes right away, without a restart."
+msgstr "Desligue se você já usa xsettingsd ou gnome-settings-daemon. Com XSETTINGS, os aplicativos GTK acompanham as mudanças na hora, sem reiniciar."
+
+#: settings/qml/Main.qml:3055
+msgid "Qt application theme"
+msgstr "Tema dos aplicativos Qt"
+
+#: settings/qml/Main.qml:3064
+msgid "Applies to programs started after \"Apply\" (the WM passes them QT_QPA_PLATFORMTHEME). Needs the qt6ct package (and kvantum for Kvantum). The font and icons from these settings are also written to qt6ct.conf; Qt colors and style are chosen in qt6ct or Kvantum Manager."
+msgstr "Vale para programas iniciados após “Aplicar” (o WM lhes passa QT_QPA_PLATFORMTHEME). Requer o pacote qt6ct (e kvantum para o Kvantum). A fonte e os ícones destas configurações também são gravados no qt6ct.conf; as cores e o estilo do Qt são escolhidos no qt6ct ou no Kvantum Manager."
+
+#: settings/qml/Main.qml:3075
+msgid "Automatic"
+msgstr "Automático"
+
+#: settings/qml/Main.qml:3075
+#, qt-format
+msgid "Follow the system language (set by the installer or LANG). Currently: %1"
+msgstr "Seguir o idioma do sistema (definido pelo instalador ou pelo LANG). Atualmente: %1"
+
+#: settings/qml/Main.qml:3082
+msgid "Language of WaveWM: settings, desktop, menus, launcher, lock screen and notifications. The settings window switches right away; the rest after \"Apply\"."
+msgstr "Idioma do WaveWM: configurações, área de trabalho, menus, lançador, tela de bloqueio e notificações. A janela de configurações muda na hora; o resto, após “Aplicar”."
+
+#: settings/qml/Main.qml:3143
+msgid "For distributions and installers"
+msgstr "Para distribuições e instaladores"
+
+#: settings/qml/Main.qml:3146
+#, qt-format
+msgid "With <b>Automatic</b>, WaveWM uses the language from <tt>/etc/xdg/wavewm/appearance.toml</tt> (<tt>language = \"sr@latin\"</tt>) if present, otherwise the system locale (<tt>LANG</tt>, set by installers such as Calamares). Available codes: %1."
+msgstr "Com <b>Automático</b>, o WaveWM usa o idioma de <tt>/etc/xdg/wavewm/appearance.toml</tt> (<tt>language = \"pt_BR\"</tt>) se existir; senão, o idioma do sistema (<tt>LANG</tt>, definido por instaladores como o Calamares). Códigos disponíveis: %1."
+
+#: settings/qml/Main.qml:3169
+msgid "Apply"
+msgstr "Aplicar"
+
+#: settings/qml/Main.qml:3177
+msgid "Choose the icons folder"
+msgstr "Escolher a pasta de ícones"
+
+#: settings/qml/Main.qml:3183
+msgid "Choose the screenshots folder"
+msgstr "Escolher a pasta das capturas"
+
+#: settings/qml/Main.qml:3189
+msgid "Choose a wallpapers folder"
+msgstr "Escolher uma pasta de papéis de parede"
+
+#: settings/qml/Main.qml:3195
+msgid "Choose a wallpaper image"
+msgstr "Escolher uma imagem de papel de parede"
+
+#: settings/qml/Main.qml:3196
+msgid "Images (*.png *.jpg *.jpeg *.webp *.bmp)"
+msgstr "Imagens (*.png *.jpg *.jpeg *.webp *.bmp)"
+
+#: settings/qml/Main.qml:3209
+msgid "Unapplied changes"
+msgstr "Alterações não aplicadas"
+
+#: settings/qml/Main.qml:3214
+msgid "You changed settings but didn't click \"Apply\". Save them before closing?"
+msgstr "Você alterou configurações, mas não clicou em “Aplicar”. Salvar antes de fechar?"
+
+#: settings/qml/Main.qml:3220
+msgid "Discard"
+msgstr "Descartar"
+
+#: settings/qml/Main.qml:3222
+msgid "Apply and close"
+msgstr "Aplicar e fechar"
+
+#: settings/src/backend.cpp:570
+#: settings/src/backend.cpp:698
+#, qt-format
+msgid "Save failed: %1"
+msgstr "Falha ao salvar: %1"
+
+#: settings/src/backend.cpp:688
+#, qt-format
+msgid "Cannot create the folder for %1"
+msgstr "Não é possível criar a pasta para %1"
+
+#: settings/src/backend.cpp:704
+#, qt-format
+msgid "Saved to %1"
+msgstr "Salvo em %1"
+
+#: settings/src/backend.cpp:718
+msgid "Saved, but the window manager was not notified (needs xprop and a running WaveWM). Restart the WM or press the reload shortcut."
+msgstr "Salvo, mas o gerenciador de janelas não foi avisado (requer xprop e o WaveWM em execução). Reinicie o WM ou use o atalho de recarregar."
+
+#: settings/src/backend.cpp:721
+msgid "Applied"
+msgstr "Aplicado"
+
+#: settings/src/backend.cpp:727
+msgid "Reverted to the saved state"
+msgstr "Restaurado o estado salvo"
+
+#: settings/src/backend.cpp:790
+msgid "“Applications” submenu with categories"
+msgstr "Submenu “Aplicativos” com categorias"
+
+#: settings/src/backend.cpp:791
+msgid "Application categories (Graphics, Internet, Office…)"
+msgstr "Categorias de aplicativos (Gráficos, Internet, Escritório…)"
+
+#: settings/src/backend.cpp:792
+msgid "automatic, from installed applications"
+msgstr "automático, a partir dos aplicativos instalados"
+
+#: settings/src/backend.cpp:990
+msgid "No shortcut"
+msgstr "Sem atalho"
+
+#: settings/src/backend.cpp:1001
+msgid "(default)"
+msgstr "(padrão)"
+
+#: settings/src/backend.cpp:1079
+msgid "Run a program"
+msgstr "Executar um programa"
+
+#: settings/src/backend.cpp:1080
+#: settings/src/shortcuts.cpp:180
+msgid "Default terminal"
+msgstr "Terminal padrão"
+
+#: settings/src/backend.cpp:1080
+#: settings/src/shortcuts.cpp:181
+msgid "Default web browser"
+msgstr "Navegador padrão"
+
+#: settings/src/backend.cpp:1081
+#: settings/src/shortcuts.cpp:182
+msgid "Default file manager"
+msgstr "Gerenciador de arquivos padrão"
+
+#: settings/src/backend.cpp:1081
+#: settings/src/shortcuts.cpp:183
+msgid "Close window"
+msgstr "Fechar janela"
+
+#: settings/src/backend.cpp:1082
+#: settings/src/shortcuts.cpp:184
+msgid "Minimize window"
+msgstr "Minimizar janela"
+
+#: settings/src/backend.cpp:1082
+#: settings/src/shortcuts.cpp:185
+msgid "Maximize window"
+msgstr "Maximizar janela"
+
+#: settings/src/backend.cpp:1083
+#: settings/src/shortcuts.cpp:186
+msgid "On all workspaces (toggle)"
+msgstr "Em todas as áreas de trabalho (alternar)"
+
+#: settings/src/backend.cpp:1084
+#: settings/src/shortcuts.cpp:187
+msgid "Fullscreen"
+msgstr "Tela cheia"
+
+#: settings/src/backend.cpp:1084
+msgid "Go to workspace"
+msgstr "Ir para a área de trabalho"
+
+#: settings/src/backend.cpp:1085
+msgid "Move window to workspace"
+msgstr "Mover janela para a área de trabalho"
+
+#: settings/src/backend.cpp:1085
+#: settings/src/shortcuts.cpp:188
+msgid "Window switcher"
+msgstr "Alternador de janelas"
+
+#: settings/src/backend.cpp:1086
+#: settings/src/shortcuts.cpp:192
+msgid "Application launcher"
+msgstr "Lançador de aplicativos"
+
+#: settings/src/backend.cpp:1086
+#: settings/src/shortcuts.cpp:193
+msgid "Reload theme"
+msgstr "Recarregar tema"
+
+#: settings/src/backend.cpp:1087
+#: settings/src/shortcuts.cpp:196
+msgid "Window to the left half"
+msgstr "Janela na metade esquerda"
+
+#: settings/src/backend.cpp:1087
+#: settings/src/shortcuts.cpp:197
+msgid "Window to the right half"
+msgstr "Janela na metade direita"
+
+#: settings/src/backend.cpp:1088
+#: settings/src/shortcuts.cpp:198
+msgid "Maximize (Super+Up)"
+msgstr "Maximizar (Super+Cima)"
+
+#: settings/src/backend.cpp:1088
+#: settings/src/shortcuts.cpp:199
+msgid "Restore / minimize (Super+Down)"
+msgstr "Restaurar / minimizar (Super+Baixo)"
+
+#: settings/src/backend.cpp:1089
+#: settings/src/shortcuts.cpp:200
+msgid "Window to the top-left corner"
+msgstr "Janela no canto superior esquerdo"
+
+#: settings/src/backend.cpp:1089
+#: settings/src/shortcuts.cpp:201
+msgid "Window to the top-right corner"
+msgstr "Janela no canto superior direito"
+
+#: settings/src/backend.cpp:1090
+#: settings/src/shortcuts.cpp:202
+msgid "Window to the bottom-left corner"
+msgstr "Janela no canto inferior esquerdo"
+
+#: settings/src/backend.cpp:1090
+#: settings/src/shortcuts.cpp:203
+msgid "Window to the bottom-right corner"
+msgstr "Janela no canto inferior direito"
+
+#: settings/src/backend.cpp:1091
+#: settings/src/shortcuts.cpp:204
+msgid "Next workspace"
+msgstr "Próxima área de trabalho"
+
+#: settings/src/backend.cpp:1091
+#: settings/src/shortcuts.cpp:205
+msgid "Previous workspace"
+msgstr "Área de trabalho anterior"
+
+#: settings/src/backend.cpp:1092
+#: settings/src/shortcuts.cpp:195
+#: common/menu_defaults.h:13
+msgid "Log out"
+msgstr "Sair da sessão"
+
+#: settings/src/backend.cpp:1182
+#: crates/wm-notify/src/main.rs:578
+msgid "WaveWM notifications"
+msgstr "Notificações do WaveWM"
+
+#: settings/src/backend.cpp:1183
+msgid "This is what a test notification looks like."
+msgstr "É assim que fica uma notificação de teste."
+
+#: settings/src/backend.cpp:1200
+#: settings/src/backend.cpp:1214
+msgid "wavewm not found"
+msgstr "wavewm não encontrado"
+
+#: settings/src/backend.cpp:1206
+#, qt-format
+msgid "Now: from WavePanel — %1%2"
+msgstr "Agora: do WavePanel — %1%2"
+
+#: settings/src/backend.cpp:1208
+#, qt-format
+msgid "Now: from these settings — %1"
+msgstr "Agora: destas configurações — %1"
+
+#: settings/src/backend.cpp:1209
+msgid "Now: no location set (WavePanel has none and no city is entered here)"
+msgstr "Agora: nenhum local definido (o WavePanel não tem e nenhuma cidade foi digitada aqui)"
+
+#: settings/src/backend.cpp:1215
+msgid "Downloading…"
+msgstr "Baixando…"
+
+#: settings/src/backend.cpp:1266
+msgid "All pictures"
+msgstr "Todas as imagens"
+
+#: settings/src/defaultapps.cpp:12
+#: common/menu_defaults.h:12
+msgid "Terminal"
+msgstr "Terminal"
+
+#: settings/src/defaultapps.cpp:13
+msgid "Web browser"
+msgstr "Navegador"
+
+#: settings/src/defaultapps.cpp:16
+msgid "File manager"
+msgstr "Gerenciador de arquivos"
+
+#: settings/src/defaultapps.cpp:18
+msgid "Email"
+msgstr "E-mail"
+
+#: settings/src/defaultapps.cpp:20
+msgid "Torrent"
+msgstr "Torrent"
+
+#: settings/src/defaultapps.cpp:22
+msgid "Music (audio files)"
+msgstr "Música (arquivos de áudio)"
+
+#: settings/src/defaultapps.cpp:27
+msgid "Video"
+msgstr "Vídeo"
+
+#: settings/src/defaultapps.cpp:31
+msgid "Images"
+msgstr "Imagens"
+
+#: settings/src/defaultapps.cpp:35
+msgid "Text editor"
+msgstr "Editor de texto"
+
+#: settings/src/defaultapps.cpp:38
+msgid "PDF documents"
+msgstr "Documentos PDF"
+
+#: settings/src/defaultapps.cpp:40
+msgid "Archives (zip, tar, 7z…)"
+msgstr "Arquivos compactados (zip, tar, 7z…)"
+
+#: settings/src/shortcuts.cpp:84
+msgid "Type or record a key combination."
+msgstr "Digite ou grave uma combinação de teclas."
+
+#: settings/src/shortcuts.cpp:88
+#, qt-format
+msgid "Unknown modifier “%1” (allowed: Super, Ctrl, Alt, Shift)."
+msgstr "Modificador desconhecido “%1” (permitidos: Super, Ctrl, Alt, Shift)."
+
+#: settings/src/shortcuts.cpp:91
+#, qt-format
+msgid "The WM does not support the key “%1” in shortcuts."
+msgstr "O WM não aceita a tecla “%1” em atalhos."
+
+#: settings/src/shortcuts.cpp:94
+msgid "Add at least one modifier (Super, Ctrl or Alt); a bare key would block typing."
+msgstr "Adicione pelo menos um modificador (Super, Ctrl ou Alt); uma tecla sozinha impediria a digitação."
+
+#: settings/src/shortcuts.cpp:98
+msgid "Enter the command to run."
+msgstr "Digite o comando a executar."
+
+#: settings/src/shortcuts.cpp:102
+#, qt-format
+msgid "Unknown action “%1”."
+msgstr "Ação desconhecida “%1”."
+
+#: settings/src/shortcuts.cpp:177
+#, qt-format
+msgid "Run: %1"
+msgstr "Executar: %1"
+
+#: settings/src/shortcuts.cpp:179
+#, qt-format
+msgid "Move window to workspace %1"
+msgstr "Mover janela para a área de trabalho %1"
+
+#: settings/src/shortcuts.cpp:189
+msgid "Windows of the same application (Alt+`)"
+msgstr "Janelas do mesmo aplicativo (Alt+`)"
+
+#: settings/src/shortcuts.cpp:190
+msgid "Show desktop (hide/restore all windows)"
+msgstr "Mostrar a área de trabalho (ocultar/restaurar todas as janelas)"
+
+#: settings/src/shortcuts.cpp:191
+#: crates/wm-core/src/runner/model.rs:200
+msgid "Lock screen"
+msgstr "Bloquear a tela"
+
+#: settings/src/shortcuts.cpp:194
+msgid "Next wallpaper"
+msgstr "Próximo papel de parede"
+
+#: settings/src/shortcuts.cpp:206
+msgid "Screenshot: choose in a dialog"
+msgstr "Captura de tela: escolher em uma janela"
+
+#: settings/src/shortcuts.cpp:207
+msgid "Screenshot of the whole screen"
+msgstr "Captura da tela inteira"
+
+#: settings/src/shortcuts.cpp:208
+msgid "Screenshot of the active window"
+msgstr "Captura da janela ativa"
+
+#: settings/src/shortcuts.cpp:209
+msgid "Screenshot of an area (select with the mouse)"
+msgstr "Captura de uma área (selecionar com o mouse)"
+
+#: settings/src/shortcuts.cpp:210
+msgid "Screen recording: whole screen (toggle)"
+msgstr "Gravação de tela: tela inteira (alternar)"
+
+#: settings/src/shortcuts.cpp:211
+msgid "Screen recording: active window (toggle)"
+msgstr "Gravação de tela: janela ativa (alternar)"
+
+#: settings/src/shortcuts.cpp:212
+msgid "Screen recording: area (toggle)"
+msgstr "Gravação de tela: área (alternar)"
+
+#: desktop/qml/Desktop.qml:431
+msgid "Drag to move the widget"
+msgstr "Arraste para mover o widget"
+
+#: desktop/qml/Desktop.qml:447
+#: crates/wm-lock/src/clock.rs:34
+msgid "Sunday"
+msgstr "Domingo"
+
+#: desktop/qml/Desktop.qml:447
+#: crates/wm-lock/src/clock.rs:34
+msgid "Monday"
+msgstr "Segunda-feira"
+
+#: desktop/qml/Desktop.qml:447
+#: crates/wm-lock/src/clock.rs:34
+msgid "Tuesday"
+msgstr "Terça-feira"
+
+#: desktop/qml/Desktop.qml:447
+#: crates/wm-lock/src/clock.rs:34
+msgid "Wednesday"
+msgstr "Quarta-feira"
+
+#: desktop/qml/Desktop.qml:447
+#: crates/wm-lock/src/clock.rs:34
+msgid "Thursday"
+msgstr "Quinta-feira"
+
+#: desktop/qml/Desktop.qml:447
+#: crates/wm-lock/src/clock.rs:34
+msgid "Friday"
+msgstr "Sexta-feira"
+
+#: desktop/qml/Desktop.qml:447
+#: crates/wm-lock/src/clock.rs:34
+msgid "Saturday"
+msgstr "Sábado"
+
+#: desktop/qml/Desktop.qml:448
+#: crates/wm-lock/src/clock.rs:35
+msgid "January"
+msgstr "janeiro"
+
+#: desktop/qml/Desktop.qml:448
+#: crates/wm-lock/src/clock.rs:35
+msgid "February"
+msgstr "fevereiro"
+
+#: desktop/qml/Desktop.qml:448
+#: crates/wm-lock/src/clock.rs:35
+msgid "March"
+msgstr "março"
+
+#: desktop/qml/Desktop.qml:448
+#: crates/wm-lock/src/clock.rs:35
+msgid "April"
+msgstr "abril"
+
+#: desktop/qml/Desktop.qml:448
+#: crates/wm-lock/src/clock.rs:35
+msgid "May"
+msgstr "maio"
+
+#: desktop/qml/Desktop.qml:448
+#: crates/wm-lock/src/clock.rs:35
+msgid "June"
+msgstr "junho"
+
+#: desktop/qml/Desktop.qml:448
+#: crates/wm-lock/src/clock.rs:35
+msgid "July"
+msgstr "julho"
+
+#: desktop/qml/Desktop.qml:448
+#: crates/wm-lock/src/clock.rs:36
+msgid "August"
+msgstr "agosto"
+
+#: desktop/qml/Desktop.qml:448
+#: crates/wm-lock/src/clock.rs:36
+msgid "September"
+msgstr "setembro"
+
+#: desktop/qml/Desktop.qml:448
+#: crates/wm-lock/src/clock.rs:36
+msgid "October"
+msgstr "outubro"
+
+#: desktop/qml/Desktop.qml:448
+#: crates/wm-lock/src/clock.rs:36
+msgid "November"
+msgstr "novembro"
+
+#: desktop/qml/Desktop.qml:448
+#: crates/wm-lock/src/clock.rs:36
+msgid "December"
+msgstr "dezembro"
+
+#: desktop/qml/Desktop.qml:464
+#: crates/wm-lock/src/clock.rs:44
+#, qt-format
+msgid "%1, %3 %2"
+msgstr "%1, %2 de %3"
+
+#: desktop/qml/Desktop.qml:486
+#, qt-format
+msgid "%1 min ago"
+msgstr "há %1 min"
+
+#: desktop/qml/Desktop.qml:487
+#, qt-format
+msgid "%1 h ago"
+msgstr "há %1 h"
+
+#: desktop/qml/Desktop.qml:504
+msgid "Weather: waiting for data…\nNeeds internet and a city (Settings → Weather or WavePanel). Click to refresh."
+msgstr "Clima: aguardando dados…\nRequer internet e uma cidade (Configurações → Clima ou WavePanel). Clique para atualizar."
+
+#: desktop/qml/Desktop.qml:547
+#, qt-format
+msgid "feels like %1"
+msgstr "sensação de %1"
+
+#: desktop/qml/Desktop.qml:580
+#, qt-format
+msgid "Data from %1 (offline?)"
+msgstr "Dados de %1 (sem conexão?)"
+
+#: desktop/qml/Desktop.qml:675
+msgid "Pomodoro · work"
+msgstr "Pomodoro · trabalho"
+
+#: desktop/qml/Desktop.qml:682
+#, qt-format
+msgid "round %1/%2 · today %3"
+msgstr "rodada %1/%2 · hoje %3"
+
+#: desktop/qml/Desktop.qml:708
+msgid "Pause"
+msgstr "Pausar"
+
+#: desktop/qml/Desktop.qml:708
+msgid "Resume"
+msgstr "Retomar"
+
+#: desktop/qml/Desktop.qml:708
+msgid "Start"
+msgstr "Iniciar"
+
+#: desktop/qml/Desktop.qml:709
+msgid "Skip"
+msgstr "Pular"
+
+#: desktop/qml/Desktop.qml:710
+msgid "Reset"
+msgstr "Zerar"
+
+#: desktop/qml/Desktop.qml:758
+msgid "It's here!"
+msgstr "Chegou!"
+
+#: desktop/qml/Desktop.qml:786
+msgid "Set a date in Settings → Widgets"
+msgstr "Defina uma data em Configurações → Widgets"
+
+#: desktop/qml/Desktop.qml:815
+msgid "Add cities in Settings → Widgets."
+msgstr "Adicione cidades em Configurações → Widgets."
+
+#: desktop/qml/Desktop.qml:835
+msgid "tomorrow"
+msgstr "amanhã"
+
+#: desktop/qml/Desktop.qml:835
+msgid "yesterday"
+msgstr "ontem"
+
+#: desktop/qml/Desktop.qml:859
+#, qt-format
+msgid "changed, planned: %1"
+msgstr "alterado, previsto: %1"
+
+#: desktop/qml/Desktop.qml:879
+msgid "Enter your rotation and start day in Settings → Widgets."
+msgstr "Digite sua escala e o dia de início em Configurações → Widgets."
+
+#: desktop/qml/Desktop.qml:897
+#, qt-format
+msgid "Today: %1"
+msgstr "Hoje: %1"
+
+#: desktop/qml/Desktop.qml:906
+#, qt-format
+msgid "Tomorrow: %1"
+msgstr "Amanhã: %1"
+
+#: desktop/qml/Desktop.qml:983
+#: desktop/src/desktopbackend.cpp:61
+#: desktop/src/widgets.cpp:511
+msgid "Tea"
+msgstr "Chá"
+
+#: desktop/qml/Desktop.qml:1025
+msgid "Add teas in Settings → Widgets."
+msgstr "Adicione chás em Configurações → Widgets."
+
+#: desktop/qml/Desktop.qml:1092
+msgid "click = next"
+msgstr "clique = próxima"
+
+#: desktop/qml/Desktop.qml:1098
+#, qt-format
+msgid "“%1”"
+msgstr "“%1”"
+
+#: desktop/qml/Desktop.qml:1137
+msgid "Esc = done"
+msgstr "Esc = pronto"
+
+#: desktop/qml/Desktop.qml:1157
+msgid "Click and type…"
+msgstr "Clique e digite…"
+
+#: desktop/qml/Desktop.qml:1197
+msgid "To-do"
+msgstr "Tarefas"
+
+#: desktop/qml/Desktop.qml:1204
+#, qt-format
+msgid "%n open"
+msgid_plural "%n open"
+msgstr[0] "%n aberta"
+msgstr[1] "%n abertas"
+
+#: desktop/qml/Desktop.qml:1205
+#, qt-format
+msgid "%n done"
+msgid_plural "%n done"
+msgstr[0] "%n concluída"
+msgstr[1] "%n concluídas"
+
+#: desktop/qml/Desktop.qml:1213
+msgid "All done."
+msgstr "Tudo feito."
+
+#: desktop/qml/Desktop.qml:1213
+msgid "No tasks yet. Add the first one below."
+msgstr "Nenhuma tarefa ainda. Adicione a primeira abaixo."
+
+#: desktop/qml/Desktop.qml:1311
+msgid "+ New task (Enter)"
+msgstr "+ Nova tarefa (Enter)"
+
+#: desktop/qml/Desktop.qml:1329
+msgid "Clear completed"
+msgstr "Limpar concluídas"
+
+#: desktop/qml/Desktop.qml:1358
+#: crates/wm-capture/src/main.rs:204
+msgid "Type"
+msgstr "Tipo"
+
+#: desktop/qml/Desktop.qml:1359
+msgid "MIME"
+msgstr "MIME"
+
+#: desktop/qml/Desktop.qml:1361
+#: crates/wm-core/src/runner/model.rs:316
+msgid "File"
+msgstr "Arquivo"
+
+#: desktop/qml/Desktop.qml:1362
+msgid "Points to"
+msgstr "Aponta para"
+
+#: desktop/qml/Desktop.qml:1364
+msgid "Contains"
+msgstr "Contém"
+
+#: desktop/qml/Desktop.qml:1366
+#: crates/wm-core/src/runner/model.rs:343
+#: crates/wm-core/src/runner/model.rs:347
+msgid "Command"
+msgstr "Comando"
+
+#: desktop/qml/Desktop.qml:1367
+msgid "Description"
+msgstr "Descrição"
+
+#: desktop/qml/Desktop.qml:1368
+msgid "In terminal"
+msgstr "No terminal"
+
+#: desktop/qml/Desktop.qml:1370
+msgid "Modified"
+msgstr "Modificado"
+
+#: desktop/qml/Desktop.qml:1371
+msgid "Created"
+msgstr "Criado"
+
+#: desktop/qml/Desktop.qml:1372
+msgid "Accessed"
+msgstr "Acessado"
+
+#: desktop/qml/Desktop.qml:1373
+msgid "Owner"
+msgstr "Dono"
+
+#: desktop/qml/Desktop.qml:1374
+msgid "Permissions"
+msgstr "Permissões"
+
+#: desktop/qml/Desktop.qml:1378
+#, qt-format
+msgid "Properties — %1"
+msgstr "Propriedades — %1"
+
+#: desktop/qml/Desktop.qml:1446
+msgid "Press Enter in the field to rename"
+msgstr "Pressione Enter no campo para renomear"
+
+#: desktop/qml/Desktop.qml:1493
+msgid "Allow launching (I trust this launcher)"
+msgstr "Permitir execução (confio neste lançador)"
+
+#: desktop/qml/Desktop.qml:1494
+msgid "Allow executing the file as a program"
+msgstr "Permitir executar o arquivo como programa"
+
+#: desktop/qml/Desktop.qml:1502
+msgid "The permission can't be changed."
+msgstr "A permissão não pode ser alterada."
+
+#: desktop/qml/Desktop.qml:1511
+#: crates/wm-core/src/wm/pointer.rs:256
+msgid "Close"
+msgstr "Fechar"
+
+#: desktop/qml/Polkit.qml:11
+msgid "Authentication required — WaveWM"
+msgstr "Autenticação necessária — WaveWM"
+
+#: desktop/qml/Polkit.qml:229
+msgid "Requested by: "
+msgstr "Solicitado por:"
+
+#: desktop/qml/Polkit.qml:252
+msgid "Checking…"
+msgstr "Verificando…"
+
+#: desktop/qml/Polkit.qml:252
+#: desktop/src/polkithelpers.cpp:54
+msgid "Password"
+msgstr "Senha"
+
+#: desktop/qml/Polkit.qml:282
+#: crates/wm-lock/src/view.rs:239
+msgid "Checking the password…"
+msgstr "Verificando a senha…"
+
+#: desktop/qml/Polkit.qml:283
+#: crates/wm-lock/src/view.rs:240
+msgid "⇪  Caps Lock is on"
+msgstr "⇪  Caps Lock está ativado"
+
+#: desktop/qml/Polkit.qml:285
+msgid "Administrator authentication required"
+msgstr "Autenticação de administrador necessária"
+
+#: desktop/qml/Polkit.qml:291
+msgid "⇪ Caps Lock"
+msgstr "⇪ Caps Lock"
+
+#: desktop/qml/Polkit.qml:311
+msgid "Authenticate"
+msgstr "Autenticar"
+
+#: desktop/qml/Polkit.qml:327
+msgid "Enter confirms  ·  Esc cancels"
+msgstr "Enter confirma  ·  Esc cancela"
+
+#: desktop/qml/Polkit.qml:327
+#, qt-format
+msgid "  ·  %1 more waiting"
+msgstr "  ·  mais %1 aguardando"
+
+#: desktop/src/desktopbackend.cpp:400
+#, qt-format
+msgid "Open all (%1)"
+msgstr "Abrir todos (%1)"
+
+#: desktop/src/desktopbackend.cpp:401
+#, qt-format
+msgid "Move to trash (%1)"
+msgstr "Mover para a lixeira (%1)"
+
+#: desktop/src/desktopbackend.cpp:408
+msgid "Allow launching"
+msgstr "Permitir execução"
+
+#: desktop/src/desktopbackend.cpp:413
+msgid "Open"
+msgstr "Abrir"
+
+#: desktop/src/desktopbackend.cpp:415
+msgid "Rename…  (F2)"
+msgstr "Renomear…  (F2)"
+
+#: desktop/src/desktopbackend.cpp:417
+msgid "Move to trash"
+msgstr "Mover para a lixeira"
+
+#: desktop/src/desktopbackend.cpp:419
+msgid "Properties"
+msgstr "Propriedades"
+
+#: desktop/src/desktopbackend.cpp:516
+msgid "The icon no longer exists."
+msgstr "O ícone não existe mais."
+
+#: desktop/src/desktopbackend.cpp:518
+msgid "The name cannot be empty."
+msgstr "O nome não pode ficar vazio."
+
+#: desktop/src/desktopbackend.cpp:523
+msgid "The name cannot contain a line break."
+msgstr "O nome não pode conter quebra de linha."
+
+#: desktop/src/desktopbackend.cpp:525
+msgid "The file cannot be read."
+msgstr "Não é possível ler o arquivo."
+
+#: desktop/src/desktopbackend.cpp:530
+msgid "Writing failed (no permission?)."
+msgstr "Falha ao gravar (sem permissão?)."
+
+#: desktop/src/desktopbackend.cpp:534
+msgid "The name cannot contain “/”."
+msgstr "O nome não pode conter “/”."
+
+#: desktop/src/desktopbackend.cpp:535
+msgid "That name is not allowed."
+msgstr "Esse nome não é permitido."
+
+#: desktop/src/desktopbackend.cpp:539
+#, qt-format
+msgid "“%1” already exists."
+msgstr "“%1” já existe."
+
+#: desktop/src/desktopbackend.cpp:540
+msgid "Renaming failed (no permission?)."
+msgstr "Falha ao renomear (sem permissão?)."
+
+#: desktop/src/desktopbackend.cpp:576
+msgid "yyyy-MM-dd HH:mm"
+msgstr "dd/MM/yyyy HH:mm"
+
+#: desktop/src/desktopbackend.cpp:621
+#, qt-format
+msgid "%1 files, %2 folders"
+msgstr "%1 arquivos, %2 pastas"
+
+#: desktop/src/desktopbackend.cpp:622
+#: desktop/src/desktopbackend.cpp:623
+#, qt-format
+msgid "more than %1"
+msgstr "mais de %1"
+
+#: desktop/src/desktopbackend.cpp:626
+msgid "Application launcher (.desktop)"
+msgstr "Lançador de aplicativo (.desktop)"
+
+#: desktop/src/desktopbackend.cpp:901
+msgid "Green"
+msgstr "Chá verde"
+
+#: desktop/src/desktopbackend.cpp:901
+msgid "Black"
+msgstr "Chá preto"
+
+#: desktop/src/desktopbackend.cpp:901
+msgid "Herbal"
+msgstr "Chá de ervas"
+
+#: desktop/src/desktopbackend.cpp:901
+msgid "White"
+msgstr "Chá branco"
+
+#: desktop/src/menuitems.cpp:23
+msgid "Application categories"
+msgstr "Categorias de aplicativos"
+
+#: desktop/src/menuitems.cpp:84
+msgid "Graphics"
+msgstr "Gráficos"
+
+#: desktop/src/menuitems.cpp:85
+msgid "Games"
+msgstr "Jogos"
+
+#: desktop/src/menuitems.cpp:86
+msgid "Internet"
+msgstr "Internet"
+
+#: desktop/src/menuitems.cpp:87
+msgid "Office"
+msgstr "Escritório"
+
+#: desktop/src/menuitems.cpp:88
+msgid "Multimedia"
+msgstr "Multimídia"
+
+#: desktop/src/menuitems.cpp:89
+msgid "Science"
+msgstr "Ciência"
+
+#: desktop/src/menuitems.cpp:90
+msgid "Education"
+msgstr "Educação"
+
+#: desktop/src/menuitems.cpp:91
+msgid "Preferences"
+msgstr "Preferências"
+
+#: desktop/src/menuitems.cpp:92
+msgid "Accessories"
+msgstr "Acessórios"
+
+#: desktop/src/menuitems.cpp:93
+msgid "Development"
+msgstr "Desenvolvimento"
+
+#: desktop/src/menuitems.cpp:134
+msgid "Other"
+msgstr "Outros"
+
+#: desktop/src/polkitagent.cpp:56
+#, qt-format
+msgid "no logind session for this process (%1)"
+msgstr "nenhuma sessão do logind para este processo (%1)"
+
+#: desktop/src/polkitagent.cpp:64
+msgid "unknown error"
+msgstr "erro desconhecido"
+
+#: desktop/src/polkitagent.cpp:242
+#: desktop/src/polkitagent.cpp:244
+#: desktop/src/polkithelpers.cpp:55
+msgid "Wrong password"
+msgstr "Senha incorreta"
+
+#: desktop/src/polkitagent.cpp:243
+#: crates/wm-lock/src/view.rs:236
+#, qt-format
+msgid "Wrong password (%1×)"
+msgstr "Senha incorreta (%1×)"
+
+#: desktop/src/polkitagent.cpp:254
+msgid "Could not verify (polkit-agent-helper-1). Confirm to try again, or cancel."
+msgstr "Não foi possível verificar (polkit-agent-helper-1). Confirme para tentar de novo ou cancele."
+
+#: desktop/src/polkithelpers.cpp:57
+#, qt-format
+msgid "The account is temporarily locked after too many failed attempts: %1"
+msgstr "A conta está temporariamente bloqueada após muitas tentativas falhas: %1"
+
+#: desktop/src/widgets.cpp:224
+msgid "Pomodoro: break"
+msgstr "Pomodoro: pausa"
+
+#: desktop/src/widgets.cpp:225
+#, qt-format
+msgid "Work session %1 done. %2: %3 min."
+msgstr "Sessão de trabalho %1 concluída. %2: %3 min."
+
+#: desktop/src/widgets.cpp:236
+msgid "Pomodoro: back to work"
+msgstr "Pomodoro: de volta ao trabalho"
+
+#: desktop/src/widgets.cpp:237
+#, qt-format
+msgid "The break is over. Click “Start” for work session %1 (%2 min)."
+msgstr "A pausa acabou. Clique em “Iniciar” para a sessão de trabalho %1 (%2 min)."
+
+#: desktop/src/widgets.cpp:475
+msgid "same time"
+msgstr "mesmo horário"
+
+#: desktop/src/widgets.cpp:533
+#, qt-format
+msgid "%1 is ready"
+msgstr "Pronto: %1"
+
+#: desktop/src/widgets.cpp:533
+msgid "Take out the tea bag (or strainer) — enjoy!"
+msgstr "Tire o saquinho (ou o coador) — bom proveito!"
+
+#: desktop/src/widgets.cpp:548
+msgid "The early bird catches the worm. — proverb"
+msgstr "Deus ajuda quem cedo madruga. — provérbio"
+
+#: desktop/src/widgets.cpp:549
+msgid "No pain, no gain. — proverb"
+msgstr "Quem não arrisca não petisca. — provérbio"
+
+#: desktop/src/widgets.cpp:550
+msgid "Still waters run deep. — proverb"
+msgstr "Águas paradas são profundas. — provérbio"
+
+#: desktop/src/widgets.cpp:551
+msgid "Little by little, a little becomes a lot. — proverb"
+msgstr "De grão em grão, a galinha enche o papo. — provérbio"
+
+#: desktop/src/widgets.cpp:552
+msgid "Never put off till tomorrow what you can do today. — proverb"
+msgstr "Não deixe para amanhã o que você pode fazer hoje. — provérbio"
+
+#: desktop/src/widgets.cpp:553
+msgid "A word to the wise is enough. — proverb"
+msgstr "Para bom entendedor, meia palavra basta. — provérbio"
+
+#: desktop/src/widgets.cpp:554
+msgid "The higher you fly, the harder you fall. — proverb"
+msgstr "Quanto mais alto o voo, maior a queda. — provérbio"
+
+#: desktop/src/widgets.cpp:555
+msgid "Patience is a virtue. — proverb"
+msgstr "A paciência é uma virtude. — provérbio"
+
+#: desktop/src/widgets.cpp:556
+msgid "A good name travels far, a bad one farther. — proverb"
+msgstr "A boa fama vai longe, e a má vai mais longe ainda. — provérbio"
+
+#: desktop/src/widgets.cpp:557
+msgid "He who laughs last laughs best. — proverb"
+msgstr "Quem ri por último ri melhor. — provérbio"
+
+#: desktop/src/widgets.cpp:558
+msgid "All in good time. — proverb"
+msgstr "Cada coisa a seu tempo. — provérbio"
+
+#: desktop/src/widgets.cpp:559
+msgid "Work is the best remedy. — proverb"
+msgstr "O trabalho é o melhor remédio. — provérbio"
+
+#: desktop/src/widgets.cpp:560
+msgid "He who digs a pit for others falls into it himself. — proverb"
+msgstr "Quem cava um buraco para o outro cai nele. — provérbio"
+
+#: desktop/src/widgets.cpp:561
+msgid "Where there's a will, there's a way. — proverb"
+msgstr "Querer é poder. — provérbio"
+
+#: desktop/src/widgets.cpp:562
+msgid "Measure twice, cut once. — proverb"
+msgstr "Meça duas vezes, corte uma. — provérbio"
+
+#: desktop/src/widgets.cpp:563
+msgid "A bird in the hand is worth two in the bush. — proverb"
+msgstr "Mais vale um pássaro na mão do que dois voando. — provérbio"
+
+#: desktop/src/widgets.cpp:564
+msgid "What you can do today, don't leave for tomorrow. — proverb"
+msgstr "O que você pode fazer hoje, não deixe para amanhã. — provérbio"
+
+#: desktop/src/widgets.cpp:565
+msgid "Better to ask the way than to go astray. — proverb"
+msgstr "Quem tem boca vai a Roma. — provérbio"
+
+#: desktop/src/widgets.cpp:566
+msgid "The apple doesn't fall far from the tree. — proverb"
+msgstr "Filho de peixe, peixinho é. — provérbio"
+
+#: desktop/src/widgets.cpp:567
+msgid "Every beginning is hard. — proverb"
+msgstr "Todo começo é difícil. — provérbio"
+
+#: desktop/src/widgets.cpp:568
+msgid "It is no shame not to know; the shame is not to learn. — proverb"
+msgstr "Não é vergonha não saber; vergonha é não aprender. — provérbio"
+
+#: desktop/src/widgets.cpp:569
+msgid "A kind word opens even iron doors. — proverb"
+msgstr "Uma palavra gentil abre até portas de ferro. — provérbio"
+
+#: desktop/src/widgets.cpp:570
+msgid "All that glitters is not gold. — proverb"
+msgstr "Nem tudo que reluz é ouro. — provérbio"
+
+#: desktop/src/widgets.cpp:571
+msgid "Drop by drop, the sea is filled. — proverb"
+msgstr "Gota a gota, o mar se enche. — provérbio"
+
+#: desktop/src/widgets.cpp:572
+msgid "A friend in need is a friend indeed. — proverb"
+msgstr "É na necessidade que se conhece o amigo. — provérbio"
+
+#: desktop/src/widgets.cpp:573
+msgid "It does not matter how slowly you go as long as you do not stop. — Confucius"
+msgstr "Não importa o quão devagar você vá, desde que não pare. — Confúcio"
+
+#: desktop/src/widgets.cpp:574
+msgid "A journey of a thousand miles begins with a single step. — Lao Tzu"
+msgstr "Uma jornada de mil milhas começa com um único passo. — Lao-Tsé"
+
+#: desktop/src/widgets.cpp:575
+msgid "Knowing others is wisdom; knowing yourself is enlightenment. — Lao Tzu"
+msgstr "Conhecer os outros é sabedoria; conhecer a si mesmo é iluminação. — Lao-Tsé"
+
+#: desktop/src/widgets.cpp:576
+msgid "Nature does not hurry, yet everything is accomplished. — Lao Tzu"
+msgstr "A natureza não se apressa, e mesmo assim tudo se realiza. — Lao-Tsé"
+
+#: desktop/src/widgets.cpp:577
+msgid "Learning without thought is labor lost; thought without learning is perilous. — Confucius"
+msgstr "Aprender sem pensar é esforço perdido; pensar sem aprender é perigoso. — Confúcio"
+
+#: desktop/src/widgets.cpp:578
+msgid "Choose a job you love, and you will never have to work a day in your life. — Confucius"
+msgstr "Escolha um trabalho que você ame e não terá de trabalhar um único dia na vida. — Confúcio"
+
+#: desktop/src/widgets.cpp:579
+msgid "It is not that we have a short time to live, but that we waste a lot of it. — Seneca"
+msgstr "Não é que tenhamos pouco tempo, é que desperdiçamos muito. — Sêneca"
+
+#: desktop/src/widgets.cpp:580
+msgid "While we are postponing, life speeds by. — Seneca"
+msgstr "Enquanto adiamos, a vida passa depressa. — Sêneca"
+
+#: desktop/src/widgets.cpp:581
+msgid "Luck is what happens when preparation meets opportunity. — Seneca"
+msgstr "Sorte é o que acontece quando a preparação encontra a oportunidade. — Sêneca"
+
+#: desktop/src/widgets.cpp:582
+msgid "We suffer more often in imagination than in reality. — Seneca"
+msgstr "Sofremos mais na imaginação do que na realidade. — Sêneca"
+
+#: desktop/src/widgets.cpp:583
+msgid "You have power over your mind, not outside events. Realize this, and you will find strength. — Marcus Aurelius"
+msgstr "Você tem poder sobre sua mente, não sobre os acontecimentos externos. Perceba isso e encontrará força. — Marco Aurélio"
+
+#: desktop/src/widgets.cpp:584
+msgid "Waste no more time arguing what a good man should be. Be one. — Marcus Aurelius"
+msgstr "Não perca mais tempo discutindo como deve ser um homem bom. Seja um. — Marco Aurélio"
+
+#: desktop/src/widgets.cpp:585
+msgid "What stands in the way becomes the way. — Marcus Aurelius"
+msgstr "O que fica no caminho torna-se o caminho. — Marco Aurélio"
+
+#: desktop/src/widgets.cpp:586
+msgid "The quality of your thoughts determines the quality of your life. — Marcus Aurelius"
+msgstr "A qualidade dos seus pensamentos determina a qualidade da sua vida. — Marco Aurélio"
+
+#: desktop/src/widgets.cpp:587
+msgid "It's not what happens to you, but how you react to it that matters. — Epictetus"
+msgstr "Não é o que acontece com você, mas como você reage que importa. — Epicteto"
+
+#: desktop/src/widgets.cpp:588
+msgid "First say to yourself what you would be, and then do what you have to do. — Epictetus"
+msgstr "Primeiro diga a si mesmo o que quer ser, depois faça o que tem de fazer. — Epicteto"
+
+#: desktop/src/widgets.cpp:589
+msgid "We are what we repeatedly do. — Aristotle"
+msgstr "Somos o que fazemos repetidamente. — Aristóteles"
+
+#: desktop/src/widgets.cpp:590
+msgid "Well begun is half done. — Aristotle"
+msgstr "Bem começado é meio caminho andado. — Aristóteles"
+
+#: desktop/src/widgets.cpp:591
+msgid "The only constant in life is change. — Heraclitus"
+msgstr "A única constante na vida é a mudança. — Heráclito"
+
+#: desktop/src/widgets.cpp:592
+msgid "No man ever steps in the same river twice. — Heraclitus"
+msgstr "Ninguém se banha duas vezes no mesmo rio. — Heráclito"
+
+#: desktop/src/widgets.cpp:593
+msgid "I know that I know nothing. — Socrates"
+msgstr "Só sei que nada sei. — Sócrates"
+
+#: desktop/src/widgets.cpp:594
+msgid "The unexamined life is not worth living. — Socrates"
+msgstr "Uma vida sem reflexão não vale a pena ser vivida. — Sócrates"
+
+#: desktop/src/widgets.cpp:595
+msgid "The beginning is the most important part of the work. — Plato"
+msgstr "O começo é a parte mais importante do trabalho. — Platão"
+
+#: desktop/src/widgets.cpp:596
+msgid "He is rich who is content with little. — Epicurus"
+msgstr "Rico é quem se contenta com pouco. — Epicuro"
+
+#: desktop/src/widgets.cpp:597
+msgid "Time is the wisest counselor of all. — Pericles"
+msgstr "O tempo é o mais sábio dos conselheiros. — Péricles"
+
+#: desktop/src/widgets.cpp:598
+msgid "Dripping water hollows out stone. — Ovid"
+msgstr "A gota d’água fura a pedra. — Ovídio"
+
+#: desktop/src/widgets.cpp:599
+msgid "Fortune favors the bold. — Virgil"
+msgstr "A sorte favorece os audazes. — Virgílio"
+
+#: desktop/src/widgets.cpp:600
+msgid "Seize the day. — Horace"
+msgstr "Aproveite o dia. — Horácio"
+
+#: desktop/src/widgets.cpp:601
+msgid "Where there's a will there's a way; where there's none, there's an excuse. — proverb"
+msgstr "Quem quer arranja um jeito; quem não quer arranja uma desculpa. — provérbio"
+
+#: desktop/src/widgets.cpp:602
+msgid "A wise man doesn't say all he knows, but knows all he says. — proverb"
+msgstr "O sábio não diz tudo o que sabe, mas sabe tudo o que diz. — provérbio"
+
+#: desktop/src/widgets.cpp:603
+msgid "Good things come to those who wait. — proverb"
+msgstr "Quem espera sempre alcança. — provérbio"
+
+#: common/i18n.h:99
+msgid "English"
+msgstr "Inglês"
+
+#: common/i18n.h:99
+msgid "German"
+msgstr "Alemão"
+
+#: common/i18n.h:100
+msgid "Spanish"
+msgstr "Espanhol"
+
+#: common/i18n.h:100
+msgid "French"
+msgstr "Francês"
+
+#: common/i18n.h:101
+msgid "Polish"
+msgstr "Polonês"
+
+#: common/i18n.h:101
+msgid "Portuguese (Brazil)"
+msgstr "Português (Brasil)"
+
+#: common/i18n.h:102
+msgid "Russian"
+msgstr "Russo"
+
+#: common/i18n.h:102
+msgid "Serbian (Latin script)"
+msgstr "Sérvio (alfabeto latino)"
+
+#: common/i18n.h:103
+msgid "Serbian (Cyrillic script)"
+msgstr "Sérvio (alfabeto cirílico)"
+
+#: common/i18n.h:103
+msgid "Ukrainian"
+msgstr "Ucraniano"
+
+#: common/menu_defaults.h:12
+msgid "Files"
+msgstr "Arquivos"
+
+#: common/menu_defaults.h:12
+#: crates/wm-core/src/runner/model.rs:197
+msgid "Settings"
+msgstr "Configurações"
+
+#: common/menu_defaults.h:12
+#: crates/wm-core/src/runner/model.rs:199
+msgid "Reload settings"
+msgstr "Recarregar configurações"
+
+#: common/shifts.h:35
+msgid "Day"
+msgstr "Dia"
+
+#: common/shifts.h:36
+msgid "Night"
+msgstr "Noite"
+
+#: common/shifts.h:37
+msgid "Morning"
+msgstr "Manhã"
+
+#: common/shifts.h:38
+msgid "Afternoon"
+msgstr "Tarde"
+
+#: common/shifts.h:39
+msgid "24 hours"
+msgstr "24 horas"
+
+#: common/shifts.h:40
+msgid "After night"
+msgstr "Pós-noturno"
+
+#: common/shifts.h:41
+msgid "Day off"
+msgstr "Folga"
+
+#: common/shifts.h:42
+msgid "Vacation"
+msgstr "Férias"
+
+#: common/shifts.h:43
+msgid "Sick leave"
+msgstr "Atestado médico"
+
+#: common/shifts.h:218
+msgid "12-24-12-48 (day, night, after night, day off)"
+msgstr "12-24-12-48 (dia, noite, pós-noturno, folga)"
+
+#: common/shifts.h:219
+msgid "12 h day, 24 h off, 12 h night, 48 h off — a 4-day cycle."
+msgstr "12 h de dia, 24 h de folga, 12 h de noite, 48 h de folga — um ciclo de 4 dias."
+
+#: common/shifts.h:220
+msgid "12-24-12-72 (day, night, after night, 2 days off)"
+msgstr "12-24-12-72 (dia, noite, pós-noturno, 2 dias de folga)"
+
+#: common/shifts.h:221
+msgid "Like 12-24-12-48 with one more day off — a 5-day cycle."
+msgstr "Como 12-24-12-48 com um dia de folga a mais — um ciclo de 5 dias."
+
+#: common/shifts.h:222
+msgid "2 days, 2 nights, 4 off"
+msgstr "2 dias, 2 noites, 4 de folga"
+
+#: common/shifts.h:223
+msgid "An 8-day cycle; the first day after the second night is “after night”."
+msgstr "Um ciclo de 8 dias; o primeiro dia após a segunda noite é “pós-noturno”."
+
+#: common/shifts.h:224
+msgid "4 days on, 4 off"
+msgstr "4 dias de trabalho, 4 de folga"
+
+#: common/shifts.h:224
+msgid "An 8-day cycle."
+msgstr "Um ciclo de 8 dias."
+
+#: common/shifts.h:225
+msgid "24 hours on, 48 off"
+msgstr "24 horas de trabalho, 48 de folga"
+
+#: common/shifts.h:225
+msgid "A 24-hour duty (e.g. 08–08), then two days off."
+msgstr "Um plantão de 24 horas (ex.: 08–08), depois dois dias de folga."
+
+#: common/shifts.h:226
+msgid "24 hours on, 72 off"
+msgstr "24 horas de trabalho, 72 de folga"
+
+#: common/shifts.h:226
+msgid "A 24-hour duty, then three days off."
+msgstr "Um plantão de 24 horas, depois três dias de folga."
+
+#: common/shifts.h:227
+msgid "Three shifts, rotating weekly"
+msgstr "Três turnos, revezamento semanal"
+
+#: common/shifts.h:228
+msgid "A week of mornings, a week of afternoons, a week of nights (Mon–Fri) — a 3-week cycle."
+msgstr "Uma semana de manhã, uma de tarde, uma de noite (seg–sex) — um ciclo de 3 semanas."
+
+#: common/shifts.h:229
+msgid "Two shifts, rotating weekly"
+msgstr "Dois turnos, revezamento semanal"
+
+#: common/shifts.h:230
+msgid "A week of mornings, a week of afternoons (Mon–Fri)."
+msgstr "Uma semana de manhã, uma de tarde (seg–sex)."
+
+#: common/shifts.h:231
+msgid "Weekdays (Mon–Fri)"
+msgstr "Dias úteis (seg–sex)"
+
+#: common/shifts.h:231
+msgid "Monday to Friday, weekends off."
+msgstr "De segunda a sexta, fins de semana de folga."
+
+#: common/shifts.h:35
+msgctxt "shift"
+msgid "D"
+msgstr "D"
+
+#: common/shifts.h:36
+msgctxt "shift"
+msgid "N"
+msgstr "N"
+
+#: common/shifts.h:37
+msgctxt "shift"
+msgid "M"
+msgstr "M"
+
+#: common/shifts.h:38
+msgctxt "shift"
+msgid "A"
+msgstr "T"
+
+#: common/shifts.h:40
+msgctxt "shift"
+msgid "R"
+msgstr "PN"
+
+#: common/shifts.h:41
+msgctxt "shift"
+msgid "O"
+msgstr "F"
+
+#: common/shifts.h:42
+msgctxt "shift"
+msgid "V"
+msgstr "FÉ"
+
+#: common/shifts.h:43
+msgctxt "shift"
+msgid "SL"
+msgstr "AT"
+
+#: common/world_cities.h:14
+msgid "Belgrade"
+msgstr "Belgrado"
+
+#: common/world_cities.h:14
+msgid "London"
+msgstr "Londres"
+
+#: common/world_cities.h:14
+msgid "Dublin"
+msgstr "Dublin"
+
+#: common/world_cities.h:15
+msgid "Lisbon"
+msgstr "Lisboa"
+
+#: common/world_cities.h:15
+msgid "Paris"
+msgstr "Paris"
+
+#: common/world_cities.h:15
+msgid "Berlin"
+msgstr "Berlim"
+
+#: common/world_cities.h:16
+msgid "Vienna"
+msgstr "Viena"
+
+#: common/world_cities.h:16
+msgid "Zurich"
+msgstr "Zurique"
+
+#: common/world_cities.h:16
+msgid "Rome"
+msgstr "Roma"
+
+#: common/world_cities.h:16
+msgid "Madrid"
+msgstr "Madri"
+
+#: common/world_cities.h:17
+msgid "Amsterdam"
+msgstr "Amsterdã"
+
+#: common/world_cities.h:17
+msgid "Stockholm"
+msgstr "Estocolmo"
+
+#: common/world_cities.h:17
+msgid "Oslo"
+msgstr "Oslo"
+
+#: common/world_cities.h:18
+msgid "Warsaw"
+msgstr "Varsóvia"
+
+#: common/world_cities.h:18
+msgid "Prague"
+msgstr "Praga"
+
+#: common/world_cities.h:18
+msgid "Budapest"
+msgstr "Budapeste"
+
+#: common/world_cities.h:19
+msgid "Zagreb"
+msgstr "Zagreb"
+
+#: common/world_cities.h:19
+msgid "Ljubljana"
+msgstr "Liubliana"
+
+#: common/world_cities.h:19
+msgid "Sarajevo"
+msgstr "Sarajevo"
+
+#: common/world_cities.h:20
+msgid "Podgorica"
+msgstr "Podgorica"
+
+#: common/world_cities.h:20
+msgid "Skopje"
+msgstr "Escópia"
+
+#: common/world_cities.h:20
+msgid "Sofia"
+msgstr "Sófia"
+
+#: common/world_cities.h:21
+msgid "Bucharest"
+msgstr "Bucareste"
+
+#: common/world_cities.h:21
+msgid "Athens"
+msgstr "Atenas"
+
+#: common/world_cities.h:21
+msgid "Istanbul"
+msgstr "Istambul"
+
+#: common/world_cities.h:22
+msgid "Kyiv"
+msgstr "Kiev"
+
+#: common/world_cities.h:22
+msgid "Moscow"
+msgstr "Moscou"
+
+#: common/world_cities.h:22
+msgid "Dubai"
+msgstr "Dubai"
+
+#: common/world_cities.h:22
+msgid "Delhi"
+msgstr "Délhi"
+
+#: common/world_cities.h:23
+msgid "Bangkok"
+msgstr "Bangkok"
+
+#: common/world_cities.h:23
+msgid "Singapore"
+msgstr "Singapura"
+
+#: common/world_cities.h:23
+msgid "Beijing"
+msgstr "Pequim"
+
+#: common/world_cities.h:24
+msgid "Hong Kong"
+msgstr "Hong Kong"
+
+#: common/world_cities.h:24
+msgid "Tokyo"
+msgstr "Tóquio"
+
+#: common/world_cities.h:24
+msgid "Seoul"
+msgstr "Seul"
+
+#: common/world_cities.h:25
+msgid "Sydney"
+msgstr "Sydney"
+
+#: common/world_cities.h:25
+msgid "Perth"
+msgstr "Perth"
+
+#: common/world_cities.h:25
+msgid "Auckland"
+msgstr "Auckland"
+
+#: common/world_cities.h:26
+msgid "Cairo"
+msgstr "Cairo"
+
+#: common/world_cities.h:26
+msgid "Johannesburg"
+msgstr "Joanesburgo"
+
+#: common/world_cities.h:26
+msgid "New York"
+msgstr "Nova York"
+
+#: common/world_cities.h:27
+msgid "Toronto"
+msgstr "Toronto"
+
+#: common/world_cities.h:27
+msgid "Chicago"
+msgstr "Chicago"
+
+#: common/world_cities.h:27
+msgid "Denver"
+msgstr "Denver"
+
+#: common/world_cities.h:28
+msgid "Los Angeles"
+msgstr "Los Angeles"
+
+#: common/world_cities.h:28
+msgid "Vancouver"
+msgstr "Vancouver"
+
+#: common/world_cities.h:28
+msgid "Mexico City"
+msgstr "Cidade do México"
+
+#: common/world_cities.h:29
+msgid "Sao Paulo"
+msgstr "São Paulo"
+
+#: common/world_cities.h:29
+msgid "Buenos Aires"
+msgstr "Buenos Aires"
+
+#: crates/wm-capture/src/main.rs:194
+#: crates/wm-core/src/shot.rs:306
+#: crates/wm-core/src/runner/model.rs:198
+msgid "Screenshot"
+msgstr "Captura de tela"
+
+#: crates/wm-capture/src/main.rs:195
+msgid "Screen recording in progress"
+msgstr "Gravação de tela em andamento"
+
+#: crates/wm-capture/src/main.rs:196
+msgid "Stop (Enter)"
+msgstr "Parar (Enter)"
+
+#: crates/wm-capture/src/main.rs:197
+msgid "What to capture"
+msgstr "O que capturar"
+
+#: crates/wm-capture/src/main.rs:198
+msgid "Whole screen"
+msgstr "Tela inteira"
+
+#: crates/wm-capture/src/main.rs:199
+msgid "all monitors"
+msgstr "todos os monitores"
+
+#: crates/wm-capture/src/main.rs:200
+msgid "Active window"
+msgstr "Janela ativa"
+
+#: crates/wm-capture/src/main.rs:201
+#: crates/wm-core/src/shot.rs:220
+msgid "no active window"
+msgstr "nenhuma janela ativa"
+
+#: crates/wm-capture/src/main.rs:202
+msgid "Area"
+msgstr "Área"
+
+#: crates/wm-capture/src/main.rs:203
+msgid "select with the mouse"
+msgstr "selecionar com o mouse"
+
+#: crates/wm-capture/src/main.rs:205
+msgid "Picture  (S)"
+msgstr "Imagem  (S)"
+
+#: crates/wm-capture/src/main.rs:206
+msgid "Video  (V)"
+msgstr "Vídeo  (V)"
+
+#: crates/wm-capture/src/main.rs:207
+msgid "Video — ffmpeg missing"
+msgstr "Vídeo — falta o ffmpeg"
+
+#: crates/wm-capture/src/main.rs:208
+msgid "Delay"
+msgstr "Atraso"
+
+#: crates/wm-capture/src/main.rs:209
+msgid "now"
+msgstr "agora"
+
+#: crates/wm-capture/src/main.rs:210
+msgid "1 2 3 mode · S/V · ↑↓ delay · Esc"
+msgstr "1 2 3 modo · S/V · ↑↓ atraso · Esc"
+
+#: crates/wm-capture/src/main.rs:212
+msgid "Stop video"
+msgstr "Parar vídeo"
+
+#: crates/wm-capture/src/main.rs:213
+msgid "Record video"
+msgstr "Gravar vídeo"
+
+#: crates/wm-capture/src/main.rs:214
+msgid "Capture"
+msgstr "Capturar"
+
+#: crates/wm-capture/src/main.rs:221
+msgid "untitled"
+msgstr "sem título"
+
+#: crates/wm-core/src/osd.rs:247
+msgid "Muted"
+msgstr "Mudo"
+
+#: crates/wm-core/src/shot.rs:113
+#, qt-format
+msgid "no X server: %1"
+msgstr "sem servidor X: %1"
+
+#: crates/wm-core/src/shot.rs:221
+msgid "area selection was cancelled"
+msgstr "a seleção da área foi cancelada"
+
+#: crates/wm-core/src/shot.rs:231
+#, qt-format
+msgid "unsupported image format (%1 bytes per pixel)"
+msgstr "formato de imagem não suportado (%1 bytes por pixel)"
+
+#: crates/wm-core/src/shot.rs:319
+msgid "Screenshot saved"
+msgstr "Captura de tela salva"
+
+#: crates/wm-core/src/shot.rs:322
+msgid "Screenshot failed"
+msgstr "Falha na captura de tela"
+
+#: crates/wm-core/src/shot.rs:356
+msgid "Screen recording stopped"
+msgstr "Gravação de tela parada"
+
+#: crates/wm-core/src/shot.rs:356
+msgid "The file was saved"
+msgstr "O arquivo foi salvo"
+
+#: crates/wm-core/src/shot.rs:370
+#: crates/wm-core/src/shot.rs:371
+msgid "Screen recording"
+msgstr "Gravação de tela"
+
+#: crates/wm-core/src/shot.rs:370
+msgid "the area is too small"
+msgstr "a área é pequena demais"
+
+#: crates/wm-core/src/shot.rs:387
+msgid "Screen recording started"
+msgstr "Gravação de tela iniciada"
+
+#: crates/wm-core/src/shot.rs:387
+#, qt-format
+msgid "%1 (the same shortcut stops it)"
+msgstr "%1 (o mesmo atalho a interrompe)"
+
+#: crates/wm-core/src/shot.rs:392
+msgid "Screen recording failed"
+msgstr "Falha na gravação de tela"
+
+#: crates/wm-core/src/shot.rs:392
+#, qt-format
+msgid "needs ffmpeg (%1)"
+msgstr "requer ffmpeg (%1)"
+
+#: crates/wm-core/src/switcher.rs:308
+msgid "Alt+` windows of the application · Q close · Esc cancel"
+msgstr "Alt+` janelas do aplicativo · Q fechar · Esc cancelar"
+
+#: crates/wm-core/src/switcher.rs:308
+msgid "Q close · ←→ select · Esc cancel"
+msgstr "Q fechar · ←→ escolher · Esc cancelar"
+
+#: crates/wm-core/src/weather.rs:72
+#, qt-format
+msgid "Feels like %1 · humidity %2% · wind %3"
+msgstr "Sensação de %1 · umidade %2% · vento %3"
+
+#: crates/wm-core/src/weather.rs:83
+msgid "Clear"
+msgstr "Céu limpo"
+
+#: crates/wm-core/src/weather.rs:84
+msgid "Mostly clear"
+msgstr "Predominantemente limpo"
+
+#: crates/wm-core/src/weather.rs:85
+msgid "Partly cloudy"
+msgstr "Parcialmente nublado"
+
+#: crates/wm-core/src/weather.rs:86
+msgid "Overcast"
+msgstr "Encoberto"
+
+#: crates/wm-core/src/weather.rs:87
+msgid "Fog"
+msgstr "Neblina"
+
+#: crates/wm-core/src/weather.rs:88
+msgid "Drizzle"
+msgstr "Garoa"
+
+#: crates/wm-core/src/weather.rs:89
+msgid "Rain"
+msgstr "Chuva"
+
+#: crates/wm-core/src/weather.rs:90
+msgid "Heavy rain"
+msgstr "Chuva forte"
+
+#: crates/wm-core/src/weather.rs:91
+msgid "Snow"
+msgstr "Neve"
+
+#: crates/wm-core/src/weather.rs:92
+msgid "Heavy snow"
+msgstr "Neve forte"
+
+#: crates/wm-core/src/weather.rs:93
+msgid "Showers"
+msgstr "Pancadas de chuva"
+
+#: crates/wm-core/src/weather.rs:94
+msgid "Heavy showers"
+msgstr "Pancadas fortes"
+
+#: crates/wm-core/src/weather.rs:95
+msgid "Snow showers"
+msgstr "Pancadas de neve"
+
+#: crates/wm-core/src/weather.rs:96
+msgid "Thunderstorm"
+msgstr "Tempestade"
+
+#: crates/wm-core/src/weather.rs:97
+msgid "Thunderstorm with hail"
+msgstr "Tempestade com granizo"
+
+#: crates/wm-core/src/weather.rs:98
+msgid "Unknown"
+msgstr "Desconhecido"
+
+#: crates/wm-core/src/weather.rs:595
+msgid "No location: enter a city in Settings → Weather (or in the WavePanel weather applet)."
+msgstr "Sem local: digite uma cidade em Configurações → Clima (ou no applet de clima do WavePanel)."
+
+#: crates/wm-core/src/weather.rs:602
+msgid "City not found (or no internet)."
+msgstr "Cidade não encontrada (ou sem internet)."
+
+#: crates/wm-core/src/weather.rs:607
+msgid "Download failed (needs curl and internet)."
+msgstr "Falha no download (requer curl e internet)."
+
+#: crates/wm-core/src/runner/calc.rs:42
+#, qt-format
+msgid "invalid number “%1”"
+msgstr "número inválido “%1”"
+
+#: crates/wm-core/src/runner/calc.rs:60
+#, qt-format
+msgid "unknown character “%1”"
+msgstr "caractere desconhecido “%1”"
+
+#: crates/wm-core/src/runner/calc.rs:91
+msgid "division by zero"
+msgstr "divisão por zero"
+
+#: crates/wm-core/src/runner/calc.rs:140
+msgid "missing “)”"
+msgstr "falta “)”"
+
+#: crates/wm-core/src/runner/calc.rs:159
+#, qt-format
+msgid "unknown function “%1”"
+msgstr "função desconhecida “%1”"
+
+#: crates/wm-core/src/runner/calc.rs:167
+msgid "unexpected “;”"
+msgstr "“;” inesperado"
+
+#: crates/wm-core/src/runner/calc.rs:168
+msgid "extra “)”"
+msgstr "“)” sobrando"
+
+#: crates/wm-core/src/runner/calc.rs:169
+#, qt-format
+msgid "unexpected “%1”"
+msgstr "“%1” inesperado"
+
+#: crates/wm-core/src/runner/calc.rs:170
+msgid "incomplete expression"
+msgstr "expressão incompleta"
+
+#: crates/wm-core/src/runner/calc.rs:178
+msgid "empty expression"
+msgstr "expressão vazia"
+
+#: crates/wm-core/src/runner/calc.rs:181
+msgid "unexpected text at the end"
+msgstr "texto inesperado no fim"
+
+#: crates/wm-core/src/runner/calc.rs:182
+msgid "the result is not a number"
+msgstr "o resultado não é um número"
+
+#: crates/wm-core/src/runner/mod.rs:143
+msgid "No weather data yet"
+msgstr "Ainda sem dados do clima"
+
+#: crates/wm-core/src/runner/mod.rs:144
+msgid "Needs internet (curl) and a city: Settings → Weather, or the weather applet in WavePanel"
+msgstr "Requer internet (curl) e uma cidade: Configurações → Clima, ou o applet de clima do WavePanel"
+
+#: crates/wm-core/src/runner/mod.rs:152
+#, qt-format
+msgid "Looking up the weather for “%1”…"
+msgstr "Buscando o clima de “%1”…"
+
+#: crates/wm-core/src/runner/mod.rs:153
+#, qt-format
+msgid "No weather for “%1”"
+msgstr "Sem clima para “%1”"
+
+#: crates/wm-core/src/runner/mod.rs:154
+msgid "City not found, or no internet"
+msgstr "Cidade não encontrada, ou sem internet"
+
+#: crates/wm-core/src/runner/mod.rs:155
+#, qt-format
+msgid "Weather for “%1”"
+msgstr "Clima em “%1”"
+
+#: crates/wm-core/src/runner/mod.rs:156
+msgid "Enter: look up the temperature and forecast"
+msgstr "Enter: consultar a temperatura e a previsão"
+
+#: crates/wm-core/src/runner/mod.rs:478
+msgid "Search applications, windows, files…"
+msgstr "Pesquisar aplicativos, janelas, arquivos…"
+
+#: crates/wm-core/src/runner/mod.rs:496
+msgid "Type the name of an application, window or action (e.g. “log out”)."
+msgstr "Digite o nome de um aplicativo, janela ou ação (ex.: “sair”)."
+
+#: crates/wm-core/src/runner/mod.rs:501
+msgid "=  calculator:  = 15*1.2   (3+4)^2   20% of 150"
+msgstr "=  calculadora:  = 15*1,2   (3+4)^2   20% de 150"
+
+#: crates/wm-core/src/runner/mod.rs:502
+msgid ">  command in a terminal:  > htop"
+msgstr ">  comando no terminal:  > htop"
+
+#: crates/wm-core/src/runner/mod.rs:503
+msgid "~/  or  /  files and folders (Tab completes)"
+msgstr "~/  ou  /  arquivos e pastas (Tab completa)"
+
+#: crates/wm-core/src/runner/mod.rs:567
+msgid "Enter launch · → application actions · ↑↓ select · Esc close"
+msgstr "Enter abrir · → ações do aplicativo · ↑↓ escolher · Esc fechar"
+
+#: crates/wm-core/src/runner/mod.rs:568
+msgid "Enter copies the result · Esc close"
+msgstr "Enter copia o resultado · Esc fechar"
+
+#: crates/wm-core/src/runner/mod.rs:569
+msgid "Enter copies · “weather City” for another city · Esc close"
+msgstr "Enter copia · “tempo Cidade” para outra cidade · Esc fechar"
+
+#: crates/wm-core/src/runner/mod.rs:570
+msgid "Enter look up the weather · Esc close"
+msgstr "Enter consultar o clima · Esc fechar"
+
+#: crates/wm-core/src/runner/mod.rs:571
+msgid "Enter in a terminal · Shift+Enter without a terminal · Esc close"
+msgstr "Enter no terminal · Shift+Enter sem terminal · Esc fechar"
+
+#: crates/wm-core/src/runner/mod.rs:572
+msgid "Enter open · Tab complete · ↑↓ select · Esc close"
+msgstr "Enter abrir · Tab completar · ↑↓ escolher · Esc fechar"
+
+#: crates/wm-core/src/runner/mod.rs:573
+msgid "Enter switch to the window · ↑↓ select · Esc close"
+msgstr "Enter ir para a janela · ↑↓ escolher · Esc fechar"
+
+#: crates/wm-core/src/runner/mod.rs:574
+msgid "Enter launch · ← back · Esc back"
+msgstr "Enter abrir · ← voltar · Esc voltar"
+
+#: crates/wm-core/src/runner/mod.rs:575
+msgid "Enter launch · ↑↓ select · = calculator · > command · ~/ files · Esc close"
+msgstr "Enter abrir · ↑↓ escolher · = calculadora · > comando · ~/ arquivos · Esc fechar"
+
+#: crates/wm-core/src/runner/model.rs:197
+msgid "Themes, shortcuts, mouse, keyboard…"
+msgstr "Temas, atalhos, mouse, teclado…"
+
+#: crates/wm-core/src/runner/model.rs:198
+msgid "Whole screen, window or area"
+msgstr "Tela inteira, janela ou área"
+
+#: crates/wm-core/src/runner/model.rs:199
+msgid "Reload the theme and settings"
+msgstr "Recarregar o tema e as configurações"
+
+#: crates/wm-core/src/runner/model.rs:201
+msgid "End the WaveWM session"
+msgstr "Encerrar a sessão do WaveWM"
+
+#: crates/wm-core/src/runner/model.rs:202
+msgid "Suspend"
+msgstr "Suspender"
+
+#: crates/wm-core/src/runner/model.rs:203
+msgid "Restart"
+msgstr "Reiniciar"
+
+#: crates/wm-core/src/runner/model.rs:204
+msgid "Shut down"
+msgstr "Desligar"
+
+#: crates/wm-core/src/runner/model.rs:259
+#: crates/wm-core/src/runner/model.rs:259
+#: crates/wm-core/src/runner/model.rs:272
+msgid "Application"
+msgstr "Aplicativo"
+
+#: crates/wm-core/src/runner/model.rs:269
+#, qt-format
+msgid "Launch %1"
+msgstr "Abrir %1"
+
+#: crates/wm-core/src/runner/model.rs:280
+msgid "Action"
+msgstr "Ação"
+
+#: crates/wm-core/src/runner/model.rs:341
+msgid "Type a command"
+msgstr "Digite um comando"
+
+#: crates/wm-core/src/runner/model.rs:342
+msgid "e.g. > htop  (Enter = in a terminal, Shift+Enter = without a terminal)"
+msgstr "ex.: > htop  (Enter = no terminal, Shift+Enter = sem terminal)"
+
+#: crates/wm-core/src/runner/model.rs:346
+msgid "Run in a terminal"
+msgstr "Executar no terminal"
+
+#: crates/wm-core/src/runner/model.rs:348
+msgid "Run without a terminal"
+msgstr "Executar sem terminal"
+
+#: crates/wm-core/src/runner/model.rs:369
+msgid "Recent command (in a terminal)"
+msgstr "Comando recente (no terminal)"
+
+#: crates/wm-core/src/runner/model.rs:402
+#, qt-format
+msgid "Open window · %1 · minimized"
+msgstr "Janela aberta · %1 · minimizada"
+
+#: crates/wm-core/src/runner/model.rs:403
+#, qt-format
+msgid "Open window · %1"
+msgstr "Janela aberta · %1"
+
+#: crates/wm-core/src/runner/model.rs:405
+msgid "Window"
+msgstr "Janela"
+
+#: crates/wm-core/src/runner/model.rs:431
+#, qt-format
+msgid "%1   ·   Enter copies the result"
+msgstr "%1   ·   Enter copia o resultado"
+
+#: crates/wm-core/src/runner/model.rs:432
+#: crates/wm-core/src/runner/model.rs:436
+msgid "Calculator"
+msgstr "Calculadora"
+
+#: crates/wm-core/src/runner/model.rs:434
+msgid "Type a calculation"
+msgstr "Digite um cálculo"
+
+#: crates/wm-core/src/runner/model.rs:435
+msgid "e.g. = 15*1.2   (3+4)^2   20% of 150   sqrt(2)"
+msgstr "ex.: = 15*1,2   (3+4)^2   20% de 150   sqrt(2)"
+
+#: crates/wm-core/src/wm/frames.rs:66
+#, qt-format
+msgid "%1 (not responding)"
+msgstr "%1 (não responde)"
+
+#: crates/wm-core/src/wm/pointer.rs:241
+msgid "Minimize"
+msgstr "Minimizar"
+
+#: crates/wm-core/src/wm/pointer.rs:251
+#, qt-format
+msgid "Move to: %1"
+msgstr "Mover para: %1"
+
+#: crates/wm-lock/src/auth.rs:83
+#, qt-format
+msgid "%1 lacks the required functions"
+msgstr "faltam a %1 as funções necessárias"
+
+#: crates/wm-lock/src/auth.rs:94
+msgid "libpam not found (package pam)"
+msgstr "libpam não encontrada (pacote pam)"
+
+#: crates/wm-lock/src/auth.rs:100
+msgid "invalid user name"
+msgstr "nome de usuário inválido"
+
+#: crates/wm-lock/src/auth.rs:115
+#, qt-format
+msgid "pam_start failed (%1)"
+msgstr "falha no pam_start (%1)"
+
+#: crates/wm-lock/src/view.rs:110
+msgid "Type your password and press Enter  ·  Esc clears"
+msgstr "Digite sua senha e pressione Enter  ·  Esc apaga"
+
+#: crates/wm-lock/src/view.rs:237
+#, qt-format
+msgid "Verification failed: %1"
+msgstr "Falha na verificação: %1"
+
+#: crates/wm-lock/src/view.rs:241
+msgid "Locked"
+msgstr "Bloqueado"
+
+#: crates/wm-notify/src/main.rs:579
+msgid "This is how a notification looks in your theme. <b>Bold</b>, <i>italic</i> and buttons below."
+msgstr "É assim que uma notificação aparece no seu tema. <b>Negrito</b>, <i>itálico</i> e botões abaixo."
+
+#: crates/wm-notify/src/render.rs:200
+msgid "Notification"
+msgstr "Notificação"

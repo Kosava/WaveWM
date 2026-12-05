@@ -1,0 +1,20 @@
+[package]
+name = "wm-capture"
+version.workspace = true
+license.workspace = true
+edition.workspace = true
+description = "wavewm-capture: dijalog za snimanje ekrana (Print) u Rustu i Slintu, u bojama teme WM-a"
+
+[[bin]]
+name = "wavewm-capture"
+path = "src/main.rs"
+
+[dependencies]
+wm-i18n     = { path = "../wm-i18n" }
+wm-config = { path = "../wm-config" }
+wm-theme  = { path = "../wm-theme" }
+x11rb     = { workspace = true }
+slint = { version = "1.19", default-features = false, features = ["std", "compat-1-2", "backend-winit-x11", "renderer-software", "unstable-winit-030"] }
+
+[build-dependencies]
+slint-build = "1.19"

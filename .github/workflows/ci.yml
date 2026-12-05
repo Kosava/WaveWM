@@ -1,0 +1,92 @@
+# WaveWM CI: clippy with no warnings, Rust tests, Qt tests (offscreen), translation catalog check
+# and X11 smoke tests under Xvfb — all in an Arch Linux container, like on a real machine.
+name: CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    container: archlinux:latest
+    timeout-minutes: 45
+    steps:
+      - name: Packages
+        run: |
+          pacman -Syu --noconfirm --needed \
+            base-devel git rust cmake pkgconf \
+            cairo pango fontconfig libx11 libxcursor libxi libxkbcommon-x11 pam dbus curl \
+            qt6-base qt6-declarative \
+            xorg-server-xvfb xorg-xprop xorg-xrandr xdotool python python-xlib python-pillow \
+            ffmpeg imagemagick glib2 procps-ng ttf-dejavu polkit python-gobject gtk3 cargo-audit
+
+      - uses: actions/checkout@v4
+
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cargo/registry
+            ~/.cargo/git
+            target
+          key: cargo-${{ hashFiles('Cargo.lock') }}
+
+      - name: Clippy (no warnings)
+        run: cargo clippy --workspace --all-targets -- -D warnings
+
+      - name: Known vulnerabilities in dependencies (RustSec)
+        run: cargo audit
+
+      - name: Rust tests
+        run: cargo test --release --workspace
+
+      - name: Translations (every string has a Serbian translation)
+        run: python3 tools/i18n/extract.py --check
+
+      - name: Qt settings — build and tests
+        run: |
+          cmake -S settings -B build/settings -DCMAKE_BUILD_TYPE=Release
+          cmake --build build/settings -j"$(nproc)"
+          QT_QPA_PLATFORM=offscreen build/settings/settings_tests
+
+      - name: Qt desktop — build and tests
+        run: |
+          cmake -S desktop -B build/desktop -DCMAKE_BUILD_TYPE=Release
+          cmake --build build/desktop -j"$(nproc)"
+          QT_QPA_PLATFORM=offscreen build/desktop/desktop_tests
+
+      - name: Debug build for the smoke tests
+        run: cargo build --workspace
+
+      - name: X11 smoke tests (Xvfb)
+        run: |
+          sh tests/cli_smoke.sh
+          sh tests/p2_smoke.sh
+          sh tests/undecorated_smoke.sh
+          sh tests/rules_smoke.sh
+          sh tests/tray_smoke.sh
+          sh tests/interaction_smoke.sh
+          sh tests/hostile_smoke.sh
+          sh tests/audit_smoke.sh
+          sh tests/runner_switcher_smoke.sh
+          sh tests/xi2_smoke.sh
+          sh tests/wallpaper_smoke.sh
+          dbus-run-session -- true && sh tests/screen_smoke.sh
+          sh tests/live_settings_smoke.sh
+          sh tests/shot_smoke.sh
+          sh tests/lock_smoke.sh
+          sh tests/notify_smoke.sh
+          WAVEWM_DESKTOP_DIR=build/desktop sh tests/widgets_smoke.sh
+          WAVEWM_DESKTOP_DIR=build/desktop sh tests/polkit_smoke.sh
+          WAVEWM_DESKTOP_DIR=build/desktop sh tests/startup_flicker_smoke.sh
+          WAVEWM_DESKTOP_DIR=build/desktop sh tests/desktop_socket_smoke.sh
+          dbus-run-session -- sh tests/memory_smoke.sh
+
+      - name: Packaging (three PKGBUILDs agree, .SRCINFO fresh, every linked library is in depends)
+        run: BIN_DIRS="target/debug build/settings build/desktop" bash tests/packaging_check.sh
+
+      - name: Logs on failure
+        if: failure()
+        run: |
+          for f in /tmp/wavewm-*.log; do echo "=== $f"; tail -n 80 "$f"; done

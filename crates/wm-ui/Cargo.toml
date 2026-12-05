@@ -1,0 +1,16 @@
+[package]
+name    = "wm-ui"
+version.workspace = true
+license.workspace = true
+edition.workspace = true
+
+# Zajedničko crtanje za WM prozore (runner, Alt+Tab), zaključavanje ekrana i obavještenja.
+[dependencies]
+x11rb      = { workspace = true, features = ["render", "composite"] }
+log        = { workspace = true }
+anyhow     = { workspace = true }
+wm-theme   = { path = "../wm-theme" }
+cairo-rs   = { version = "0.20", features = ["png"] }
+pango      = "0.20"
+pangocairo = "0.20"
+resvg      = { version = "0.45", default-features = false }

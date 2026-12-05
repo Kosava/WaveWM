@@ -1,0 +1,3826 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: WaveWM\n"
+"Language: sr@latin\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"X-Language-Name: Srpski (latinica)\n"
+
+#: settings/qml/Main.qml:23
+msgid "WaveWM Settings"
+msgstr "WaveWM postavke"
+
+#: settings/qml/Main.qml:58
+msgid "never"
+msgstr "nikad"
+
+#: settings/qml/Main.qml:58
+#: settings/qml/Main.qml:59
+#: settings/qml/Main.qml:2338
+#, qt-format
+msgid "%1 min"
+msgstr "%1 min"
+
+#: settings/qml/Main.qml:59
+#, qt-format
+msgid "%1 h"
+msgstr "%1 h"
+
+#: settings/qml/Main.qml:61
+msgid "Off"
+msgstr "Isključen"
+
+#: settings/qml/Main.qml:61
+msgid "Slight (recommended)"
+msgstr "Slab (preporučeno)"
+
+#: settings/qml/Main.qml:62
+msgid "Medium"
+msgstr "Srednji"
+
+#: settings/qml/Main.qml:62
+msgid "Full (sharp, coarse)"
+msgstr "Pun (oštro, grubo)"
+
+#: settings/qml/Main.qml:63
+msgid "Grayscale (OLED, unusual panels)"
+msgstr "Sivo (OLED, neobični ekrani)"
+
+#: settings/qml/Main.qml:63
+msgid "RGB (most LCD screens)"
+msgstr "RGB (većina LCD ekrana)"
+
+#: settings/qml/Main.qml:64
+msgid "BGR"
+msgstr "BGR"
+
+#: settings/qml/Main.qml:64
+msgid "Vertical RGB"
+msgstr "Vertikalno RGB"
+
+#: settings/qml/Main.qml:64
+msgid "Vertical BGR"
+msgstr "Vertikalno BGR"
+
+#: settings/qml/Main.qml:65
+msgid "No filter"
+msgstr "Bez filtera"
+
+#: settings/qml/Main.qml:65
+#: settings/qml/Main.qml:1870
+#: settings/qml/Main.qml:3011
+msgid "Default"
+msgstr "Podrazumevani"
+
+#: settings/qml/Main.qml:65
+msgid "Light"
+msgstr "Lagani"
+
+#: settings/qml/Main.qml:66
+msgid "Leave as is"
+msgstr "Ne diraj"
+
+#: settings/qml/Main.qml:66
+msgid "qt6ct"
+msgstr "qt6ct"
+
+#: settings/qml/Main.qml:67
+msgid "Kvantum (via qt6ct)"
+msgstr "Kvantum (preko qt6ct)"
+
+#: settings/qml/Main.qml:67
+msgid "Follow GTK theme"
+msgstr "Prati GTK temu"
+
+#: settings/qml/Main.qml:74
+msgid "Clock and date"
+msgstr "Sat i datum"
+
+#: settings/qml/Main.qml:74
+msgid "A large clock and today's date."
+msgstr "Veliki sat i današnji datum."
+
+#: settings/qml/Main.qml:75
+#: settings/qml/Main.qml:136
+#: settings/qml/Main.qml:2027
+msgid "Weather"
+msgstr "Vreme"
+
+#: settings/qml/Main.qml:75
+msgid "Current weather and a 3-day forecast; click the widget to refresh."
+msgstr "Trenutno vreme i prognoza za 3 dana; klik na widget osvežava."
+
+#: settings/qml/Main.qml:76
+#: settings/qml/Main.qml:137
+#: desktop/src/menuitems.cpp:94
+msgid "System"
+msgstr "Sistem"
+
+#: settings/qml/Main.qml:76
+msgid "Rings for CPU, memory and temperature; updated every 2 s."
+msgstr "Prstenovi za procesor, memoriju i temperaturu; osvežava se na 2 s."
+
+#: settings/qml/Main.qml:77
+msgid "Pomodoro"
+msgstr "Pomodoro"
+
+#: settings/qml/Main.qml:77
+msgid "A timer for focused work blocks, with breaks, a notification and a sound."
+msgstr "Tajmer za rad u blokovima, sa pauzama, obaveštenjem i zvukom."
+
+#: settings/qml/Main.qml:78
+#: desktop/qml/Desktop.qml:771
+msgid "Countdown"
+msgstr "Odbrojavanje"
+
+#: settings/qml/Main.qml:78
+msgid "Time left until a deadline, a trip or a holiday."
+msgstr "Koliko je ostalo do roka, puta ili praznika."
+
+#: settings/qml/Main.qml:79
+#: desktop/qml/Desktop.qml:1129
+msgid "Note"
+msgstr "Beleška"
+
+#: settings/qml/Main.qml:79
+msgid "A sticky note: click and type, it saves itself."
+msgstr "Sticky beleška: klikneš i pišeš, čuva se sama."
+
+#: settings/qml/Main.qml:80
+msgid "To-do list"
+msgstr "Zadaci (To-Do)"
+
+#: settings/qml/Main.qml:80
+msgid "A short task list: Enter adds, the circle completes, double-click edits."
+msgstr "Kratka lista zadataka: Enter dodaje, kružić završava, dvoklik menja."
+
+#: settings/qml/Main.qml:81
+#: desktop/qml/Desktop.qml:811
+msgid "World clock"
+msgstr "Svetski sat"
+
+#: settings/qml/Main.qml:81
+msgid "The time in other cities, the hour difference and day/night."
+msgstr "Koliko je sati u drugim gradovima, razlika u satima i dan/noć."
+
+#: settings/qml/Main.qml:82
+#: desktop/qml/Desktop.qml:875
+msgid "Shifts"
+msgstr "Smene"
+
+#: settings/qml/Main.qml:82
+msgid "A repeating shift rotation: today, tomorrow and the next 7 days."
+msgstr "Raspored smena koji se ponavlja: danas, sutra i narednih 7 dana."
+
+#: settings/qml/Main.qml:83
+msgid "Tea timer"
+msgstr "Tajmer za čaj"
+
+#: settings/qml/Main.qml:83
+msgid "Click a kind of tea; when it's done you get a notification and a sound."
+msgstr "Klikneš vrstu čaja; kad istekne — obaveštenje i zvuk."
+
+#: settings/qml/Main.qml:84
+#: settings/qml/Main.qml:2803
+#: desktop/src/desktopbackend.cpp:902
+msgid "Quote of the day"
+msgstr "Citat dana"
+
+#: settings/qml/Main.qml:84
+msgid "A new quote or proverb every day (or your own word of the day); click for the next one."
+msgstr "Svaki dan novi citat ili poslovica (ili tvoje reči dana); klik = sledeći."
+
+#: settings/qml/Main.qml:118
+msgid "Appearance"
+msgstr "Izgled"
+
+#: settings/qml/Main.qml:119
+#: settings/qml/Main.qml:1024
+msgid "Theme"
+msgstr "Tema"
+
+#: settings/qml/Main.qml:119
+msgid "colors titlebar title bar buttons theme"
+msgstr "boje titlebar naslovna traka dugmad tema"
+
+#: settings/qml/Main.qml:120
+msgid "Wallpaper"
+msgstr "Pozadina"
+
+#: settings/qml/Main.qml:120
+msgid "image picture slideshow wallpaper background folder monitor"
+msgstr "slika slajd šou pozadina wallpaper folder monitor"
+
+#: settings/qml/Main.qml:121
+msgid "Fonts"
+msgstr "Fontovi"
+
+#: settings/qml/Main.qml:121
+msgid "text font hinting antialiasing dpi"
+msgstr "slova font hinting antialiasing dpi"
+
+#: settings/qml/Main.qml:122
+#: settings/qml/Main.qml:1021
+msgid "Cursor"
+msgstr "Kursor"
+
+#: settings/qml/Main.qml:122
+msgid "pointer mouse size cursor theme"
+msgstr "pokazivač miš veličina tema kursora"
+
+#: settings/qml/Main.qml:123
+msgid "Application style"
+msgstr "Stil aplikacija"
+
+#: settings/qml/Main.qml:123
+msgid "qt gtk qt6ct kvantum icons application style"
+msgstr "qt gtk qt6ct kvantum ikone stil programa"
+
+#: settings/qml/Main.qml:124
+msgid "Windows"
+msgstr "Prozori"
+
+#: settings/qml/Main.qml:125
+msgid "Behavior"
+msgstr "Ponašanje"
+
+#: settings/qml/Main.qml:125
+msgid "focus snap tiling title bar border alt tab animations osd"
+msgstr "fokus snap lepljenje naslovna traka ivica alt tab animacije osd"
+
+#: settings/qml/Main.qml:126
+#: settings/qml/Main.qml:3019
+msgid "Workspaces"
+msgstr "Radni prostori"
+
+#: settings/qml/Main.qml:126
+msgid "desktops count names workspaces"
+msgstr "desktop broj imena prostori"
+
+#: settings/qml/Main.qml:127
+msgid "Rules"
+msgstr "Pravila"
+
+#: settings/qml/Main.qml:127
+msgid "rules application class title always on top"
+msgstr "pravila aplikacija klasa naslov uvek iznad"
+
+#: settings/qml/Main.qml:128
+msgid "Keyboard & Mouse"
+msgstr "Tastatura i miš"
+
+#: settings/qml/Main.qml:129
+msgid "Keyboard"
+msgstr "Tastatura"
+
+#: settings/qml/Main.qml:129
+msgid "layout language cyrillic latin caps lock"
+msgstr "raspored jezik ćirilica latinica caps lock"
+
+#: settings/qml/Main.qml:130
+#: settings/qml/Main.qml:979
+msgid "Mouse & Touchpad"
+msgstr "Miš i touchpad"
+
+#: settings/qml/Main.qml:130
+msgid "speed scroll left-handed tap touchpad"
+msgstr "brzina skrol levoruki tap touchpad"
+
+#: settings/qml/Main.qml:131
+msgid "Shortcuts"
+msgstr "Prečice"
+
+#: settings/qml/Main.qml:131
+msgid "shortcuts keys combinations win super hotkeys"
+msgstr "prečice tasteri kombinacije win super"
+
+#: settings/qml/Main.qml:132
+msgid "Desktop"
+msgstr "Radna površina"
+
+#: settings/qml/Main.qml:133
+#: settings/qml/Main.qml:2091
+msgid "Widgets"
+msgstr "Widgeti"
+
+#: settings/qml/Main.qml:133
+msgid "widget clock system pomodoro note todo shifts tea quote world clock"
+msgstr "widget sat sistem pomodoro beleška zadaci smene čaj citat svetski sat"
+
+#: settings/qml/Main.qml:134
+msgid "Icons"
+msgstr "Ikonice"
+
+#: settings/qml/Main.qml:134
+msgid "icons desktop files grid"
+msgstr "ikonice desktop fajlovi mreža"
+
+#: settings/qml/Main.qml:135
+msgid "Menu"
+msgstr "Meni"
+
+#: settings/qml/Main.qml:135
+msgid "menu right click openbox categories"
+msgstr "meni desni klik openbox kategorije"
+
+#: settings/qml/Main.qml:136
+msgid "weather forecast city temperature runner"
+msgstr "vreme prognoza grad temperatura runner"
+
+#: settings/qml/Main.qml:138
+#: settings/qml/Main.qml:1969
+msgid "Screen"
+msgstr "Ekran"
+
+#: settings/qml/Main.qml:138
+msgid "blank lock screensaver screen saver dpms idle"
+msgstr "gašenje zaključavanje čuvar ekrana dpms neaktivnost"
+
+#: settings/qml/Main.qml:139
+#: settings/qml/Main.qml:1903
+msgid "Notifications"
+msgstr "Obaveštenja"
+
+#: settings/qml/Main.qml:139
+msgid "notifications do not disturb"
+msgstr "obaveštenja ne uznemiravaj notifikacije"
+
+#: settings/qml/Main.qml:140
+#: desktop/src/menuitems.cpp:23
+msgid "Applications"
+msgstr "Programi"
+
+#: settings/qml/Main.qml:140
+msgid "default terminal browser files polkit password"
+msgstr "podrazumevani terminal pretraživač fajlovi polkit lozinka"
+
+#: settings/qml/Main.qml:141
+msgid "Startup"
+msgstr "Pokretanje"
+
+#: settings/qml/Main.qml:141
+msgid "autostart login startup programs"
+msgstr "autostart pri prijavi pokretanje programa"
+
+#: settings/qml/Main.qml:142
+#: settings/qml/Main.qml:1858
+msgid "Screenshots"
+msgstr "Snimanje ekrana"
+
+#: settings/qml/Main.qml:142
+msgid "screenshot capture video recording print"
+msgstr "snimak screenshot video print"
+
+#: settings/qml/Main.qml:143
+#: settings/qml/Main.qml:3071
+msgid "Language"
+msgstr "Jezik"
+
+#: settings/qml/Main.qml:143
+msgid "language translation english serbian locale"
+msgstr "jezik prevod engleski srpski lokalizacija"
+
+#: settings/qml/Main.qml:187
+#: settings/qml/Main.qml:968
+#: settings/qml/Main.qml:1430
+msgid "leave"
+msgstr "ne diraj"
+
+#: settings/qml/Main.qml:187
+#: desktop/qml/Desktop.qml:1368
+msgid "yes"
+msgstr "da"
+
+#: settings/qml/Main.qml:187
+#: desktop/qml/Desktop.qml:1368
+msgid "no"
+msgstr "ne"
+
+#: settings/qml/Main.qml:190
+#, qt-format
+msgid "class: %1"
+msgstr "klasa: %1"
+
+#: settings/qml/Main.qml:191
+#, qt-format
+msgid "title contains: %1"
+msgstr "naslov sadrži: %1"
+
+#: settings/qml/Main.qml:193
+#, qt-format
+msgid "workspace %1"
+msgstr "prostor %1"
+
+#: settings/qml/Main.qml:195
+msgid "always on top"
+msgstr "uvek iznad"
+
+#: settings/qml/Main.qml:195
+msgid "never on top"
+msgstr "nikad iznad"
+
+#: settings/qml/Main.qml:196
+msgid "on all workspaces"
+msgstr "na svim prostorima"
+
+#: settings/qml/Main.qml:196
+msgid "on one workspace only"
+msgstr "samo na jednom prostoru"
+
+#: settings/qml/Main.qml:197
+msgid "with title bar"
+msgstr "sa naslovnom trakom"
+
+#: settings/qml/Main.qml:197
+msgid "without title bar"
+msgstr "bez naslovne trake"
+
+#: settings/qml/Main.qml:198
+msgid "maximized"
+msgstr "maksimizovan"
+
+#: settings/qml/Main.qml:198
+msgid "not maximized"
+msgstr "nije maksimizovan"
+
+#: settings/qml/Main.qml:199
+msgid "hidden from the panel"
+msgstr "skriven u panelu"
+
+#: settings/qml/Main.qml:199
+msgid "shown in the panel"
+msgstr "vidljiv u panelu"
+
+#: settings/qml/Main.qml:200
+msgid "nothing changes"
+msgstr "ništa se ne menja"
+
+#: settings/qml/Main.qml:465
+msgid "Search…  (Ctrl+F)"
+msgstr "Pretraži…  (Ctrl+F)"
+
+#: settings/qml/Main.qml:508
+#: crates/wm-core/src/runner/mod.rs:498
+msgid "Nothing found."
+msgstr "Ništa nije pronađeno."
+
+#: settings/qml/Main.qml:633
+msgid "Window themes"
+msgstr "Teme prozora"
+
+#: settings/qml/Main.qml:634
+msgid "The theme sets the title bar (gradient, title, buttons), window borders and panel colors. Click a theme to select it; \"Apply\" puts it on screen."
+msgstr "Tema određuje naslovnu traku (gradijent, naslov, dugmad), ivice prozora i boje panela. Klik na temu je odmah bira; „Primeni“ je pokazuje na ekranu."
+
+#: settings/qml/Main.qml:638
+msgid "Search themes…"
+msgstr "Traži temu…"
+
+#: settings/qml/Main.qml:683
+msgid "Desktop wallpaper"
+msgstr "Pozadina radne površine"
+
+#: settings/qml/Main.qml:684
+msgid "The WM sets the wallpaper itself (no feh needed), separately for each monitor; transparent terminals and the panel see it too. With no image or folder chosen, the WM leaves the background alone."
+msgstr "Pozadinu postavlja sam WM (bez feh-a), posebno za svaki monitor; vide je i prozirni terminali i panel. Bez izabrane slike i foldera WM ne dira pozadinu."
+
+#: settings/qml/Main.qml:687
+msgid "Single image"
+msgstr "Jedna slika"
+
+#: settings/qml/Main.qml:688
+msgid "From folders"
+msgstr "Iz foldera"
+
+#: settings/qml/Main.qml:698
+msgid "/path/to/image.jpg"
+msgstr "/putanja/do/slike.jpg"
+
+#: settings/qml/Main.qml:704
+#: settings/qml/Main.qml:1869
+#: settings/qml/Main.qml:3010
+msgid "Choose…"
+msgstr "Izaberi…"
+
+#: settings/qml/Main.qml:705
+#: settings/qml/Main.qml:719
+#: settings/qml/Main.qml:1284
+msgid "Remove"
+msgstr "Ukloni"
+
+#: settings/qml/Main.qml:723
+msgid "Add folder…"
+msgstr "Dodaj folder…"
+
+#: settings/qml/Main.qml:727
+msgid "Add WaveWM wallpapers"
+msgstr "Dodaj WaveWM pozadine"
+
+#: settings/qml/Main.qml:732
+msgid "Add a folder with images. Every subfolder is its own category (e.g. Nature / Mountains)."
+msgstr "Dodaj folder sa slikama. Svaki podfolder je posebna kategorija (npr. Priroda / Planine)."
+
+#: settings/qml/Main.qml:733
+msgid "Images: JPEG, PNG, WebP, BMP. Subfolders are categories."
+msgstr "Slike: JPEG, PNG, WebP, BMP. Podfolderi su kategorije."
+
+#: settings/qml/Main.qml:738
+msgid "Category"
+msgstr "Kategorija"
+
+#: settings/qml/Main.qml:745
+msgid "Order"
+msgstr "Redosled"
+
+#: settings/qml/Main.qml:749
+msgid "Random"
+msgstr "Nasumično"
+
+#: settings/qml/Main.qml:749
+msgid "In order"
+msgstr "Redom"
+
+#: settings/qml/Main.qml:756
+msgid "Change image"
+msgstr "Menjaj sliku"
+
+#: settings/qml/Main.qml:762
+msgid "Never (change by hand)"
+msgstr "ne menja se sama"
+
+#: settings/qml/Main.qml:762
+msgid "every 5 minutes"
+msgstr "svakih 5 minuta"
+
+#: settings/qml/Main.qml:763
+msgid "every 15 minutes"
+msgstr "svakih 15 minuta"
+
+#: settings/qml/Main.qml:763
+msgid "every 30 minutes"
+msgstr "svakih 30 minuta"
+
+#: settings/qml/Main.qml:764
+msgid "every hour"
+msgstr "svakih sat vremena"
+
+#: settings/qml/Main.qml:764
+msgid "every 3 hours"
+msgstr "svaka 3 sata"
+
+#: settings/qml/Main.qml:765
+msgid "every 12 hours"
+msgstr "svakih 12 sati"
+
+#: settings/qml/Main.qml:765
+msgid "once a day"
+msgstr "jednom dnevno"
+
+#: settings/qml/Main.qml:768
+#, qt-format
+msgid "every %1 min"
+msgstr "svakih %1 min"
+
+#: settings/qml/Main.qml:774
+msgid "A different image on each monitor"
+msgstr "Različita slika na svakom monitoru"
+
+#: settings/qml/Main.qml:784
+msgid "Fit"
+msgstr "Prikaz"
+
+#: settings/qml/Main.qml:791
+msgid "Fill"
+msgstr "Popuni (fill)"
+
+#: settings/qml/Main.qml:792
+msgid "Stretch"
+msgstr "Razvuci (scale)"
+
+#: settings/qml/Main.qml:793
+msgid "Fit (max)"
+msgstr "Uklopi (max)"
+
+#: settings/qml/Main.qml:794
+msgid "Center"
+msgstr "Centriraj (center)"
+
+#: settings/qml/Main.qml:795
+msgid "Tile"
+msgstr "Popločaj (tile)"
+
+#: settings/qml/Main.qml:800
+msgid "Background color"
+msgstr "Boja ispod"
+
+#: settings/qml/Main.qml:810
+msgid "Next image"
+msgstr "Sledeća slika"
+
+#: settings/qml/Main.qml:814
+#: settings/qml/Main.qml:2006
+msgid "\"Apply\" first"
+msgstr "Prvo „Primeni“"
+
+#: settings/qml/Main.qml:814
+msgid "Shortcut: the \"Next wallpaper\" action on the Shortcuts tab"
+msgstr "Prečica: akcija „Sledeća pozadina“ na tabu Prečice"
+
+#: settings/qml/Main.qml:868
+msgid "Double-click: use only this image"
+msgstr "Dvoklik: samo ova slika"
+
+#: settings/qml/Main.qml:875
+msgid "No images in the chosen folders"
+msgstr "Nema slika u izabranim folderima"
+
+#: settings/qml/Main.qml:875
+msgid "No image chosen"
+msgstr "Nema izabrane slike"
+
+#: settings/qml/Main.qml:883
+msgid "Font"
+msgstr "Font"
+
+#: settings/qml/Main.qml:884
+msgid "Used for window titles and GTK applications. Empty means the theme's font; size 0 means the theme's size. Recommended: Inter."
+msgstr "Važi za naslove prozora i za GTK programe. Prazno znači font iz teme; veličina 0 znači veličina iz teme. Preporuka: Inter."
+
+#: settings/qml/Main.qml:886
+msgid "Family"
+msgstr "Porodica"
+
+#: settings/qml/Main.qml:890
+msgid "(from theme)"
+msgstr "(iz teme)"
+
+#: settings/qml/Main.qml:896
+#: settings/qml/Main.qml:1034
+#: settings/qml/Main.qml:1433
+msgid "Size"
+msgstr "Veličina"
+
+#: settings/qml/Main.qml:901
+#: settings/qml/Main.qml:1332
+#: settings/qml/Main.qml:1342
+msgid "from theme"
+msgstr "iz teme"
+
+#: settings/qml/Main.qml:919
+msgid "Window title — The quick brown fox"
+msgstr "Naslov prozora — Čaršija žuta šljiva"
+
+#: settings/qml/Main.qml:927
+msgid "Tune font rendering (sharpness and weight, like on Ubuntu)"
+msgstr "Podesi iscrtavanje fonta (oštrina i punoća, kao na Ubuntuu)"
+
+#: settings/qml/Main.qml:937
+msgid "Antialiasing"
+msgstr "Zaglađivanje (antialiasing)"
+
+#: settings/qml/Main.qml:939
+msgid "Hinting"
+msgstr "Hinting"
+
+#: settings/qml/Main.qml:947
+msgid "Subpixel order"
+msgstr "Subpikseli"
+
+#: settings/qml/Main.qml:955
+msgid "LCD filter"
+msgstr "LCD filter"
+
+#: settings/qml/Main.qml:963
+msgid "DPI"
+msgstr "DPI"
+
+#: settings/qml/Main.qml:973
+msgid "Written to fontconfig, Xft and GTK. GTK applications pick up the change live (XSETTINGS), Qt applications after a restart."
+msgstr "Upisuje se u fontconfig, Xft i GTK. GTK programi preuzimaju promenu uživo (XSETTINGS), Qt programi nakon ponovnog pokretanja."
+
+#: settings/qml/Main.qml:980
+msgid "Configured through xinput (libinput). If you turn the first option off, the WM doesn't touch mouse settings and the system ones apply."
+msgstr "Podešava se preko xinput (libinput). Ako isključiš prvu opciju, WM uopšte ne dira postavke miša i važe sistemske."
+
+#: settings/qml/Main.qml:982
+msgid "Apply these settings at every start"
+msgstr "Primeni ove postavke pri svakom pokretanju"
+
+#: settings/qml/Main.qml:991
+msgid "Pointer speed"
+msgstr "Brzina pokazivača"
+
+#: settings/qml/Main.qml:1001
+msgid "Natural scrolling (reversed)"
+msgstr "Prirodno klizanje (obrnut scroll)"
+
+#: settings/qml/Main.qml:1006
+msgid "Left-handed (swap buttons)"
+msgstr "Za levoruke (zameni tastere)"
+
+#: settings/qml/Main.qml:1011
+msgid "Tap to click (touchpad)"
+msgstr "Dodir kao klik (touchpad)"
+
+#: settings/qml/Main.qml:1022
+msgid "Applies to the WM right away (the arrow on the desktop, resize cursors). Running applications pick it up after a restart."
+msgstr "Odmah važi za WM (strelica na pozadini, kursori za promenu veličine). Programi koji su već pokrenuti ga preuzimaju nakon ponovnog pokretanja."
+
+#: settings/qml/Main.qml:1028
+#: settings/qml/Main.qml:2936
+msgid "(system)"
+msgstr "(sistemska)"
+
+#: settings/qml/Main.qml:1038
+msgid "system"
+msgstr "sistemska"
+
+#: settings/qml/Main.qml:1048
+msgid "Keyboard layout"
+msgstr "Raspored tastature"
+
+#: settings/qml/Main.qml:1049
+msgid "Set with setxkbmap at every WM start and on \"Apply\". If you turn the first option off, the WM doesn't touch the keyboard and the system layout applies."
+msgstr "Postavlja se programom setxkbmap pri svakom pokretanju WM-a i pri „Primeni“. Ako isključiš prvu opciju, WM ne dira tastaturu i važi sistemski raspored."
+
+#: settings/qml/Main.qml:1051
+msgid "Apply these settings"
+msgstr "Primeni ove postavke"
+
+#: settings/qml/Main.qml:1060
+msgid "Layouts (the first one is the default)"
+msgstr "Rasporedi (prvi je podrazumevani)"
+
+#: settings/qml/Main.qml:1095
+msgid "Add layout…"
+msgstr "Dodaj raspored…"
+
+#: settings/qml/Main.qml:1099
+#: settings/qml/Main.qml:1215
+#: settings/qml/Main.qml:1558
+msgid "Add"
+msgstr "Dodaj"
+
+#: settings/qml/Main.qml:1106
+msgid "Switch layouts with"
+msgstr "Promena rasporeda"
+
+#: settings/qml/Main.qml:1116
+msgid "Caps Lock acts as Escape"
+msgstr "Caps Lock radi kao Escape"
+
+#: settings/qml/Main.qml:1120
+msgid "Try typing here (after \"Apply\")"
+msgstr "Probaj kucati ovde (nakon „Primeni“)"
+
+#: settings/qml/Main.qml:1156
+msgid "Keyboard shortcuts"
+msgstr "Prečice na tastaturi"
+
+#: settings/qml/Main.qml:1157
+msgid "For example Win+B starts the browser, Win+F the file manager. Your shortcuts override the defaults. Changes apply after \"Apply\"."
+msgstr "Npr. Win+B pokreće pretraživač, Win+F menadžer fajlova. Tvoje prečice nadjačavaju podrazumevane. Promene važe nakon „Primeni“."
+
+#: settings/qml/Main.qml:1167
+msgid "New shortcut"
+msgstr "Nova prečica"
+
+#: settings/qml/Main.qml:1167
+msgid "Edit shortcut"
+msgstr "Izmena prečice"
+
+#: settings/qml/Main.qml:1176
+msgid "Press a key combination…"
+msgstr "Pritisni kombinaciju…"
+
+#: settings/qml/Main.qml:1177
+msgid "Click and press the keys"
+msgstr "Klikni i pritisni tastere"
+
+#: settings/qml/Main.qml:1198
+msgid "command, e.g. firefox"
+msgstr "komanda, npr. firefox"
+
+#: settings/qml/Main.qml:1198
+msgid "workspace number"
+msgstr "broj radnog prostora"
+
+#: settings/qml/Main.qml:1215
+msgid "Save"
+msgstr "Sačuvaj"
+
+#: settings/qml/Main.qml:1221
+#: settings/qml/Main.qml:1470
+#: settings/qml/Main.qml:1783
+msgid "Cancel"
+msgstr "Otkaži"
+
+#: settings/qml/Main.qml:1272
+msgid "replaces: "
+msgstr "zamenjuje: "
+
+#: settings/qml/Main.qml:1277
+#: settings/qml/Main.qml:1523
+#: settings/qml/Main.qml:1845
+msgid "Edit"
+msgstr "Izmeni"
+
+#: settings/qml/Main.qml:1284
+msgid "Disable"
+msgstr "Isključi"
+
+#: settings/qml/Main.qml:1292
+#: settings/qml/Main.qml:2708
+#: settings/qml/Main.qml:3168
+msgid "Revert"
+msgstr "Vrati"
+
+#: settings/qml/Main.qml:1304
+msgid "Window behavior"
+msgstr "Ponašanje prozora"
+
+#: settings/qml/Main.qml:1305
+msgid "Applies right after \"Apply\". Overrides [general] in config.toml."
+msgstr "Važi odmah nakon „Primeni“. Nadjačava [general] iz config.toml."
+
+#: settings/qml/Main.qml:1307
+msgid "Focus follows the mouse (the window under the pointer gets focus)"
+msgstr "Fokus prati miš (prozor ispod pokazivača dobija fokus)"
+
+#: settings/qml/Main.qml:1312
+msgid "Clicking a window focuses and raises it"
+msgstr "Klik u prozor ga fokusira i podiže"
+
+#: settings/qml/Main.qml:1317
+msgid "Dragging a window to a screen edge snaps it (left/right/corners); to the top maximizes it"
+msgstr "Vučenje prozora do ivice ekrana ga lepi (levo/desno/ćoškovi), do vrha maksimizuje"
+
+#: settings/qml/Main.qml:1322
+#: settings/qml/Main.qml:1724
+msgid "Right-click menu on the desktop"
+msgstr "Meni desnog klika na radnoj površini"
+
+#: settings/qml/Main.qml:1327
+msgid "Title bar height"
+msgstr "Visina naslovne trake"
+
+#: settings/qml/Main.qml:1338
+msgid "Border width"
+msgstr "Debljina ivice"
+
+#: settings/qml/Main.qml:1347
+msgid "Alt+Tab and runner (Alt+F2)"
+msgstr "Alt+Tab i runner (Alt+F2)"
+
+#: settings/qml/Main.qml:1349
+msgid "Alt+Tab shows window thumbnails (otherwise only icons)"
+msgstr "Alt+Tab prikazuje sličice prozora (inače samo ikone)"
+
+#: settings/qml/Main.qml:1354
+msgid "Alt+Tab shows windows from all workspaces"
+msgstr "Alt+Tab prikazuje prozore sa svih radnih prostora"
+
+#: settings/qml/Main.qml:1359
+msgid "Alt+Tab groups windows of the same application (Alt+` picks among them)"
+msgstr "Alt+Tab grupiše prozore istog programa (Alt+` bira među njima)"
+
+#: settings/qml/Main.qml:1364
+msgid "Short fade-in for the runner and Alt+Tab (visible with a compositor, e.g. picom)"
+msgstr "Kratko pojavljivanje runnera i Alt+Tab-a (vidi se uz kompozitor, npr. picom)"
+
+#: settings/qml/Main.qml:1369
+msgid "Volume and brightness bar (OSD) after media keys"
+msgstr "Traka za glasnoću i svetlinu (OSD) posle multimedijalnih tastera"
+
+#: settings/qml/Main.qml:1374
+msgid "A new window doesn't steal focus while you type in another one (it gets an attention mark in the panel)"
+msgstr "Novi prozor ne preuzima fokus dok kucaš u drugom (dobija oznaku pažnje u panelu)"
+
+#: settings/qml/Main.qml:1379
+msgid "Transparent windows (e.g. a terminal) stay transparent inside the frame — needs a compositor, e.g. picom"
+msgstr "Providni prozori (npr. terminal) providni i uz okvir — treba kompozitor, npr. picom"
+
+#: settings/qml/Main.qml:1383
+msgid "Double-clicking the title maximizes, Alt + left click moves, Alt + right click resizes. Super+arrows snap a window to half the screen (change it under \"Shortcuts\"). Menu items live in ~/.config/wavewm/menu.toml."
+msgstr "Dvoklik na naslov maksimizuje, Alt + levi klik pomera, Alt + desni klik menja veličinu. Super+strelice lepe prozor uz pola ekrana (menja se u „Prečice“). Stavke menija se uređuju u ~/.config/wavewm/menu.toml."
+
+#: settings/qml/Main.qml:1408
+msgid "Application rules"
+msgstr "Pravila po aplikaciji"
+
+#: settings/qml/Main.qml:1409
+msgid "A rule applies to windows opened after \"Apply\". The first matching rule wins, so order them from specific to general. See a window's class with: xprop WM_CLASS (then click the window); the instance name works too, case-insensitive."
+msgstr "Pravilo važi za prozore koji se otvore nakon „Primeni“. Prvo pravilo koje odgovara prozoru važi, pa raspoređuj od specifičnijeg ka opštem. Klasu prozora vidiš komandom: xprop WM_CLASS (pa klik na prozor); važi i ime instance, bez obzira na velika slova."
+
+#: settings/qml/Main.qml:1420
+msgid "Class or name, e.g. steam"
+msgstr "Klasa ili ime, npr. steam"
+
+#: settings/qml/Main.qml:1421
+msgid "Part of the title (optional)"
+msgstr "Deo naslova (neobavezno)"
+
+#: settings/qml/Main.qml:1426
+msgid "Workspace"
+msgstr "Radni prostor"
+
+#: settings/qml/Main.qml:1454
+msgid "Always on top"
+msgstr "Uvek iznad"
+
+#: settings/qml/Main.qml:1456
+msgid "On all workspaces"
+msgstr "Na svim prostorima"
+
+#: settings/qml/Main.qml:1458
+msgid "Title bar"
+msgstr "Naslovna traka"
+
+#: settings/qml/Main.qml:1460
+msgid "Maximized"
+msgstr "Maksimizovan"
+
+#: settings/qml/Main.qml:1462
+msgid "Hidden from panel"
+msgstr "Skriven u panelu"
+
+#: settings/qml/Main.qml:1474
+#: settings/qml/Main.qml:1771
+msgid "Save changes"
+msgstr "Sačuvaj izmenu"
+
+#: settings/qml/Main.qml:1474
+msgid "Add rule"
+msgstr "Dodaj pravilo"
+
+#: settings/qml/Main.qml:1496
+msgid "No rules."
+msgstr "Nema pravila."
+
+#: settings/qml/Main.qml:1537
+msgid "Startup applications"
+msgstr "Programi pri pokretanju"
+
+#: settings/qml/Main.qml:1538
+msgid "These programs start when the WM starts (not on \"Apply\"). Programs from config.toml are listed here but are changed in that file."
+msgstr "Ovi programi se pokreću kad se WM pokrene (ne pri „Primeni“). Programi iz config.toml se prikazuju ovde, ali se menjaju u tom fajlu."
+
+#: settings/qml/Main.qml:1546
+msgid "Choose an installed application…"
+msgstr "Izaberi instalirani program…"
+
+#: settings/qml/Main.qml:1553
+msgid "or type a command, e.g. nm-applet"
+msgstr "ili upiši komandu, npr. nm-applet"
+
+#: settings/qml/Main.qml:1574
+msgid "No startup applications."
+msgstr "Nema programa u autostartu."
+
+#: settings/qml/Main.qml:1597
+msgid "From config.toml (read-only)"
+msgstr "Iz config.toml (samo za čitanje)"
+
+#: settings/qml/Main.qml:1622
+msgid "Default applications"
+msgstr "Podrazumevani programi"
+
+#: settings/qml/Main.qml:1623
+msgid "What opens links, folders and files. Written to the standard ~/.config/mimeapps.list, so it applies to xdg-open, file managers, Firefox, GTK and Qt applications. Super+Enter, Super+W and Super+E open the chosen terminal, browser and file manager. The list shows applications that declare they open that kind of file."
+msgstr "Čime se otvaraju linkovi, folderi i fajlovi. Upisuje se u standardni ~/.config/mimeapps.list, pa važi za xdg-open, menadžer fajlova, Firefox, GTK i Qt programe. Prečice Super+Enter, Super+W i Super+E otvaraju izabrani terminal, pretraživač i menadžer fajlova. Lista prikazuje programe koji prijavljuju da otvaraju tu vrstu fajlova."
+
+#: settings/qml/Main.qml:1668
+msgid "(no installed application)"
+msgstr "(nijedan instaliran program)"
+
+#: settings/qml/Main.qml:1669
+msgid "(not set — choose…)"
+msgstr "(nije izabrano — izaberi…)"
+
+#: settings/qml/Main.qml:1700
+msgid "Themed administrator password dialog (wavewm-polkit) — when a program asks for administrator rights (pkexec, mounting a disk…)"
+msgstr "Prozor za administratorsku lozinku u boji teme (wavewm-polkit) — kad program traži prava administratora (pkexec, montiranje diska…)"
+
+#: settings/qml/Main.qml:1704
+msgid "The password is checked by polkit itself (the system helper and PAM), not by this dialog. Turn it off if you use another agent (polkit-gnome, lxqt-policykit) from autostart; takes effect at the next login."
+msgstr "Lozinku proverava sam polkit (sistemski pomoćnik i PAM), ne ovaj prozor. Isključi ako koristiš drugi agent (polkit-gnome, lxqt-policykit) iz autostarta; važi od sledeće prijave."
+
+#: settings/qml/Main.qml:1725
+msgid "Click an item to edit it (e.g. another terminal), or add a new one. \"Like Openbox\" puts application categories (Graphics, Internet, Office…) with all installed applications at the top and your items below. Takes effect the next time the menu opens, after \"Apply\"."
+msgstr "Klikni stavku da je izmeniš (npr. drugi terminal), ili dodaj novu. „Kao Openbox“ stavlja kategorije programa (Grafika, Internet, Kancelarija…) sa svim instaliranim programima, a ispod tvoje stavke. Važi od sledećeg otvaranja menija, nakon „Primeni“."
+
+#: settings/qml/Main.qml:1729
+msgid "Menu style"
+msgstr "Izgled menija"
+
+#: settings/qml/Main.qml:1732
+msgid "Simple: only the items below"
+msgstr "Jednostavan: samo stavke ispod"
+
+#: settings/qml/Main.qml:1733
+msgid "Like Openbox: application categories on top, then the items below"
+msgstr "Kao Openbox: kategorije programa na vrhu, pa stavke ispod"
+
+#: settings/qml/Main.qml:1734
+msgid "An \"Applications\" submenu with categories, then the items below"
+msgstr "Podmeni „Programi“ sa kategorijama, pa stavke ispod"
+
+#: settings/qml/Main.qml:1740
+msgid "Restore default menu"
+msgstr "Vrati podrazumevani meni"
+
+#: settings/qml/Main.qml:1747
+msgid "The menu is customized (saved in appearance.toml)."
+msgstr "Meni je prilagođen (čuva se u appearance.toml)."
+
+#: settings/qml/Main.qml:1747
+msgid "Using the default menu; any change customizes it."
+msgstr "Koristi se podrazumevani meni; svaka izmena ga prilagođava."
+
+#: settings/qml/Main.qml:1758
+msgid "Choose application…"
+msgstr "Izaberi program…"
+
+#: settings/qml/Main.qml:1762
+#: settings/qml/Main.qml:2900
+msgid "Name"
+msgstr "Naziv"
+
+#: settings/qml/Main.qml:1766
+msgid "Command (e.g. kitty)"
+msgstr "Komanda (npr. kitty)"
+
+#: settings/qml/Main.qml:1788
+msgid "Separator"
+msgstr "Separator"
+
+#: settings/qml/Main.qml:1824
+msgid "──── separator ────"
+msgstr "──── separator ────"
+
+#: settings/qml/Main.qml:1859
+msgid "Print = full screen, Alt+Print = active window, Shift+Print = area with the mouse, Ctrl+Print = start/stop video recording (needs ffmpeg). Change the keys on the \"Shortcuts\" tab. From a terminal: wavewm --shot full|window|area, wavewm --record full|window|area."
+msgstr "Print = ceo ekran, Alt+Print = aktivni prozor, Shift+Print = oblast mišem, Ctrl+Print = početak/kraj snimanja videa (treba ffmpeg). Prečice se menjaju na stranici „Prečice“. Ručno: wavewm --shot full|window|area, wavewm --record full|window|area."
+
+#: settings/qml/Main.qml:1862
+#: settings/qml/Main.qml:3003
+#: desktop/src/desktopbackend.cpp:620
+msgid "Folder"
+msgstr "Folder"
+
+#: settings/qml/Main.qml:1866
+msgid "~/Pictures/Screenshots (default)"
+msgstr "~/Pictures/Screenshots (podrazumevano)"
+
+#: settings/qml/Main.qml:1873
+msgid "Delay (seconds)"
+msgstr "Odlaganje (sekunde)"
+
+#: settings/qml/Main.qml:1881
+msgid "Copy the screenshot to the clipboard (needs xclip)"
+msgstr "Kopiraj snimak u clipboard (treba xclip)"
+
+#: settings/qml/Main.qml:1886
+msgid "Notify when the screenshot is saved (needs notify-send)"
+msgstr "Obavesti kad je snimak sačuvan (treba notify-send)"
+
+#: settings/qml/Main.qml:1891
+msgid "Video: frames per second"
+msgstr "Video: sličica u sekundi"
+
+#: settings/qml/Main.qml:1904
+msgid "wavewm-notify shows application notifications (messages, downloads, screenshots) in your theme's colors. Hovering a card pauses it, a click opens it, × closes it, a right click just closes it. Critical notifications (e.g. battery) stay until you close them."
+msgstr "wavewm-notify prikazuje obaveštenja programa (poruke, preuzimanja, snimci ekrana) u boji tvoje teme. Miš preko kartice zaustavlja nestajanje, klik otvara, × zatvara, desni klik samo zatvara. Kritična obaveštenja (npr. baterija) ostaju dok ih ne zatvoriš."
+
+#: settings/qml/Main.qml:1906
+msgid "Use WaveWM notifications (turn off if you prefer dunst or another daemon)"
+msgstr "Koristi WaveWM obaveštenja (isključi ako želiš dunst ili neki drugi)"
+
+#: settings/qml/Main.qml:1910
+msgid "While this is on, dunst and similar daemons are skipped in autostart. Switching takes effect at the next login."
+msgstr "Dok je ovo uključeno, dunst i slični se ne pokreću iz autostarta. Prelazak sa jednog na drugi važi od sledeće prijave."
+
+#: settings/qml/Main.qml:1917
+msgid "Position"
+msgstr "Položaj"
+
+#: settings/qml/Main.qml:1919
+#: settings/qml/Main.qml:2210
+msgid "Top left"
+msgstr "Gore levo"
+
+#: settings/qml/Main.qml:1919
+#: settings/qml/Main.qml:2210
+msgid "Top right"
+msgstr "Gore desno"
+
+#: settings/qml/Main.qml:1920
+#: settings/qml/Main.qml:2211
+msgid "Bottom left"
+msgstr "Dole levo"
+
+#: settings/qml/Main.qml:1920
+#: settings/qml/Main.qml:2211
+msgid "Bottom right"
+msgstr "Dole desno"
+
+#: settings/qml/Main.qml:1931
+msgid "Duration (seconds)"
+msgstr "Trajanje (sekunde)"
+
+#: settings/qml/Main.qml:1937
+msgid "stay until closed"
+msgstr "ostaju dok ih ne zatvoriš"
+
+#: settings/qml/Main.qml:1937
+msgid "(+4 s if they have buttons)"
+msgstr "(+4 s ako imaju dugmad)"
+
+#: settings/qml/Main.qml:1940
+msgid "Maximum on screen"
+msgstr "Najviše na ekranu"
+
+#: settings/qml/Main.qml:1946
+msgid "the rest wait in a queue"
+msgstr "ostala čekaju u redu"
+
+#: settings/qml/Main.qml:1949
+msgid "Do not disturb — show only critical notifications"
+msgstr "Ne uznemiravaj — prikazuj samo kritična obaveštenja"
+
+#: settings/qml/Main.qml:1955
+msgid "Send a test notification"
+msgstr "Pošalji probno obaveštenje"
+
+#: settings/qml/Main.qml:1957
+msgid "Sent. (Changes apply after \"Apply\".)"
+msgstr "Poslato. (Izmene važe nakon „Primeni“.)"
+
+#: settings/qml/Main.qml:1957
+msgid "Neither wavewm-notify nor notify-send was found."
+msgstr "Nije pronađen ni wavewm-notify ni notify-send."
+
+#: settings/qml/Main.qml:1962
+msgid "From scripts: wavewm-notify --send \"Title\" \"Text\" [--urgency critical] [--icon name] — or notify-send. Lock the screen with Win+L (wavewm-lock)."
+msgstr "Iz skripti: wavewm-notify --send \"Naslov\" \"Tekst\" [--urgency critical] [--icon ime] — ili notify-send. Zaključavanje ekrana je Win+L (wavewm-lock)."
+
+#: settings/qml/Main.qml:1970
+msgid "Times count from the last mouse movement or key press. The X server itself blanks the screen (DPMS), so it wakes up on the first movement."
+msgstr "Vremena se računaju od poslednjeg pokreta miša ili pritiska tastera. Ekran gasi sam X server (DPMS), pa se pali na prvi pokret."
+
+#: settings/qml/Main.qml:1973
+msgid "Blank the screen after"
+msgstr "Ugasi ekran posle"
+
+#: settings/qml/Main.qml:1975
+msgid "Lock after"
+msgstr "Zaključaj posle"
+
+#: settings/qml/Main.qml:1979
+msgid "Win+L also blanks the screen right away"
+msgstr "Win+L odmah i gasi ekran"
+
+#: settings/qml/Main.qml:1984
+msgid "Don't blank or lock while a window is fullscreen (video, game)"
+msgstr "Ne gasi i ne zaključavaj dok je prozor preko celog ekrana (video, igra)"
+
+#: settings/qml/Main.qml:1988
+msgid "Firefox, Chromium, VLC and the like report playing video even in a window, so the screen stays on then (through wavewm-notify)."
+msgstr "Firefox, Chromium, VLC i slični i u prozoru javljaju da ide video, pa se ekran tada ne gasi (preko wavewm-notify)."
+
+#: settings/qml/Main.qml:1990
+msgid "Screensaver"
+msgstr "Čuvar ekrana"
+
+#: settings/qml/Main.qml:1991
+msgid "Any program (e.g. your own screensaver): the WM starts it after inactivity and stops it as soon as you move the mouse or press a key. Ideally it opens a fullscreen window."
+msgstr "Bilo koji program (npr. tvoj čuvar ekrana): WM ga pokrene posle neaktivnosti i ugasi čim pomeriš miš ili pritisneš taster. Najbolje da otvori prozor preko celog ekrana."
+
+#: settings/qml/Main.qml:1998
+msgid "command, e.g. ~/bin/my-saver --fullscreen"
+msgstr "komanda, npr. ~/Programi/moj-cuvar --fullscreen"
+
+#: settings/qml/Main.qml:2002
+msgid "Try"
+msgstr "Probaj"
+
+#: settings/qml/Main.qml:2006
+msgid "Start it now; it stops on the first mouse movement"
+msgstr "Pokreni sada; gasi se na prvi pokret miša"
+
+#: settings/qml/Main.qml:2012
+msgid "Start after"
+msgstr "Pokreni posle"
+
+#: settings/qml/Main.qml:2017
+msgid "Blank screen now"
+msgstr "Ugasi ekran sada"
+
+#: settings/qml/Main.qml:2018
+msgid "From a terminal: wavewm --screen status | blank | saver"
+msgstr "Iz terminala: wavewm --screen status | blank | saver"
+
+#: settings/qml/Main.qml:2028
+msgid "Temperature and forecast (Open-Meteo, no account; needs internet and curl). The same city as in WavePanel, or your own. The weather widget is turned on under \"Widgets\"."
+msgstr "Temperatura i prognoza (Open-Meteo, bez naloga; treba internet i curl). Isti grad kao u WavePanelu, ili svoj. Widget vremena se uključuje na tabu „Widgeti“."
+
+#: settings/qml/Main.qml:2030
+#: desktop/qml/Desktop.qml:1360
+msgid "Location"
+msgstr "Lokacija"
+
+#: settings/qml/Main.qml:2034
+msgid "Same as WavePanel"
+msgstr "Kao u WavePanelu"
+
+#: settings/qml/Main.qml:2039
+msgid "Own city"
+msgstr "Svoj grad"
+
+#: settings/qml/Main.qml:2047
+msgid "City"
+msgstr "Grad"
+
+#: settings/qml/Main.qml:2047
+msgid "City (if WavePanel has none)"
+msgstr "Grad (ako ga WavePanel nema)"
+
+#: settings/qml/Main.qml:2052
+msgid "e.g. Berlin"
+msgstr "npr. Novi Sad"
+
+#: settings/qml/Main.qml:2062
+msgid "Try now"
+msgstr "Probaj sada"
+
+#: settings/qml/Main.qml:2074
+msgid "Where it is shown"
+msgstr "Gde se prikazuje"
+
+#: settings/qml/Main.qml:2076
+msgid "Runner (Alt+F2): type your city or \"weather\" — \"weather Paris\" for another city"
+msgstr "Runner (Alt+F2): upiši svoj grad ili „vreme“ — „vreme Kragujevac“ za drugi grad"
+
+#: settings/qml/Main.qml:2094
+#, qt-format
+msgid "%1 of %2 on"
+msgstr "uključeno %1 od %2"
+
+#: settings/qml/Main.qml:2174
+msgid "no widgets"
+msgstr "nijedan widget"
+
+#: settings/qml/Main.qml:2193
+msgid "Column in a corner"
+msgstr "Kolona u uglu"
+
+#: settings/qml/Main.qml:2199
+msgid "Free (drag with the mouse)"
+msgstr "Slobodno (prevuci mišem)"
+
+#: settings/qml/Main.qml:2206
+msgid "Starting corner"
+msgstr "Početni ugao"
+
+#: settings/qml/Main.qml:2206
+msgid "Column position"
+msgstr "Položaj kolone"
+
+#: settings/qml/Main.qml:2217
+msgid "On the desktop, hover a widget and drag it by the ⠿ handle (top right) wherever you like — the position is remembered. Widgets you haven't moved stay in a column from the chosen corner."
+msgstr "Na radnoj površini pređi mišem preko widgeta i prevuci ga za ručicu ⠿ (gore desno) gde hoćeš — položaj se pamti. Widgeti koje nisi pomerio stoje u koloni od izabranog ugla."
+
+#: settings/qml/Main.qml:2218
+msgid "Click a corner in the picture. Widgets stack one below another and continue in the next column when they don't fit (never under the panel). Change the order with the ▲▼ arrows on the cards."
+msgstr "Klikni ugao na slici. Widgeti stoje jedan ispod drugog, a kad ne staju, nastavljaju u sledećoj koloni (nikad ispod panela). Redosled menjaš strelicama ▲▼ na karticama."
+
+#: settings/qml/Main.qml:2226
+#, qt-format
+msgid "Placed by hand: %1"
+msgstr "Ručno postavljeno: %1"
+
+#: settings/qml/Main.qml:2226
+msgid "No widget has been moved yet."
+msgstr "Još nijedan widget nije pomeren."
+
+#: settings/qml/Main.qml:2230
+msgid "Arrange again"
+msgstr "Poređaj ponovo"
+
+#: settings/qml/Main.qml:2275
+msgid "Move up in the column"
+msgstr "Pomeri gore u koloni"
+
+#: settings/qml/Main.qml:2281
+msgid "Move down in the column"
+msgstr "Pomeri dole u koloni"
+
+#: settings/qml/Main.qml:2317
+#, qt-format
+msgid "City: %1 (own), %2"
+msgstr "Grad: %1 (svoj), %2"
+
+#: settings/qml/Main.qml:2318
+#, qt-format
+msgid "City as in WavePanel, %1"
+msgstr "Grad kao u WavePanelu, %1"
+
+#: settings/qml/Main.qml:2321
+msgid "City and source…"
+msgstr "Grad i izvor…"
+
+#: settings/qml/Main.qml:2335
+msgid "Work"
+msgstr "Rad"
+
+#: settings/qml/Main.qml:2342
+#: desktop/qml/Desktop.qml:675
+#: desktop/src/widgets.cpp:226
+msgid "Break"
+msgstr "Pauza"
+
+#: settings/qml/Main.qml:2349
+#: desktop/qml/Desktop.qml:675
+#: desktop/src/widgets.cpp:226
+msgid "Long break"
+msgstr "Duga pauza"
+
+#: settings/qml/Main.qml:2356
+msgid "After"
+msgstr "Posle"
+
+#: settings/qml/Main.qml:2359
+#, qt-format
+msgid "%1 sessions"
+msgstr "%1 rada"
+
+#: settings/qml/Main.qml:2365
+#, qt-format
+msgid "One round: %1 × %2 min of work with %3 min breaks, then a %4 min long break. Breaks start by themselves; you start the next work session with the button on the widget."
+msgstr "Jedan krug: %1 × %2 min rada sa pauzama od %3 min, pa duga pauza od %4 min. Pauza kreće sama, novi rad pokrećeš dugmetom na widgetu."
+
+#: settings/qml/Main.qml:2405
+msgid "choose or type a city…"
+msgstr "izaberi ili upiši grad…"
+
+#: settings/qml/Main.qml:2414
+msgid "Add city"
+msgstr "Dodaj grad"
+
+#: settings/qml/Main.qml:2420
+#, qt-format
+msgid "Unknown time zone \"%1\" (or it is already in the list)."
+msgstr "Ne poznajem zonu „%1“ (ili je već na listi)."
+
+#: settings/qml/Main.qml:2427
+msgid "Pick a city from the list or type a zone as Continent/City (e.g. Asia/Kathmandu). Up to 8 cities."
+msgstr "Izaberi grad sa liste ili upiši zonu u obliku Kontinent/Grad (npr. Asia/Kathmandu). Najviše 8 gradova."
+
+#: settings/qml/Main.qml:2453
+#, qt-format
+msgid "As scheduled (%1)"
+msgstr "Po rasporedu (%1)"
+
+#: settings/qml/Main.qml:2459
+msgid "Today is this day of the cycle"
+msgstr "Danas je ovaj dan ciklusa"
+
+#: settings/qml/Main.qml:2495
+msgid "Remove this day from the cycle"
+msgstr "Ukloni ovaj dan iz ciklusa"
+
+#: settings/qml/Main.qml:2503
+msgid "Work pattern"
+msgstr "Model rada"
+
+#: settings/qml/Main.qml:2508
+msgid "Custom pattern"
+msgstr "Svoj raspored"
+
+#: settings/qml/Main.qml:2517
+msgid "Custom pattern: build the cycle below, day by day."
+msgstr "Svoj raspored: složi ciklus ispod, dan po dan."
+
+#: settings/qml/Main.qml:2522
+msgid "Cycle — click a day to change its type or to mark it as today"
+msgstr "Ciklus — klikni dan da promeniš vrstu ili da kažeš da je to danas"
+
+#: settings/qml/Main.qml:2549
+msgid "today"
+msgstr "danas"
+
+#: settings/qml/Main.qml:2575
+msgid "Add a day to the cycle"
+msgstr "Dodaj dan u ciklus"
+
+#: settings/qml/Main.qml:2581
+msgid "Click the day that is today and choose \"Today is this day of the cycle\"."
+msgstr "Klikni dan koji je danas i izaberi „Danas je ovaj dan ciklusa“."
+
+#: settings/qml/Main.qml:2588
+msgid "Working hours"
+msgstr "Radno vreme"
+
+#: settings/qml/Main.qml:2628
+msgid "Calendar — click a day for a swap, vacation, sick leave… (that day only)"
+msgstr "Kalendar — klikni dan za zamenu, godišnji odmor, bolovanje… (samo taj dan)"
+
+#: settings/qml/Main.qml:2637
+#: common/shifts.h:186
+#: crates/wm-core/src/weather.rs:118
+msgid "Mon"
+msgstr "pon"
+
+#: settings/qml/Main.qml:2637
+#: common/shifts.h:186
+#: crates/wm-core/src/weather.rs:118
+msgid "Tue"
+msgstr "uto"
+
+#: settings/qml/Main.qml:2637
+#: common/shifts.h:186
+#: crates/wm-core/src/weather.rs:118
+msgid "Wed"
+msgstr "sre"
+
+#: settings/qml/Main.qml:2637
+#: common/shifts.h:186
+#: crates/wm-core/src/weather.rs:118
+msgid "Thu"
+msgstr "čet"
+
+#: settings/qml/Main.qml:2637
+#: common/shifts.h:186
+#: crates/wm-core/src/weather.rs:118
+msgid "Fri"
+msgstr "pet"
+
+#: settings/qml/Main.qml:2637
+#: common/shifts.h:186
+#: crates/wm-core/src/weather.rs:118
+msgid "Sat"
+msgstr "sub"
+
+#: settings/qml/Main.qml:2637
+#: common/shifts.h:186
+#: crates/wm-core/src/weather.rs:118
+msgid "Sun"
+msgstr "ned"
+
+#: settings/qml/Main.qml:2689
+#, qt-format
+msgid " (changed; scheduled: %1)"
+msgstr " (izmena; po rasporedu: %1)"
+
+#: settings/qml/Main.qml:2703
+#, qt-format
+msgid "%1 %2.%3. — %4 (scheduled: %5)"
+msgstr "%1 %2.%3. — %4 (po rasporedu: %5)"
+
+#: settings/qml/Main.qml:2717
+msgid "Advanced (cycle as text, first day)"
+msgstr "Napredno (ciklus kao tekst, prvi dan)"
+
+#: settings/qml/Main.qml:2728
+msgid "Cycle"
+msgstr "Ciklus"
+
+#: settings/qml/Main.qml:2732
+#, qt-format
+msgid "e.g. %1"
+msgstr "npr. %1"
+
+#: settings/qml/Main.qml:2736
+msgid "First day of the cycle"
+msgstr "Prvi dan ciklusa"
+
+#: settings/qml/Main.qml:2741
+msgid "2026-11-28"
+msgstr "28.11.2026."
+
+#: settings/qml/Main.qml:2747
+#: settings/qml/Main.qml:2919
+msgid "✗ can't read this date"
+msgstr "✗ ne razumem datum"
+
+#: settings/qml/Main.qml:2754
+#, qt-format
+msgid "Codes: %1; anything else is shown as typed."
+msgstr "Oznake: %1; bilo šta drugo se prikaže kako je upisano."
+
+#: settings/qml/Main.qml:2785
+msgid "+ Add tea"
+msgstr "+ Dodaj vrstu"
+
+#: settings/qml/Main.qml:2790
+msgid "The widget has a button for each kind (up to 6). The timer survives restarts; when it ends you get a notification and a sound."
+msgstr "Na widgetu je po dugme za svaku vrstu (najviše 6). Tajmer preživi restart; kad istekne, stižu obaveštenje i zvuk."
+
+#: settings/qml/Main.qml:2799
+msgid "Title"
+msgstr "Naslov"
+
+#: settings/qml/Main.qml:2809
+msgid "Source"
+msgstr "Izvor"
+
+#: settings/qml/Main.qml:2811
+msgid "Built-in quotes"
+msgstr "Ugrađeni citati"
+
+#: settings/qml/Main.qml:2817
+msgid "My file"
+msgstr "Moj fajl"
+
+#: settings/qml/Main.qml:2829
+#, qt-format
+msgid "%1 lines in the file"
+msgstr "%1 redova u fajlu"
+
+#: settings/qml/Main.qml:2829
+msgid "the file is empty or missing (built-in quotes are used until then)"
+msgstr "fajl je prazan ili ne postoji (do tada idu ugrađeni)"
+
+#: settings/qml/Main.qml:2833
+msgid "Open file…"
+msgstr "Otvori fajl…"
+
+#: settings/qml/Main.qml:2840
+#, qt-format
+msgid "File: %1 — one line = one quote; the author (or the meaning, for a word of the day) goes after \" — \". That's also how you get a Word of the Day: change the title to \"Word of the day\"."
+msgstr "Fajl: %1 — jedan red = jedan citat; autor (ili značenje, za „reč dana“) ide posle „ — “. Tako dobijaš i Word of the Day: promeni naslov u „Reč dana“."
+
+#: settings/qml/Main.qml:2841
+msgid "About 55 proverbs and sayings of ancient authors; the same all day, the next one tomorrow."
+msgstr "Oko 55 narodnih poslovica i misli antičkih autora; isti ceo dan, sutra sledeći."
+
+#: settings/qml/Main.qml:2851
+msgid "Color"
+msgstr "Boja"
+
+#: settings/qml/Main.qml:2853
+msgid "yellow"
+msgstr "žuta"
+
+#: settings/qml/Main.qml:2853
+msgid "green"
+msgstr "zelena"
+
+#: settings/qml/Main.qml:2854
+msgid "blue"
+msgstr "plava"
+
+#: settings/qml/Main.qml:2854
+msgid "pink"
+msgstr "roze"
+
+#: settings/qml/Main.qml:2855
+msgid "theme"
+msgstr "kao tema"
+
+#: settings/qml/Main.qml:2879
+msgid "The text lives in ~/.local/share/wavewm/note.txt — you can also edit it in an editor and the widget follows. Esc finishes typing."
+msgstr "Tekst je u ~/.local/share/wavewm/note.txt — možeš ga menjati i u editoru, widget to prati. Esc završava pisanje."
+
+#: settings/qml/Main.qml:2887
+msgid "Show completed tasks too (struck through, below open ones)"
+msgstr "Prikaži i završene zadatke (precrtane, ispod otvorenih)"
+
+#: settings/qml/Main.qml:2891
+msgid "Tasks live in ~/.local/share/wavewm/todo.json. On the widget: Enter adds, the circle completes, double-click edits, × deletes, \"Clear completed\" removes done ones."
+msgstr "Zadaci su u ~/.local/share/wavewm/todo.json. Na widgetu: Enter dodaje, kružić završava, dvoklik na tekst menja, × briše, „Očisti završene“ uklanja gotove."
+
+#: settings/qml/Main.qml:2903
+msgid "e.g. New Year"
+msgstr "npr. Nova godina"
+
+#: settings/qml/Main.qml:2907
+msgid "Date and time"
+msgstr "Datum i sat"
+
+#: settings/qml/Main.qml:2911
+msgid "2026-12-31 23:59 or 31.12.2026. 23:59"
+msgstr "31.12.2026. 23:59 ili 2026-12-31 23:59"
+
+#: settings/qml/Main.qml:2918
+msgid "Without a time = midnight of that day."
+msgstr "Bez sata = ponoć tog dana."
+
+#: settings/qml/Main.qml:2929
+msgid "Desktop icons"
+msgstr "Ikonice na radnoj površini"
+
+#: settings/qml/Main.qml:2930
+msgid "Shows applications and files from the Desktop folder. Icons are drawn by wavewm-desktop, which the WM starts when you turn this on."
+msgstr "Prikazuje programe i fajlove iz foldera Desktop. Ikonice crta program wavewm-desktop, koji WM pokreće kad ovo uključiš."
+
+#: settings/qml/Main.qml:2932
+msgid "Icon theme"
+msgstr "Tema ikona"
+
+#: settings/qml/Main.qml:2941
+msgid "Used for desktop icons and GTK applications (e.g. Papirus). Running applications pick it up after a restart."
+msgstr "Važi za ikonice na radnoj površini i za GTK programe (npr. Papirus). Pokrenuti programi je preuzimaju nakon ponovnog pokretanja."
+
+#: settings/qml/Main.qml:2943
+msgid "Show icons"
+msgstr "Prikaži ikonice"
+
+#: settings/qml/Main.qml:2956
+msgid "Aligned and locked"
+msgstr "Poravnate i zaključane"
+
+#: settings/qml/Main.qml:2956
+msgid "A grid, row by row. Icons can't be moved."
+msgstr "Mreža, red po red. Ikonice se ne mogu pomerati."
+
+#: settings/qml/Main.qml:2957
+msgid "Free"
+msgstr "Slobodne"
+
+#: settings/qml/Main.qml:2957
+msgid "Drag an icon wherever you like; the spot is remembered."
+msgstr "Prevuci ikonicu gde god želiš; mesto se pamti."
+
+#: settings/qml/Main.qml:2994
+msgid "Icon size"
+msgstr "Veličina ikonice"
+
+#: settings/qml/Main.qml:3007
+msgid "~/Desktop (default)"
+msgstr "~/Desktop (podrazumevano)"
+
+#: settings/qml/Main.qml:3020
+msgid "The count and names apply right after \"Apply\". Windows on removed workspaces move to the last remaining one. Super+1…9 switch workspaces."
+msgstr "Broj i imena važe odmah posle „Primeni“. Prozori sa ukinutih prostora prelaze na poslednji preostali. Prečice Super+1…9 menjaju prostore."
+
+#: settings/qml/Main.qml:3022
+msgid "Number of workspaces"
+msgstr "Broj radnih prostora"
+
+#: settings/qml/Main.qml:3034
+#: settings/src/shortcuts.cpp:178
+#, qt-format
+msgid "Workspace %1"
+msgstr "Radni prostor %1"
+
+#: settings/qml/Main.qml:3047
+msgid "Qt and GTK applications"
+msgstr "Qt i GTK programi"
+
+#: settings/qml/Main.qml:3049
+msgid "The WM publishes the font, DPI, cursor and icons to GTK applications live (XSETTINGS)"
+msgstr "WM objavljuje font, DPI, kursor i ikone GTK programima uživo (XSETTINGS)"
+
+#: settings/qml/Main.qml:3053
+msgid "Turn off if you already run xsettingsd or gnome-settings-daemon. With XSETTINGS, GTK applications follow changes right away, without a restart."
+msgstr "Isključi ako već koristiš xsettingsd ili gnome-settings-daemon. Uz XSETTINGS GTK programi prate promenu odmah, bez ponovnog pokretanja."
+
+#: settings/qml/Main.qml:3055
+msgid "Qt application theme"
+msgstr "Tema Qt programa"
+
+#: settings/qml/Main.qml:3064
+msgid "Applies to programs started after \"Apply\" (the WM passes them QT_QPA_PLATFORMTHEME). Needs the qt6ct package (and kvantum for Kvantum). The font and icons from these settings are also written to qt6ct.conf; Qt colors and style are chosen in qt6ct or Kvantum Manager."
+msgstr "Važi za programe pokrenute posle „Primeni“ (WM im prosleđuje QT_QPA_PLATFORMTHEME). Treba paket qt6ct (i kvantum za Kvantum). Font i ikone iz ovih postavki se upisuju i u qt6ct.conf; boje i stil Qt programa biraš u qt6ct ili Kvantum Manageru."
+
+#: settings/qml/Main.qml:3075
+msgid "Automatic"
+msgstr "Automatski"
+
+#: settings/qml/Main.qml:3075
+#, qt-format
+msgid "Follow the system language (set by the installer or LANG). Currently: %1"
+msgstr "Prati jezik sistema (podešava ga instaler ili LANG). Trenutno: %1"
+
+#: settings/qml/Main.qml:3082
+msgid "Language of WaveWM: settings, desktop, menus, launcher, lock screen and notifications. The settings window switches right away; the rest after \"Apply\"."
+msgstr "Jezik WaveWM-a: postavke, radna površina, meniji, pokretač, zaključani ekran i obaveštenja. Prozor postavki se menja odmah, ostalo posle „Primeni“."
+
+#: settings/qml/Main.qml:3143
+msgid "For distributions and installers"
+msgstr "Za distribucije i instalere"
+
+#: settings/qml/Main.qml:3146
+#, qt-format
+msgid "With <b>Automatic</b>, WaveWM uses the language from <tt>/etc/xdg/wavewm/appearance.toml</tt> (<tt>language = \"sr@latin\"</tt>) if present, otherwise the system locale (<tt>LANG</tt>, set by installers such as Calamares). Available codes: %1."
+msgstr "Uz <b>Automatski</b>, WaveWM koristi jezik iz <tt>/etc/xdg/wavewm/appearance.toml</tt> (<tt>language = \"sr@latin\"</tt>) ako postoji, a inače jezik sistema (<tt>LANG</tt>, koji podešavaju instaleri kao što je Calamares). Dostupne oznake: %1."
+
+#: settings/qml/Main.qml:3169
+msgid "Apply"
+msgstr "Primeni"
+
+#: settings/qml/Main.qml:3177
+msgid "Choose the icons folder"
+msgstr "Izaberi folder sa ikonicama"
+
+#: settings/qml/Main.qml:3183
+msgid "Choose the screenshots folder"
+msgstr "Izaberi folder za snimke"
+
+#: settings/qml/Main.qml:3189
+msgid "Choose a wallpapers folder"
+msgstr "Izaberi folder sa pozadinama"
+
+#: settings/qml/Main.qml:3195
+msgid "Choose a wallpaper image"
+msgstr "Izaberi sliku pozadine"
+
+#: settings/qml/Main.qml:3196
+msgid "Images (*.png *.jpg *.jpeg *.webp *.bmp)"
+msgstr "Slike (*.png *.jpg *.jpeg *.webp *.bmp)"
+
+#: settings/qml/Main.qml:3209
+msgid "Unapplied changes"
+msgstr "Izmene nisu primenjene"
+
+#: settings/qml/Main.qml:3214
+msgid "You changed settings but didn't click \"Apply\". Save them before closing?"
+msgstr "Promenio si postavke, ali nisi kliknuo „Primeni“. Da ih sačuvam pre zatvaranja?"
+
+#: settings/qml/Main.qml:3220
+msgid "Discard"
+msgstr "Odbaci"
+
+#: settings/qml/Main.qml:3222
+msgid "Apply and close"
+msgstr "Primeni i zatvori"
+
+#: settings/src/backend.cpp:570
+#: settings/src/backend.cpp:698
+#, qt-format
+msgid "Save failed: %1"
+msgstr "Greška pri čuvanju: %1"
+
+#: settings/src/backend.cpp:688
+#, qt-format
+msgid "Cannot create the folder for %1"
+msgstr "Ne mogu da napravim folder za %1"
+
+#: settings/src/backend.cpp:704
+#, qt-format
+msgid "Saved to %1"
+msgstr "Sačuvano u %1"
+
+#: settings/src/backend.cpp:718
+msgid "Saved, but the window manager was not notified (needs xprop and a running WaveWM). Restart the WM or press the reload shortcut."
+msgstr "Sačuvano, ali WM nije obavešten (treba xprop i pokrenut WaveWM). Pokreni WM ponovo ili pritisni prečicu za ponovno učitavanje."
+
+#: settings/src/backend.cpp:721
+msgid "Applied"
+msgstr "Primenjeno"
+
+#: settings/src/backend.cpp:727
+msgid "Reverted to the saved state"
+msgstr "Vraćeno na sačuvano stanje"
+
+#: settings/src/backend.cpp:790
+msgid "“Applications” submenu with categories"
+msgstr "Podmeni „Programi“ sa kategorijama"
+
+#: settings/src/backend.cpp:791
+msgid "Application categories (Graphics, Internet, Office…)"
+msgstr "Kategorije programa (Grafika, Internet, Kancelarija…)"
+
+#: settings/src/backend.cpp:792
+msgid "automatic, from installed applications"
+msgstr "automatski iz instaliranih programa"
+
+#: settings/src/backend.cpp:990
+msgid "No shortcut"
+msgstr "Bez prečice"
+
+#: settings/src/backend.cpp:1001
+msgid "(default)"
+msgstr "(osnovna)"
+
+#: settings/src/backend.cpp:1079
+msgid "Run a program"
+msgstr "Pokreni program"
+
+#: settings/src/backend.cpp:1080
+#: settings/src/shortcuts.cpp:180
+msgid "Default terminal"
+msgstr "Podrazumevani terminal"
+
+#: settings/src/backend.cpp:1080
+#: settings/src/shortcuts.cpp:181
+msgid "Default web browser"
+msgstr "Podrazumevani web pretraživač"
+
+#: settings/src/backend.cpp:1081
+#: settings/src/shortcuts.cpp:182
+msgid "Default file manager"
+msgstr "Podrazumevani menadžer fajlova"
+
+#: settings/src/backend.cpp:1081
+#: settings/src/shortcuts.cpp:183
+msgid "Close window"
+msgstr "Zatvori prozor"
+
+#: settings/src/backend.cpp:1082
+#: settings/src/shortcuts.cpp:184
+msgid "Minimize window"
+msgstr "Minimizuj prozor"
+
+#: settings/src/backend.cpp:1082
+#: settings/src/shortcuts.cpp:185
+msgid "Maximize window"
+msgstr "Maksimizuj prozor"
+
+#: settings/src/backend.cpp:1083
+#: settings/src/shortcuts.cpp:186
+msgid "On all workspaces (toggle)"
+msgstr "Na svim radnim prostorima (uključi/isključi)"
+
+#: settings/src/backend.cpp:1084
+#: settings/src/shortcuts.cpp:187
+msgid "Fullscreen"
+msgstr "Preko celog ekrana"
+
+#: settings/src/backend.cpp:1084
+msgid "Go to workspace"
+msgstr "Idi na radni prostor"
+
+#: settings/src/backend.cpp:1085
+msgid "Move window to workspace"
+msgstr "Prozor na radni prostor"
+
+#: settings/src/backend.cpp:1085
+#: settings/src/shortcuts.cpp:188
+msgid "Window switcher"
+msgstr "Preklopnik prozora"
+
+#: settings/src/backend.cpp:1086
+#: settings/src/shortcuts.cpp:192
+msgid "Application launcher"
+msgstr "Pokretač aplikacija"
+
+#: settings/src/backend.cpp:1086
+#: settings/src/shortcuts.cpp:193
+msgid "Reload theme"
+msgstr "Osveži temu"
+
+#: settings/src/backend.cpp:1087
+#: settings/src/shortcuts.cpp:196
+msgid "Window to the left half"
+msgstr "Prozor na levu polovinu"
+
+#: settings/src/backend.cpp:1087
+#: settings/src/shortcuts.cpp:197
+msgid "Window to the right half"
+msgstr "Prozor na desnu polovinu"
+
+#: settings/src/backend.cpp:1088
+#: settings/src/shortcuts.cpp:198
+msgid "Maximize (Super+Up)"
+msgstr "Maksimizuj (Super+gore)"
+
+#: settings/src/backend.cpp:1088
+#: settings/src/shortcuts.cpp:199
+msgid "Restore / minimize (Super+Down)"
+msgstr "Vrati / minimizuj (Super+dole)"
+
+#: settings/src/backend.cpp:1089
+#: settings/src/shortcuts.cpp:200
+msgid "Window to the top-left corner"
+msgstr "Prozor u gornji levi ugao"
+
+#: settings/src/backend.cpp:1089
+#: settings/src/shortcuts.cpp:201
+msgid "Window to the top-right corner"
+msgstr "Prozor u gornji desni ugao"
+
+#: settings/src/backend.cpp:1090
+#: settings/src/shortcuts.cpp:202
+msgid "Window to the bottom-left corner"
+msgstr "Prozor u donji levi ugao"
+
+#: settings/src/backend.cpp:1090
+#: settings/src/shortcuts.cpp:203
+msgid "Window to the bottom-right corner"
+msgstr "Prozor u donji desni ugao"
+
+#: settings/src/backend.cpp:1091
+#: settings/src/shortcuts.cpp:204
+msgid "Next workspace"
+msgstr "Sledeći radni prostor"
+
+#: settings/src/backend.cpp:1091
+#: settings/src/shortcuts.cpp:205
+msgid "Previous workspace"
+msgstr "Prethodni radni prostor"
+
+#: settings/src/backend.cpp:1092
+#: settings/src/shortcuts.cpp:195
+#: common/menu_defaults.h:13
+msgid "Log out"
+msgstr "Odjava"
+
+#: settings/src/backend.cpp:1182
+#: crates/wm-notify/src/main.rs:578
+msgid "WaveWM notifications"
+msgstr "WaveWM obaveštenja"
+
+#: settings/src/backend.cpp:1183
+msgid "This is what a test notification looks like."
+msgstr "Ovako izgleda probno obaveštenje."
+
+#: settings/src/backend.cpp:1200
+#: settings/src/backend.cpp:1214
+msgid "wavewm not found"
+msgstr "wavewm nije pronađen"
+
+#: settings/src/backend.cpp:1206
+#, qt-format
+msgid "Now: from WavePanel — %1%2"
+msgstr "Sada: iz WavePanela — %1%2"
+
+#: settings/src/backend.cpp:1208
+#, qt-format
+msgid "Now: from these settings — %1"
+msgstr "Sada: iz ovih postavki — %1"
+
+#: settings/src/backend.cpp:1209
+msgid "Now: no location set (WavePanel has none and no city is entered here)"
+msgstr "Sada: lokacija nije podešena (nema je u WavePanelu, a grad ovde nije upisan)"
+
+#: settings/src/backend.cpp:1215
+msgid "Downloading…"
+msgstr "Preuzimam…"
+
+#: settings/src/backend.cpp:1266
+msgid "All pictures"
+msgstr "Sve slike"
+
+#: settings/src/defaultapps.cpp:12
+#: common/menu_defaults.h:12
+msgid "Terminal"
+msgstr "Terminal"
+
+#: settings/src/defaultapps.cpp:13
+msgid "Web browser"
+msgstr "Web pretraživač"
+
+#: settings/src/defaultapps.cpp:16
+msgid "File manager"
+msgstr "Menadžer fajlova"
+
+#: settings/src/defaultapps.cpp:18
+msgid "Email"
+msgstr "E-pošta"
+
+#: settings/src/defaultapps.cpp:20
+msgid "Torrent"
+msgstr "Torrent"
+
+#: settings/src/defaultapps.cpp:22
+msgid "Music (audio files)"
+msgstr "Muzika (audio fajlovi)"
+
+#: settings/src/defaultapps.cpp:27
+msgid "Video"
+msgstr "Video"
+
+#: settings/src/defaultapps.cpp:31
+msgid "Images"
+msgstr "Slike"
+
+#: settings/src/defaultapps.cpp:35
+msgid "Text editor"
+msgstr "Tekst editor"
+
+#: settings/src/defaultapps.cpp:38
+msgid "PDF documents"
+msgstr "PDF dokumenti"
+
+#: settings/src/defaultapps.cpp:40
+msgid "Archives (zip, tar, 7z…)"
+msgstr "Arhive (zip, tar, 7z…)"
+
+#: settings/src/shortcuts.cpp:84
+msgid "Type or record a key combination."
+msgstr "Upiši ili snimi kombinaciju tastera."
+
+#: settings/src/shortcuts.cpp:88
+#, qt-format
+msgid "Unknown modifier “%1” (allowed: Super, Ctrl, Alt, Shift)."
+msgstr "Nepoznat modifikator „%1“ (dozvoljeni: Super, Ctrl, Alt, Shift)."
+
+#: settings/src/shortcuts.cpp:91
+#, qt-format
+msgid "The WM does not support the key “%1” in shortcuts."
+msgstr "Taster „%1“ WM ne podržava za prečice."
+
+#: settings/src/shortcuts.cpp:94
+msgid "Add at least one modifier (Super, Ctrl or Alt); a bare key would block typing."
+msgstr "Dodaj bar jedan modifikator (Super, Ctrl ili Alt); sam taster bi onemogućio kucanje."
+
+#: settings/src/shortcuts.cpp:98
+msgid "Enter the command to run."
+msgstr "Upiši komandu koju treba pokrenuti."
+
+#: settings/src/shortcuts.cpp:102
+#, qt-format
+msgid "Unknown action “%1”."
+msgstr "Nepoznata akcija „%1“."
+
+#: settings/src/shortcuts.cpp:177
+#, qt-format
+msgid "Run: %1"
+msgstr "Pokreni: %1"
+
+#: settings/src/shortcuts.cpp:179
+#, qt-format
+msgid "Move window to workspace %1"
+msgstr "Prozor na radni prostor %1"
+
+#: settings/src/shortcuts.cpp:189
+msgid "Windows of the same application (Alt+`)"
+msgstr "Prozori istog programa (Alt+`)"
+
+#: settings/src/shortcuts.cpp:190
+msgid "Show desktop (hide/restore all windows)"
+msgstr "Prikaži radnu površinu (sakrij/vrati sve prozore)"
+
+#: settings/src/shortcuts.cpp:191
+#: crates/wm-core/src/runner/model.rs:200
+msgid "Lock screen"
+msgstr "Zaključaj ekran"
+
+#: settings/src/shortcuts.cpp:194
+msgid "Next wallpaper"
+msgstr "Sledeća pozadina"
+
+#: settings/src/shortcuts.cpp:206
+msgid "Screenshot: choose in a dialog"
+msgstr "Snimak ekrana: dijalog za izbor"
+
+#: settings/src/shortcuts.cpp:207
+msgid "Screenshot of the whole screen"
+msgstr "Snimak celog ekrana"
+
+#: settings/src/shortcuts.cpp:208
+msgid "Screenshot of the active window"
+msgstr "Snimak aktivnog prozora"
+
+#: settings/src/shortcuts.cpp:209
+msgid "Screenshot of an area (select with the mouse)"
+msgstr "Snimak oblasti (biraš mišem)"
+
+#: settings/src/shortcuts.cpp:210
+msgid "Screen recording: whole screen (toggle)"
+msgstr "Snimanje videa: ceo ekran (uključi/isključi)"
+
+#: settings/src/shortcuts.cpp:211
+msgid "Screen recording: active window (toggle)"
+msgstr "Snimanje videa: aktivni prozor (uključi/isključi)"
+
+#: settings/src/shortcuts.cpp:212
+msgid "Screen recording: area (toggle)"
+msgstr "Snimanje videa: oblast (uključi/isključi)"
+
+#: desktop/qml/Desktop.qml:431
+msgid "Drag to move the widget"
+msgstr "Prevuci da pomeriš widget"
+
+#: desktop/qml/Desktop.qml:447
+#: crates/wm-lock/src/clock.rs:34
+msgid "Sunday"
+msgstr "Nedelja"
+
+#: desktop/qml/Desktop.qml:447
+#: crates/wm-lock/src/clock.rs:34
+msgid "Monday"
+msgstr "Ponedeljak"
+
+#: desktop/qml/Desktop.qml:447
+#: crates/wm-lock/src/clock.rs:34
+msgid "Tuesday"
+msgstr "Utorak"
+
+#: desktop/qml/Desktop.qml:447
+#: crates/wm-lock/src/clock.rs:34
+msgid "Wednesday"
+msgstr "Sreda"
+
+#: desktop/qml/Desktop.qml:447
+#: crates/wm-lock/src/clock.rs:34
+msgid "Thursday"
+msgstr "Četvrtak"
+
+#: desktop/qml/Desktop.qml:447
+#: crates/wm-lock/src/clock.rs:34
+msgid "Friday"
+msgstr "Petak"
+
+#: desktop/qml/Desktop.qml:447
+#: crates/wm-lock/src/clock.rs:34
+msgid "Saturday"
+msgstr "Subota"
+
+#: desktop/qml/Desktop.qml:448
+#: crates/wm-lock/src/clock.rs:35
+msgid "January"
+msgstr "januar"
+
+#: desktop/qml/Desktop.qml:448
+#: crates/wm-lock/src/clock.rs:35
+msgid "February"
+msgstr "februar"
+
+#: desktop/qml/Desktop.qml:448
+#: crates/wm-lock/src/clock.rs:35
+msgid "March"
+msgstr "mart"
+
+#: desktop/qml/Desktop.qml:448
+#: crates/wm-lock/src/clock.rs:35
+msgid "April"
+msgstr "april"
+
+#: desktop/qml/Desktop.qml:448
+#: crates/wm-lock/src/clock.rs:35
+msgid "May"
+msgstr "maj"
+
+#: desktop/qml/Desktop.qml:448
+#: crates/wm-lock/src/clock.rs:35
+msgid "June"
+msgstr "jun"
+
+#: desktop/qml/Desktop.qml:448
+#: crates/wm-lock/src/clock.rs:35
+msgid "July"
+msgstr "jul"
+
+#: desktop/qml/Desktop.qml:448
+#: crates/wm-lock/src/clock.rs:36
+msgid "August"
+msgstr "avgust"
+
+#: desktop/qml/Desktop.qml:448
+#: crates/wm-lock/src/clock.rs:36
+msgid "September"
+msgstr "septembar"
+
+#: desktop/qml/Desktop.qml:448
+#: crates/wm-lock/src/clock.rs:36
+msgid "October"
+msgstr "oktobar"
+
+#: desktop/qml/Desktop.qml:448
+#: crates/wm-lock/src/clock.rs:36
+msgid "November"
+msgstr "novembar"
+
+#: desktop/qml/Desktop.qml:448
+#: crates/wm-lock/src/clock.rs:36
+msgid "December"
+msgstr "decembar"
+
+#: desktop/qml/Desktop.qml:464
+#: crates/wm-lock/src/clock.rs:44
+#, qt-format
+msgid "%1, %3 %2"
+msgstr "%1, %2. %3"
+
+#: desktop/qml/Desktop.qml:486
+#, qt-format
+msgid "%1 min ago"
+msgstr "pre %1 min"
+
+#: desktop/qml/Desktop.qml:487
+#, qt-format
+msgid "%1 h ago"
+msgstr "pre %1 h"
+
+#: desktop/qml/Desktop.qml:504
+msgid "Weather: waiting for data…\nNeeds internet and a city (Settings → Weather or WavePanel). Click to refresh."
+msgstr "Vreme: čekam podatke…\nTreba internet i grad (Postavke → Vreme ili WavePanel). Klik osvežava."
+
+#: desktop/qml/Desktop.qml:547
+#, qt-format
+msgid "feels like %1"
+msgstr "oseća se kao %1"
+
+#: desktop/qml/Desktop.qml:580
+#, qt-format
+msgid "Data from %1 (offline?)"
+msgstr "Podaci od %1 (nema veze?)"
+
+#: desktop/qml/Desktop.qml:675
+msgid "Pomodoro · work"
+msgstr "Pomodoro · rad"
+
+#: desktop/qml/Desktop.qml:682
+#, qt-format
+msgid "round %1/%2 · today %3"
+msgstr "krug %1/%2 · danas %3"
+
+#: desktop/qml/Desktop.qml:708
+msgid "Pause"
+msgstr "Pauza"
+
+#: desktop/qml/Desktop.qml:708
+msgid "Resume"
+msgstr "Nastavi"
+
+#: desktop/qml/Desktop.qml:708
+msgid "Start"
+msgstr "Kreni"
+
+#: desktop/qml/Desktop.qml:709
+msgid "Skip"
+msgstr "Preskoči"
+
+#: desktop/qml/Desktop.qml:710
+msgid "Reset"
+msgstr "Reset"
+
+#: desktop/qml/Desktop.qml:758
+msgid "It's here!"
+msgstr "Stiglo je!"
+
+#: desktop/qml/Desktop.qml:786
+msgid "Set a date in Settings → Widgets"
+msgstr "Zadaj datum u Postavke → Widgeti"
+
+#: desktop/qml/Desktop.qml:815
+msgid "Add cities in Settings → Widgets."
+msgstr "Dodaj gradove u Postavke → Widgeti."
+
+#: desktop/qml/Desktop.qml:835
+msgid "tomorrow"
+msgstr "sutra"
+
+#: desktop/qml/Desktop.qml:835
+msgid "yesterday"
+msgstr "juče"
+
+#: desktop/qml/Desktop.qml:859
+#, qt-format
+msgid "changed, planned: %1"
+msgstr "izmena, po rasporedu: %1"
+
+#: desktop/qml/Desktop.qml:879
+msgid "Enter your rotation and start day in Settings → Widgets."
+msgstr "Upiši raspored i početni dan u Postavke → Widgeti."
+
+#: desktop/qml/Desktop.qml:897
+#, qt-format
+msgid "Today: %1"
+msgstr "Danas: %1"
+
+#: desktop/qml/Desktop.qml:906
+#, qt-format
+msgid "Tomorrow: %1"
+msgstr "Sutra: %1"
+
+#: desktop/qml/Desktop.qml:983
+#: desktop/src/desktopbackend.cpp:61
+#: desktop/src/widgets.cpp:511
+msgid "Tea"
+msgstr "Čaj"
+
+#: desktop/qml/Desktop.qml:1025
+msgid "Add teas in Settings → Widgets."
+msgstr "Dodaj vrste čaja u Postavke → Widgeti."
+
+#: desktop/qml/Desktop.qml:1092
+msgid "click = next"
+msgstr "klik = sledeći"
+
+#: desktop/qml/Desktop.qml:1098
+#, qt-format
+msgid "“%1”"
+msgstr "„%1“"
+
+#: desktop/qml/Desktop.qml:1137
+msgid "Esc = done"
+msgstr "Esc = gotovo"
+
+#: desktop/qml/Desktop.qml:1157
+msgid "Click and type…"
+msgstr "Klikni i piši…"
+
+#: desktop/qml/Desktop.qml:1197
+msgid "To-do"
+msgstr "Zadaci"
+
+#: desktop/qml/Desktop.qml:1204
+#, qt-format
+msgid "%n open"
+msgid_plural "%n open"
+msgstr[0] "%n otvoren"
+msgstr[1] "%n otvorena"
+msgstr[2] "%n otvorenih"
+
+#: desktop/qml/Desktop.qml:1205
+#, qt-format
+msgid "%n done"
+msgid_plural "%n done"
+msgstr[0] "%n gotov"
+msgstr[1] "%n gotova"
+msgstr[2] "%n gotovih"
+
+#: desktop/qml/Desktop.qml:1213
+msgid "All done."
+msgstr "Sve je urađeno."
+
+#: desktop/qml/Desktop.qml:1213
+msgid "No tasks yet. Add the first one below."
+msgstr "Nema zadataka. Upiši prvi ispod."
+
+#: desktop/qml/Desktop.qml:1311
+msgid "+ New task (Enter)"
+msgstr "+ Novi zadatak (Enter)"
+
+#: desktop/qml/Desktop.qml:1329
+msgid "Clear completed"
+msgstr "Očisti završene"
+
+#: desktop/qml/Desktop.qml:1358
+#: crates/wm-capture/src/main.rs:204
+msgid "Type"
+msgstr "Vrsta"
+
+#: desktop/qml/Desktop.qml:1359
+msgid "MIME"
+msgstr "MIME"
+
+#: desktop/qml/Desktop.qml:1361
+#: crates/wm-core/src/runner/model.rs:316
+msgid "File"
+msgstr "Fajl"
+
+#: desktop/qml/Desktop.qml:1362
+msgid "Points to"
+msgstr "Pokazuje na"
+
+#: desktop/qml/Desktop.qml:1364
+msgid "Contains"
+msgstr "Sadrži"
+
+#: desktop/qml/Desktop.qml:1366
+#: crates/wm-core/src/runner/model.rs:343
+#: crates/wm-core/src/runner/model.rs:347
+msgid "Command"
+msgstr "Komanda"
+
+#: desktop/qml/Desktop.qml:1367
+msgid "Description"
+msgstr "Opis"
+
+#: desktop/qml/Desktop.qml:1368
+msgid "In terminal"
+msgstr "U terminalu"
+
+#: desktop/qml/Desktop.qml:1370
+msgid "Modified"
+msgstr "Izmenjeno"
+
+#: desktop/qml/Desktop.qml:1371
+msgid "Created"
+msgstr "Napravljeno"
+
+#: desktop/qml/Desktop.qml:1372
+msgid "Accessed"
+msgstr "Otvarano"
+
+#: desktop/qml/Desktop.qml:1373
+msgid "Owner"
+msgstr "Vlasnik"
+
+#: desktop/qml/Desktop.qml:1374
+msgid "Permissions"
+msgstr "Dozvole"
+
+#: desktop/qml/Desktop.qml:1378
+#, qt-format
+msgid "Properties — %1"
+msgstr "Svojstva — %1"
+
+#: desktop/qml/Desktop.qml:1446
+msgid "Press Enter in the field to rename"
+msgstr "Enter u polju menja ime"
+
+#: desktop/qml/Desktop.qml:1493
+msgid "Allow launching (I trust this launcher)"
+msgstr "Dozvoli pokretanje (verujem ovom pokretaču)"
+
+#: desktop/qml/Desktop.qml:1494
+msgid "Allow executing the file as a program"
+msgstr "Dozvoli izvršavanje fajla kao programa"
+
+#: desktop/qml/Desktop.qml:1502
+msgid "The permission can't be changed."
+msgstr "Dozvola se ne može promeniti."
+
+#: desktop/qml/Desktop.qml:1511
+#: crates/wm-core/src/wm/pointer.rs:256
+msgid "Close"
+msgstr "Zatvori"
+
+#: desktop/qml/Polkit.qml:11
+msgid "Authentication required — WaveWM"
+msgstr "Potrebna je potvrda — WaveWM"
+
+#: desktop/qml/Polkit.qml:229
+msgid "Requested by: "
+msgstr "Zatražio: "
+
+#: desktop/qml/Polkit.qml:252
+msgid "Checking…"
+msgstr "Proveravam…"
+
+#: desktop/qml/Polkit.qml:252
+#: desktop/src/polkithelpers.cpp:54
+msgid "Password"
+msgstr "Lozinka"
+
+#: desktop/qml/Polkit.qml:282
+#: crates/wm-lock/src/view.rs:239
+msgid "Checking the password…"
+msgstr "Proveravam lozinku…"
+
+#: desktop/qml/Polkit.qml:283
+#: crates/wm-lock/src/view.rs:240
+msgid "⇪  Caps Lock is on"
+msgstr "⇪  Caps Lock je uključen"
+
+#: desktop/qml/Polkit.qml:285
+msgid "Administrator authentication required"
+msgstr "Potrebna je administratorska potvrda"
+
+#: desktop/qml/Polkit.qml:291
+msgid "⇪ Caps Lock"
+msgstr "⇪ Caps Lock"
+
+#: desktop/qml/Polkit.qml:311
+msgid "Authenticate"
+msgstr "Potvrdi"
+
+#: desktop/qml/Polkit.qml:327
+msgid "Enter confirms  ·  Esc cancels"
+msgstr "Enter potvrđuje  ·  Esc otkazuje"
+
+#: desktop/qml/Polkit.qml:327
+#, qt-format
+msgid "  ·  %1 more waiting"
+msgstr "  ·  još %1 na čekanju"
+
+#: desktop/src/desktopbackend.cpp:400
+#, qt-format
+msgid "Open all (%1)"
+msgstr "Otvori sve (%1)"
+
+#: desktop/src/desktopbackend.cpp:401
+#, qt-format
+msgid "Move to trash (%1)"
+msgstr "Premesti u smeće (%1)"
+
+#: desktop/src/desktopbackend.cpp:408
+msgid "Allow launching"
+msgstr "Dozvoli pokretanje"
+
+#: desktop/src/desktopbackend.cpp:413
+msgid "Open"
+msgstr "Otvori"
+
+#: desktop/src/desktopbackend.cpp:415
+msgid "Rename…  (F2)"
+msgstr "Preimenuj…  (F2)"
+
+#: desktop/src/desktopbackend.cpp:417
+msgid "Move to trash"
+msgstr "Premesti u smeće"
+
+#: desktop/src/desktopbackend.cpp:419
+msgid "Properties"
+msgstr "Svojstva"
+
+#: desktop/src/desktopbackend.cpp:516
+msgid "The icon no longer exists."
+msgstr "Ikonica više ne postoji."
+
+#: desktop/src/desktopbackend.cpp:518
+msgid "The name cannot be empty."
+msgstr "Ime ne može biti prazno."
+
+#: desktop/src/desktopbackend.cpp:523
+msgid "The name cannot contain a line break."
+msgstr "Ime ne može imati novi red."
+
+#: desktop/src/desktopbackend.cpp:525
+msgid "The file cannot be read."
+msgstr "Fajl se ne može pročitati."
+
+#: desktop/src/desktopbackend.cpp:530
+msgid "Writing failed (no permission?)."
+msgstr "Upis nije uspeo (nema dozvole?)."
+
+#: desktop/src/desktopbackend.cpp:534
+msgid "The name cannot contain “/”."
+msgstr "Ime ne može sadržati „/“."
+
+#: desktop/src/desktopbackend.cpp:535
+msgid "That name is not allowed."
+msgstr "To ime nije dozvoljeno."
+
+#: desktop/src/desktopbackend.cpp:539
+#, qt-format
+msgid "“%1” already exists."
+msgstr "Već postoji „%1“."
+
+#: desktop/src/desktopbackend.cpp:540
+msgid "Renaming failed (no permission?)."
+msgstr "Preimenovanje nije uspelo (nema dozvole?)."
+
+#: desktop/src/desktopbackend.cpp:576
+msgid "yyyy-MM-dd HH:mm"
+msgstr "d. M. yyyy. HH:mm"
+
+#: desktop/src/desktopbackend.cpp:621
+#, qt-format
+msgid "%1 files, %2 folders"
+msgstr "fajlova: %1, foldera: %2"
+
+#: desktop/src/desktopbackend.cpp:622
+#: desktop/src/desktopbackend.cpp:623
+#, qt-format
+msgid "more than %1"
+msgstr "više od %1"
+
+#: desktop/src/desktopbackend.cpp:626
+msgid "Application launcher (.desktop)"
+msgstr "Pokretač programa (.desktop)"
+
+#: desktop/src/desktopbackend.cpp:901
+msgid "Green"
+msgstr "Zeleni"
+
+#: desktop/src/desktopbackend.cpp:901
+msgid "Black"
+msgstr "Crni"
+
+#: desktop/src/desktopbackend.cpp:901
+msgid "Herbal"
+msgstr "Biljni"
+
+#: desktop/src/desktopbackend.cpp:901
+msgid "White"
+msgstr "Beli"
+
+#: desktop/src/menuitems.cpp:23
+msgid "Application categories"
+msgstr "Kategorije programa"
+
+#: desktop/src/menuitems.cpp:84
+msgid "Graphics"
+msgstr "Grafika"
+
+#: desktop/src/menuitems.cpp:85
+msgid "Games"
+msgstr "Igre"
+
+#: desktop/src/menuitems.cpp:86
+msgid "Internet"
+msgstr "Internet"
+
+#: desktop/src/menuitems.cpp:87
+msgid "Office"
+msgstr "Kancelarija"
+
+#: desktop/src/menuitems.cpp:88
+msgid "Multimedia"
+msgstr "Multimedija"
+
+#: desktop/src/menuitems.cpp:89
+msgid "Science"
+msgstr "Nauka"
+
+#: desktop/src/menuitems.cpp:90
+msgid "Education"
+msgstr "Obrazovanje"
+
+#: desktop/src/menuitems.cpp:91
+msgid "Preferences"
+msgstr "Podešavanja"
+
+#: desktop/src/menuitems.cpp:92
+msgid "Accessories"
+msgstr "Pomagala"
+
+#: desktop/src/menuitems.cpp:93
+msgid "Development"
+msgstr "Razvoj"
+
+#: desktop/src/menuitems.cpp:134
+msgid "Other"
+msgstr "Ostalo"
+
+#: desktop/src/polkitagent.cpp:56
+#, qt-format
+msgid "no logind session for this process (%1)"
+msgstr "nema logind sesije za ovaj proces (%1)"
+
+#: desktop/src/polkitagent.cpp:64
+msgid "unknown error"
+msgstr "nepoznata greška"
+
+#: desktop/src/polkitagent.cpp:242
+#: desktop/src/polkitagent.cpp:244
+#: desktop/src/polkithelpers.cpp:55
+msgid "Wrong password"
+msgstr "Pogrešna lozinka"
+
+#: desktop/src/polkitagent.cpp:243
+#: crates/wm-lock/src/view.rs:236
+#, qt-format
+msgid "Wrong password (%1×)"
+msgstr "Pogrešna lozinka (%1×)"
+
+#: desktop/src/polkitagent.cpp:254
+msgid "Could not verify (polkit-agent-helper-1). Confirm to try again, or cancel."
+msgstr "Provera nije moguća (polkit-agent-helper-1). Potvrdi da pokušaš ponovo ili otkaži."
+
+#: desktop/src/polkithelpers.cpp:57
+#, qt-format
+msgid "The account is temporarily locked after too many failed attempts: %1"
+msgstr "Nalog je privremeno zaključan posle više pogrešnih pokušaja: %1"
+
+#: desktop/src/widgets.cpp:224
+msgid "Pomodoro: break"
+msgstr "Pomodoro: pauza"
+
+#: desktop/src/widgets.cpp:225
+#, qt-format
+msgid "Work session %1 done. %2: %3 min."
+msgstr "Završen %1. rad. %2: %3 min."
+
+#: desktop/src/widgets.cpp:236
+msgid "Pomodoro: back to work"
+msgstr "Pomodoro: nazad na posao"
+
+#: desktop/src/widgets.cpp:237
+#, qt-format
+msgid "The break is over. Click “Start” for work session %1 (%2 min)."
+msgstr "Pauza je gotova. Klikni „Kreni“ za %1. rad (%2 min)."
+
+#: desktop/src/widgets.cpp:475
+msgid "same time"
+msgstr "isto"
+
+#: desktop/src/widgets.cpp:533
+#, qt-format
+msgid "%1 is ready"
+msgstr "%1 je gotov"
+
+#: desktop/src/widgets.cpp:533
+msgid "Take out the tea bag (or strainer) — enjoy!"
+msgstr "Izvadi kesicu (ili cedilo) — prijatno!"
+
+#: desktop/src/widgets.cpp:548
+msgid "The early bird catches the worm. — proverb"
+msgstr "Ko rano rani, dve sreće grabi. — narodna poslovica"
+
+#: desktop/src/widgets.cpp:549
+msgid "No pain, no gain. — proverb"
+msgstr "Bez muke nema nauke. — narodna poslovica"
+
+#: desktop/src/widgets.cpp:550
+msgid "Still waters run deep. — proverb"
+msgstr "Tiha voda breg roni. — narodna poslovica"
+
+#: desktop/src/widgets.cpp:551
+msgid "Little by little, a little becomes a lot. — proverb"
+msgstr "Zrno po zrno — pogača, kamen po kamen — palača. — narodna poslovica"
+
+#: desktop/src/widgets.cpp:552
+msgid "Never put off till tomorrow what you can do today. — proverb"
+msgstr "Ne ostavljaj za sutra ono što možeš uraditi danas. — narodna poslovica"
+
+#: desktop/src/widgets.cpp:553
+msgid "A word to the wise is enough. — proverb"
+msgstr "Pametnom je i jedna reč dosta. — narodna poslovica"
+
+#: desktop/src/widgets.cpp:554
+msgid "The higher you fly, the harder you fall. — proverb"
+msgstr "Ko visoko leti, nisko pada. — narodna poslovica"
+
+#: desktop/src/widgets.cpp:555
+msgid "Patience is a virtue. — proverb"
+msgstr "Strpljen — spašen. — narodna poslovica"
+
+#: desktop/src/widgets.cpp:556
+msgid "A good name travels far, a bad one farther. — proverb"
+msgstr "Dobar glas daleko se čuje, a zao još dalje. — narodna poslovica"
+
+#: desktop/src/widgets.cpp:557
+msgid "He who laughs last laughs best. — proverb"
+msgstr "Ko se zadnji smeje, najslađe se smeje. — narodna poslovica"
+
+#: desktop/src/widgets.cpp:558
+msgid "All in good time. — proverb"
+msgstr "Sve u svoje vreme. — narodna poslovica"
+
+#: desktop/src/widgets.cpp:559
+msgid "Work is the best remedy. — proverb"
+msgstr "U radu je spas. — narodna poslovica"
+
+#: desktop/src/widgets.cpp:560
+msgid "He who digs a pit for others falls into it himself. — proverb"
+msgstr "Ko drugome jamu kopa, sam u nju pada. — narodna poslovica"
+
+#: desktop/src/widgets.cpp:561
+msgid "Where there's a will, there's a way. — proverb"
+msgstr "Gde ima volje, ima i načina. — narodna poslovica"
+
+#: desktop/src/widgets.cpp:562
+msgid "Measure twice, cut once. — proverb"
+msgstr "Dva puta meri, jednom seci. — narodna poslovica"
+
+#: desktop/src/widgets.cpp:563
+msgid "A bird in the hand is worth two in the bush. — proverb"
+msgstr "Bolje vrabac u ruci nego golub na grani. — narodna poslovica"
+
+#: desktop/src/widgets.cpp:564
+msgid "What you can do today, don't leave for tomorrow. — proverb"
+msgstr "Što možeš danas, ne ostavljaj za sutra. — narodna poslovica"
+
+#: desktop/src/widgets.cpp:565
+msgid "Better to ask the way than to go astray. — proverb"
+msgstr "Ko pita, ne skita. — narodna poslovica"
+
+#: desktop/src/widgets.cpp:566
+msgid "The apple doesn't fall far from the tree. — proverb"
+msgstr "Iver ne pada daleko od klade. — narodna poslovica"
+
+#: desktop/src/widgets.cpp:567
+msgid "Every beginning is hard. — proverb"
+msgstr "Svaki početak je težak. — narodna poslovica"
+
+#: desktop/src/widgets.cpp:568
+msgid "It is no shame not to know; the shame is not to learn. — proverb"
+msgstr "Nije sramota ne znati, sramota je ne učiti. — narodna poslovica"
+
+#: desktop/src/widgets.cpp:569
+msgid "A kind word opens even iron doors. — proverb"
+msgstr "Lepa reč i gvozdena vrata otvara. — narodna poslovica"
+
+#: desktop/src/widgets.cpp:570
+msgid "All that glitters is not gold. — proverb"
+msgstr "Nije zlato sve što sija. — narodna poslovica"
+
+#: desktop/src/widgets.cpp:571
+msgid "Drop by drop, the sea is filled. — proverb"
+msgstr "Kap po kap — eto mora. — narodna poslovica"
+
+#: desktop/src/widgets.cpp:572
+msgid "A friend in need is a friend indeed. — proverb"
+msgstr "Prijatelj se u nevolji poznaje. — narodna poslovica"
+
+#: desktop/src/widgets.cpp:573
+msgid "It does not matter how slowly you go as long as you do not stop. — Confucius"
+msgstr "Nije važno koliko sporo ideš, dok god ne staješ. — Konfučije"
+
+#: desktop/src/widgets.cpp:574
+msgid "A journey of a thousand miles begins with a single step. — Lao Tzu"
+msgstr "Put od hiljadu milja počinje jednim korakom. — Lao Ce"
+
+#: desktop/src/widgets.cpp:575
+msgid "Knowing others is wisdom; knowing yourself is enlightenment. — Lao Tzu"
+msgstr "Ko poznaje druge, mudar je; ko poznaje sebe, prosvetljen je. — Lao Ce"
+
+#: desktop/src/widgets.cpp:576
+msgid "Nature does not hurry, yet everything is accomplished. — Lao Tzu"
+msgstr "Priroda ne žuri, a ipak sve stigne. — Lao Ce"
+
+#: desktop/src/widgets.cpp:577
+msgid "Learning without thought is labor lost; thought without learning is perilous. — Confucius"
+msgstr "Učiti bez razmišljanja je uzalud; razmišljati bez učenja je opasno. — Konfučije"
+
+#: desktop/src/widgets.cpp:578
+msgid "Choose a job you love, and you will never have to work a day in your life. — Confucius"
+msgstr "Biraj posao koji voliš i nećeš morati da radiš ni dana u životu. — Konfučije"
+
+#: desktop/src/widgets.cpp:579
+msgid "It is not that we have a short time to live, but that we waste a lot of it. — Seneca"
+msgstr "Nije da imamo malo vremena, nego ga mnogo trošimo. — Seneka"
+
+#: desktop/src/widgets.cpp:580
+msgid "While we are postponing, life speeds by. — Seneca"
+msgstr "Dok odlažemo, život prolazi. — Seneka"
+
+#: desktop/src/widgets.cpp:581
+msgid "Luck is what happens when preparation meets opportunity. — Seneca"
+msgstr "Sreća je kad se pripremljenost sretne sa prilikom. — Seneka"
+
+#: desktop/src/widgets.cpp:582
+msgid "We suffer more often in imagination than in reality. — Seneca"
+msgstr "Više nas plaši zamišljeno nego stvarno. — Seneka"
+
+#: desktop/src/widgets.cpp:583
+msgid "You have power over your mind, not outside events. Realize this, and you will find strength. — Marcus Aurelius"
+msgstr "Imaš moć nad svojim umom, ne nad spoljnim događajima. Shvati to i naći ćeš snagu. — Marko Aurelije"
+
+#: desktop/src/widgets.cpp:584
+msgid "Waste no more time arguing what a good man should be. Be one. — Marcus Aurelius"
+msgstr "Ne troši vreme raspravljajući kakav treba da bude dobar čovek. Budi takav. — Marko Aurelije"
+
+#: desktop/src/widgets.cpp:585
+msgid "What stands in the way becomes the way. — Marcus Aurelius"
+msgstr "Prepreka na putu postaje put. — Marko Aurelije"
+
+#: desktop/src/widgets.cpp:586
+msgid "The quality of your thoughts determines the quality of your life. — Marcus Aurelius"
+msgstr "Kvalitet tvojih misli određuje kvalitet tvog života. — Marko Aurelije"
+
+#: desktop/src/widgets.cpp:587
+msgid "It's not what happens to you, but how you react to it that matters. — Epictetus"
+msgstr "Nije bitno šta ti se dešava, već kako na to reaguješ. — Epiktet"
+
+#: desktop/src/widgets.cpp:588
+msgid "First say to yourself what you would be, and then do what you have to do. — Epictetus"
+msgstr "Prvo reci sebi ko želiš da budeš, pa onda radi ono što moraš. — Epiktet"
+
+#: desktop/src/widgets.cpp:589
+msgid "We are what we repeatedly do. — Aristotle"
+msgstr "Mi smo ono što stalno činimo. — Aristotel"
+
+#: desktop/src/widgets.cpp:590
+msgid "Well begun is half done. — Aristotle"
+msgstr "Dobro započeto, upola je gotovo. — Aristotel"
+
+#: desktop/src/widgets.cpp:591
+msgid "The only constant in life is change. — Heraclitus"
+msgstr "Jedino što je stalno jeste promena. — Heraklit"
+
+#: desktop/src/widgets.cpp:592
+msgid "No man ever steps in the same river twice. — Heraclitus"
+msgstr "Niko ne ulazi dva puta u istu reku. — Heraklit"
+
+#: desktop/src/widgets.cpp:593
+msgid "I know that I know nothing. — Socrates"
+msgstr "Znam da ništa ne znam. — Sokrat"
+
+#: desktop/src/widgets.cpp:594
+msgid "The unexamined life is not worth living. — Socrates"
+msgstr "Neispitan život nije vredan življenja. — Sokrat"
+
+#: desktop/src/widgets.cpp:595
+msgid "The beginning is the most important part of the work. — Plato"
+msgstr "Početak je najvažniji deo posla. — Platon"
+
+#: desktop/src/widgets.cpp:596
+msgid "He is rich who is content with little. — Epicurus"
+msgstr "Bogat je onaj ko je zadovoljan sa malo. — Epikur"
+
+#: desktop/src/widgets.cpp:597
+msgid "Time is the wisest counselor of all. — Pericles"
+msgstr "Vreme je najmudriji savetnik. — Periklo"
+
+#: desktop/src/widgets.cpp:598
+msgid "Dripping water hollows out stone. — Ovid"
+msgstr "Uporna kap buši kamen. — Ovidije"
+
+#: desktop/src/widgets.cpp:599
+msgid "Fortune favors the bold. — Virgil"
+msgstr "Sreća prati hrabre. — Vergilije"
+
+#: desktop/src/widgets.cpp:600
+msgid "Seize the day. — Horace"
+msgstr "Iskoristi dan. — Horacije"
+
+#: desktop/src/widgets.cpp:601
+msgid "Where there's a will there's a way; where there's none, there's an excuse. — proverb"
+msgstr "Ko želi, naći će način; ko ne želi, naći će izgovor. — narodna poslovica"
+
+#: desktop/src/widgets.cpp:602
+msgid "A wise man doesn't say all he knows, but knows all he says. — proverb"
+msgstr "Mudar čovek ne kaže sve što zna, ali zna sve što kaže. — narodna poslovica"
+
+#: desktop/src/widgets.cpp:603
+msgid "Good things come to those who wait. — proverb"
+msgstr "Ko čeka, dočeka. — narodna poslovica"
+
+#: common/i18n.h:99
+msgid "English"
+msgstr "engleski"
+
+#: common/i18n.h:99
+msgid "German"
+msgstr "nemački"
+
+#: common/i18n.h:100
+msgid "Spanish"
+msgstr "španski"
+
+#: common/i18n.h:100
+msgid "French"
+msgstr "francuski"
+
+#: common/i18n.h:101
+msgid "Polish"
+msgstr "poljski"
+
+#: common/i18n.h:101
+msgid "Portuguese (Brazil)"
+msgstr "portugalski (Brazil)"
+
+#: common/i18n.h:102
+msgid "Russian"
+msgstr "ruski"
+
+#: common/i18n.h:102
+msgid "Serbian (Latin script)"
+msgstr "srpski (latinica)"
+
+#: common/i18n.h:103
+msgid "Serbian (Cyrillic script)"
+msgstr "srpski (ćirilica)"
+
+#: common/i18n.h:103
+msgid "Ukrainian"
+msgstr "ukrajinski"
+
+#: common/menu_defaults.h:12
+msgid "Files"
+msgstr "Fajlovi"
+
+#: common/menu_defaults.h:12
+#: crates/wm-core/src/runner/model.rs:197
+msgid "Settings"
+msgstr "Postavke"
+
+#: common/menu_defaults.h:12
+#: crates/wm-core/src/runner/model.rs:199
+msgid "Reload settings"
+msgstr "Osveži podešavanja"
+
+#: common/shifts.h:35
+msgid "Day"
+msgstr "Dnevna"
+
+#: common/shifts.h:36
+msgid "Night"
+msgstr "Noćna"
+
+#: common/shifts.h:37
+msgid "Morning"
+msgstr "Jutarnja"
+
+#: common/shifts.h:38
+msgid "Afternoon"
+msgstr "Popodnevna"
+
+#: common/shifts.h:39
+msgid "24 hours"
+msgstr "24 sata"
+
+#: common/shifts.h:40
+msgid "After night"
+msgstr "Posle noćne"
+
+#: common/shifts.h:41
+msgid "Day off"
+msgstr "Slobodan"
+
+#: common/shifts.h:42
+msgid "Vacation"
+msgstr "Godišnji odmor"
+
+#: common/shifts.h:43
+msgid "Sick leave"
+msgstr "Bolovanje"
+
+#: common/shifts.h:218
+msgid "12-24-12-48 (day, night, after night, day off)"
+msgstr "12-24-12-48 (dnevna, noćna, posle noćne, slobodan)"
+
+#: common/shifts.h:219
+msgid "12 h day, 24 h off, 12 h night, 48 h off — a 4-day cycle."
+msgstr "12 h dnevna, 24 h odmora, 12 h noćna, 48 h odmora — ciklus od 4 dana."
+
+#: common/shifts.h:220
+msgid "12-24-12-72 (day, night, after night, 2 days off)"
+msgstr "12-24-12-72 (dnevna, noćna, posle noćne, 2 slobodna)"
+
+#: common/shifts.h:221
+msgid "Like 12-24-12-48 with one more day off — a 5-day cycle."
+msgstr "Kao 12-24-12-48, sa jednim slobodnim danom više — ciklus od 5 dana."
+
+#: common/shifts.h:222
+msgid "2 days, 2 nights, 4 off"
+msgstr "2 dnevne, 2 noćne, 4 slobodna"
+
+#: common/shifts.h:223
+msgid "An 8-day cycle; the first day after the second night is “after night”."
+msgstr "Ciklus od 8 dana; prvi dan posle druge noćne je „posle noćne“."
+
+#: common/shifts.h:224
+msgid "4 days on, 4 off"
+msgstr "4 dana rada, 4 slobodna"
+
+#: common/shifts.h:224
+msgid "An 8-day cycle."
+msgstr "Ciklus od 8 dana."
+
+#: common/shifts.h:225
+msgid "24 hours on, 48 off"
+msgstr "24 sata rada, 48 slobodno"
+
+#: common/shifts.h:225
+msgid "A 24-hour duty (e.g. 08–08), then two days off."
+msgstr "Dežurstvo od 24 h (npr. 08–08), pa dva dana odmora."
+
+#: common/shifts.h:226
+msgid "24 hours on, 72 off"
+msgstr "24 sata rada, 72 slobodno"
+
+#: common/shifts.h:226
+msgid "A 24-hour duty, then three days off."
+msgstr "Dežurstvo od 24 h, pa tri dana odmora."
+
+#: common/shifts.h:227
+msgid "Three shifts, rotating weekly"
+msgstr "Tri smene, menjaju se nedeljno"
+
+#: common/shifts.h:228
+msgid "A week of mornings, a week of afternoons, a week of nights (Mon–Fri) — a 3-week cycle."
+msgstr "Nedelja jutarnja, nedelja popodnevna, nedelja noćna (pon–pet) — ciklus od 3 nedelje."
+
+#: common/shifts.h:229
+msgid "Two shifts, rotating weekly"
+msgstr "Dve smene, menjaju se nedeljno"
+
+#: common/shifts.h:230
+msgid "A week of mornings, a week of afternoons (Mon–Fri)."
+msgstr "Nedelja jutarnja, nedelja popodnevna (pon–pet)."
+
+#: common/shifts.h:231
+msgid "Weekdays (Mon–Fri)"
+msgstr "Radni dani (pon–pet)"
+
+#: common/shifts.h:231
+msgid "Monday to Friday, weekends off."
+msgstr "Rad od ponedeljka do petka, vikend slobodan."
+
+#: common/shifts.h:35
+msgctxt "shift"
+msgid "D"
+msgstr "D"
+
+#: common/shifts.h:36
+msgctxt "shift"
+msgid "N"
+msgstr "N"
+
+#: common/shifts.h:37
+msgctxt "shift"
+msgid "M"
+msgstr "J"
+
+#: common/shifts.h:38
+msgctxt "shift"
+msgid "A"
+msgstr "P"
+
+#: common/shifts.h:40
+msgctxt "shift"
+msgid "R"
+msgstr "S"
+
+#: common/shifts.h:41
+msgctxt "shift"
+msgid "O"
+msgstr "O"
+
+#: common/shifts.h:42
+msgctxt "shift"
+msgid "V"
+msgstr "GO"
+
+#: common/shifts.h:43
+msgctxt "shift"
+msgid "SL"
+msgstr "B"
+
+#: common/world_cities.h:14
+msgid "Belgrade"
+msgstr "Beograd"
+
+#: common/world_cities.h:14
+msgid "London"
+msgstr "London"
+
+#: common/world_cities.h:14
+msgid "Dublin"
+msgstr "Dablin"
+
+#: common/world_cities.h:15
+msgid "Lisbon"
+msgstr "Lisabon"
+
+#: common/world_cities.h:15
+msgid "Paris"
+msgstr "Pariz"
+
+#: common/world_cities.h:15
+msgid "Berlin"
+msgstr "Berlin"
+
+#: common/world_cities.h:16
+msgid "Vienna"
+msgstr "Beč"
+
+#: common/world_cities.h:16
+msgid "Zurich"
+msgstr "Cirih"
+
+#: common/world_cities.h:16
+msgid "Rome"
+msgstr "Rim"
+
+#: common/world_cities.h:16
+msgid "Madrid"
+msgstr "Madrid"
+
+#: common/world_cities.h:17
+msgid "Amsterdam"
+msgstr "Amsterdam"
+
+#: common/world_cities.h:17
+msgid "Stockholm"
+msgstr "Stokholm"
+
+#: common/world_cities.h:17
+msgid "Oslo"
+msgstr "Oslo"
+
+#: common/world_cities.h:18
+msgid "Warsaw"
+msgstr "Varšava"
+
+#: common/world_cities.h:18
+msgid "Prague"
+msgstr "Prag"
+
+#: common/world_cities.h:18
+msgid "Budapest"
+msgstr "Budimpešta"
+
+#: common/world_cities.h:19
+msgid "Zagreb"
+msgstr "Zagreb"
+
+#: common/world_cities.h:19
+msgid "Ljubljana"
+msgstr "Ljubljana"
+
+#: common/world_cities.h:19
+msgid "Sarajevo"
+msgstr "Sarajevo"
+
+#: common/world_cities.h:20
+msgid "Podgorica"
+msgstr "Podgorica"
+
+#: common/world_cities.h:20
+msgid "Skopje"
+msgstr "Skoplje"
+
+#: common/world_cities.h:20
+msgid "Sofia"
+msgstr "Sofija"
+
+#: common/world_cities.h:21
+msgid "Bucharest"
+msgstr "Bukurešt"
+
+#: common/world_cities.h:21
+msgid "Athens"
+msgstr "Atina"
+
+#: common/world_cities.h:21
+msgid "Istanbul"
+msgstr "Istanbul"
+
+#: common/world_cities.h:22
+msgid "Kyiv"
+msgstr "Kijev"
+
+#: common/world_cities.h:22
+msgid "Moscow"
+msgstr "Moskva"
+
+#: common/world_cities.h:22
+msgid "Dubai"
+msgstr "Dubai"
+
+#: common/world_cities.h:22
+msgid "Delhi"
+msgstr "Delhi"
+
+#: common/world_cities.h:23
+msgid "Bangkok"
+msgstr "Bangkok"
+
+#: common/world_cities.h:23
+msgid "Singapore"
+msgstr "Singapur"
+
+#: common/world_cities.h:23
+msgid "Beijing"
+msgstr "Peking"
+
+#: common/world_cities.h:24
+msgid "Hong Kong"
+msgstr "Hong Kong"
+
+#: common/world_cities.h:24
+msgid "Tokyo"
+msgstr "Tokio"
+
+#: common/world_cities.h:24
+msgid "Seoul"
+msgstr "Seul"
+
+#: common/world_cities.h:25
+msgid "Sydney"
+msgstr "Sidnej"
+
+#: common/world_cities.h:25
+msgid "Perth"
+msgstr "Pert"
+
+#: common/world_cities.h:25
+msgid "Auckland"
+msgstr "Okland"
+
+#: common/world_cities.h:26
+msgid "Cairo"
+msgstr "Kairo"
+
+#: common/world_cities.h:26
+msgid "Johannesburg"
+msgstr "Johanesburg"
+
+#: common/world_cities.h:26
+msgid "New York"
+msgstr "Njujork"
+
+#: common/world_cities.h:27
+msgid "Toronto"
+msgstr "Toronto"
+
+#: common/world_cities.h:27
+msgid "Chicago"
+msgstr "Čikago"
+
+#: common/world_cities.h:27
+msgid "Denver"
+msgstr "Denver"
+
+#: common/world_cities.h:28
+msgid "Los Angeles"
+msgstr "Los Anđeles"
+
+#: common/world_cities.h:28
+msgid "Vancouver"
+msgstr "Vankuver"
+
+#: common/world_cities.h:28
+msgid "Mexico City"
+msgstr "Meksiko Siti"
+
+#: common/world_cities.h:29
+msgid "Sao Paulo"
+msgstr "Sao Paulo"
+
+#: common/world_cities.h:29
+msgid "Buenos Aires"
+msgstr "Buenos Ajres"
+
+#: crates/wm-capture/src/main.rs:194
+#: crates/wm-core/src/shot.rs:306
+#: crates/wm-core/src/runner/model.rs:198
+msgid "Screenshot"
+msgstr "Snimak ekrana"
+
+#: crates/wm-capture/src/main.rs:195
+msgid "Screen recording in progress"
+msgstr "Snimanje videa je u toku"
+
+#: crates/wm-capture/src/main.rs:196
+msgid "Stop (Enter)"
+msgstr "Zaustavi (Enter)"
+
+#: crates/wm-capture/src/main.rs:197
+msgid "What to capture"
+msgstr "Šta snimam"
+
+#: crates/wm-capture/src/main.rs:198
+msgid "Whole screen"
+msgstr "Ceo ekran"
+
+#: crates/wm-capture/src/main.rs:199
+msgid "all monitors"
+msgstr "svi monitori"
+
+#: crates/wm-capture/src/main.rs:200
+msgid "Active window"
+msgstr "Aktivni prozor"
+
+#: crates/wm-capture/src/main.rs:201
+#: crates/wm-core/src/shot.rs:220
+msgid "no active window"
+msgstr "nema aktivnog prozora"
+
+#: crates/wm-capture/src/main.rs:202
+msgid "Area"
+msgstr "Oblast"
+
+#: crates/wm-capture/src/main.rs:203
+msgid "select with the mouse"
+msgstr "biraš mišem"
+
+#: crates/wm-capture/src/main.rs:205
+msgid "Picture  (S)"
+msgstr "Slika  (S)"
+
+#: crates/wm-capture/src/main.rs:206
+msgid "Video  (V)"
+msgstr "Video  (V)"
+
+#: crates/wm-capture/src/main.rs:207
+msgid "Video — ffmpeg missing"
+msgstr "Video — nema ffmpeg"
+
+#: crates/wm-capture/src/main.rs:208
+msgid "Delay"
+msgstr "Odlaganje"
+
+#: crates/wm-capture/src/main.rs:209
+msgid "now"
+msgstr "odmah"
+
+#: crates/wm-capture/src/main.rs:210
+msgid "1 2 3 mode · S/V · ↑↓ delay · Esc"
+msgstr "1 2 3 način · S/V · ↑↓ odlaganje · Esc"
+
+#: crates/wm-capture/src/main.rs:212
+msgid "Stop video"
+msgstr "Zaustavi video"
+
+#: crates/wm-capture/src/main.rs:213
+msgid "Record video"
+msgstr "Snimaj video"
+
+#: crates/wm-capture/src/main.rs:214
+msgid "Capture"
+msgstr "Snimi"
+
+#: crates/wm-capture/src/main.rs:221
+msgid "untitled"
+msgstr "bez naslova"
+
+#: crates/wm-core/src/osd.rs:247
+msgid "Muted"
+msgstr "Tiho"
+
+#: crates/wm-core/src/shot.rs:113
+#, qt-format
+msgid "no X server: %1"
+msgstr "nema X servera: %1"
+
+#: crates/wm-core/src/shot.rs:221
+msgid "area selection was cancelled"
+msgstr "izbor oblasti je otkazan"
+
+#: crates/wm-core/src/shot.rs:231
+#, qt-format
+msgid "unsupported image format (%1 bytes per pixel)"
+msgstr "nepodržan format slike (%1 bajta po pikselu)"
+
+#: crates/wm-core/src/shot.rs:319
+msgid "Screenshot saved"
+msgstr "Snimak ekrana sačuvan"
+
+#: crates/wm-core/src/shot.rs:322
+msgid "Screenshot failed"
+msgstr "Snimak ekrana nije uspeo"
+
+#: crates/wm-core/src/shot.rs:356
+msgid "Screen recording stopped"
+msgstr "Snimanje videa zaustavljeno"
+
+#: crates/wm-core/src/shot.rs:356
+msgid "The file was saved"
+msgstr "Fajl je sačuvan"
+
+#: crates/wm-core/src/shot.rs:370
+#: crates/wm-core/src/shot.rs:371
+msgid "Screen recording"
+msgstr "Snimanje videa"
+
+#: crates/wm-core/src/shot.rs:370
+msgid "the area is too small"
+msgstr "oblast je premala"
+
+#: crates/wm-core/src/shot.rs:387
+msgid "Screen recording started"
+msgstr "Snimanje videa počelo"
+
+#: crates/wm-core/src/shot.rs:387
+#, qt-format
+msgid "%1 (the same shortcut stops it)"
+msgstr "%1 (ista prečica zaustavlja)"
+
+#: crates/wm-core/src/shot.rs:392
+msgid "Screen recording failed"
+msgstr "Snimanje videa nije uspelo"
+
+#: crates/wm-core/src/shot.rs:392
+#, qt-format
+msgid "needs ffmpeg (%1)"
+msgstr "treba ffmpeg (%1)"
+
+#: crates/wm-core/src/switcher.rs:308
+msgid "Alt+` windows of the application · Q close · Esc cancel"
+msgstr "Alt+` prozori programa · Q zatvori · Esc odustani"
+
+#: crates/wm-core/src/switcher.rs:308
+msgid "Q close · ←→ select · Esc cancel"
+msgstr "Q zatvori · ←→ izbor · Esc odustani"
+
+#: crates/wm-core/src/weather.rs:72
+#, qt-format
+msgid "Feels like %1 · humidity %2% · wind %3"
+msgstr "Oseća se kao %1 · vlažnost %2% · vetar %3"
+
+#: crates/wm-core/src/weather.rs:83
+msgid "Clear"
+msgstr "Vedro"
+
+#: crates/wm-core/src/weather.rs:84
+msgid "Mostly clear"
+msgstr "Pretežno vedro"
+
+#: crates/wm-core/src/weather.rs:85
+msgid "Partly cloudy"
+msgstr "Delimično oblačno"
+
+#: crates/wm-core/src/weather.rs:86
+msgid "Overcast"
+msgstr "Oblačno"
+
+#: crates/wm-core/src/weather.rs:87
+msgid "Fog"
+msgstr "Magla"
+
+#: crates/wm-core/src/weather.rs:88
+msgid "Drizzle"
+msgstr "Rosulja"
+
+#: crates/wm-core/src/weather.rs:89
+msgid "Rain"
+msgstr "Kiša"
+
+#: crates/wm-core/src/weather.rs:90
+msgid "Heavy rain"
+msgstr "Jaka kiša"
+
+#: crates/wm-core/src/weather.rs:91
+msgid "Snow"
+msgstr "Sneg"
+
+#: crates/wm-core/src/weather.rs:92
+msgid "Heavy snow"
+msgstr "Jak sneg"
+
+#: crates/wm-core/src/weather.rs:93
+msgid "Showers"
+msgstr "Pljuskovi"
+
+#: crates/wm-core/src/weather.rs:94
+msgid "Heavy showers"
+msgstr "Jaki pljuskovi"
+
+#: crates/wm-core/src/weather.rs:95
+msgid "Snow showers"
+msgstr "Snežni pljuskovi"
+
+#: crates/wm-core/src/weather.rs:96
+msgid "Thunderstorm"
+msgstr "Grmljavina"
+
+#: crates/wm-core/src/weather.rs:97
+msgid "Thunderstorm with hail"
+msgstr "Grmljavina sa gradom"
+
+#: crates/wm-core/src/weather.rs:98
+msgid "Unknown"
+msgstr "Nepoznato"
+
+#: crates/wm-core/src/weather.rs:595
+msgid "No location: enter a city in Settings → Weather (or in the WavePanel weather applet)."
+msgstr "Nema lokacije: upiši grad u Postavke → Vreme (ili u WavePanelov vremenski dodatak)."
+
+#: crates/wm-core/src/weather.rs:602
+msgid "City not found (or no internet)."
+msgstr "Grad nije pronađen (ili nema interneta)."
+
+#: crates/wm-core/src/weather.rs:607
+msgid "Download failed (needs curl and internet)."
+msgstr "Preuzimanje nije uspelo (treba curl i internet)."
+
+#: crates/wm-core/src/runner/calc.rs:42
+#, qt-format
+msgid "invalid number “%1”"
+msgstr "neispravan broj „%1“"
+
+#: crates/wm-core/src/runner/calc.rs:60
+#, qt-format
+msgid "unknown character “%1”"
+msgstr "nepoznat znak „%1“"
+
+#: crates/wm-core/src/runner/calc.rs:91
+msgid "division by zero"
+msgstr "deljenje nulom"
+
+#: crates/wm-core/src/runner/calc.rs:140
+msgid "missing “)”"
+msgstr "nedostaje „)“"
+
+#: crates/wm-core/src/runner/calc.rs:159
+#, qt-format
+msgid "unknown function “%1”"
+msgstr "nepoznata funkcija „%1“"
+
+#: crates/wm-core/src/runner/calc.rs:167
+msgid "unexpected “;”"
+msgstr "neočekivan „;“"
+
+#: crates/wm-core/src/runner/calc.rs:168
+msgid "extra “)”"
+msgstr "višak „)“"
+
+#: crates/wm-core/src/runner/calc.rs:169
+#, qt-format
+msgid "unexpected “%1”"
+msgstr "neočekivan „%1“"
+
+#: crates/wm-core/src/runner/calc.rs:170
+msgid "incomplete expression"
+msgstr "izraz je nepotpun"
+
+#: crates/wm-core/src/runner/calc.rs:178
+msgid "empty expression"
+msgstr "prazan izraz"
+
+#: crates/wm-core/src/runner/calc.rs:181
+msgid "unexpected text at the end"
+msgstr "višak na kraju izraza"
+
+#: crates/wm-core/src/runner/calc.rs:182
+msgid "the result is not a number"
+msgstr "rezultat nije broj"
+
+#: crates/wm-core/src/runner/mod.rs:143
+msgid "No weather data yet"
+msgstr "Vreme još nije preuzeto"
+
+#: crates/wm-core/src/runner/mod.rs:144
+msgid "Needs internet (curl) and a city: Settings → Weather, or the weather applet in WavePanel"
+msgstr "Treba internet (curl) i grad: Postavke → Vreme, ili vremenski dodatak u WavePanelu"
+
+#: crates/wm-core/src/runner/mod.rs:152
+#, qt-format
+msgid "Looking up the weather for “%1”…"
+msgstr "Tražim vreme za „%1“…"
+
+#: crates/wm-core/src/runner/mod.rs:153
+#, qt-format
+msgid "No weather for “%1”"
+msgstr "Nema vremena za „%1“"
+
+#: crates/wm-core/src/runner/mod.rs:154
+msgid "City not found, or no internet"
+msgstr "Grad nije pronađen ili nema interneta"
+
+#: crates/wm-core/src/runner/mod.rs:155
+#, qt-format
+msgid "Weather for “%1”"
+msgstr "Vreme za „%1“"
+
+#: crates/wm-core/src/runner/mod.rs:156
+msgid "Enter: look up the temperature and forecast"
+msgstr "Enter: potraži temperaturu i prognozu"
+
+#: crates/wm-core/src/runner/mod.rs:478
+msgid "Search applications, windows, files…"
+msgstr "Pretraži programe, prozore, fajlove…"
+
+#: crates/wm-core/src/runner/mod.rs:496
+msgid "Type the name of an application, window or action (e.g. “log out”)."
+msgstr "Kucaj ime programa, prozora ili akcije (npr. „odjava“)."
+
+#: crates/wm-core/src/runner/mod.rs:501
+msgid "=  calculator:  = 15*1.2   (3+4)^2   20% of 150"
+msgstr "=  račun:  = 15*1,2   (3+4)^2   20% od 150"
+
+#: crates/wm-core/src/runner/mod.rs:502
+msgid ">  command in a terminal:  > htop"
+msgstr ">  komanda u terminalu:  > htop"
+
+#: crates/wm-core/src/runner/mod.rs:503
+msgid "~/  or  /  files and folders (Tab completes)"
+msgstr "~/  ili  /  fajlovi i folderi (Tab dopunjava)"
+
+#: crates/wm-core/src/runner/mod.rs:567
+msgid "Enter launch · → application actions · ↑↓ select · Esc close"
+msgstr "Enter pokreni · → akcije programa · ↑↓ izbor · Esc zatvori"
+
+#: crates/wm-core/src/runner/mod.rs:568
+msgid "Enter copies the result · Esc close"
+msgstr "Enter kopira rezultat · Esc zatvori"
+
+#: crates/wm-core/src/runner/mod.rs:569
+msgid "Enter copies · “weather City” for another city · Esc close"
+msgstr "Enter kopira · „vreme Grad“ za drugi grad · Esc zatvori"
+
+#: crates/wm-core/src/runner/mod.rs:570
+msgid "Enter look up the weather · Esc close"
+msgstr "Enter potraži vreme · Esc zatvori"
+
+#: crates/wm-core/src/runner/mod.rs:571
+msgid "Enter in a terminal · Shift+Enter without a terminal · Esc close"
+msgstr "Enter u terminalu · Shift+Enter bez terminala · Esc zatvori"
+
+#: crates/wm-core/src/runner/mod.rs:572
+msgid "Enter open · Tab complete · ↑↓ select · Esc close"
+msgstr "Enter otvori · Tab dopuni · ↑↓ izbor · Esc zatvori"
+
+#: crates/wm-core/src/runner/mod.rs:573
+msgid "Enter switch to the window · ↑↓ select · Esc close"
+msgstr "Enter prebaci na prozor · ↑↓ izbor · Esc zatvori"
+
+#: crates/wm-core/src/runner/mod.rs:574
+msgid "Enter launch · ← back · Esc back"
+msgstr "Enter pokreni · ← nazad · Esc nazad"
+
+#: crates/wm-core/src/runner/mod.rs:575
+msgid "Enter launch · ↑↓ select · = calculator · > command · ~/ files · Esc close"
+msgstr "Enter pokreni · ↑↓ izbor · = račun · > komanda · ~/ fajlovi · Esc zatvori"
+
+#: crates/wm-core/src/runner/model.rs:197
+msgid "Themes, shortcuts, mouse, keyboard…"
+msgstr "Teme, prečice, miš, tastatura…"
+
+#: crates/wm-core/src/runner/model.rs:198
+msgid "Whole screen, window or area"
+msgstr "Ceo ekran, prozor ili oblast"
+
+#: crates/wm-core/src/runner/model.rs:199
+msgid "Reload the theme and settings"
+msgstr "Ponovo učitaj temu i postavke"
+
+#: crates/wm-core/src/runner/model.rs:201
+msgid "End the WaveWM session"
+msgstr "Zatvori sesiju WaveWM"
+
+#: crates/wm-core/src/runner/model.rs:202
+msgid "Suspend"
+msgstr "Spavanje"
+
+#: crates/wm-core/src/runner/model.rs:203
+msgid "Restart"
+msgstr "Ponovo pokreni računar"
+
+#: crates/wm-core/src/runner/model.rs:204
+msgid "Shut down"
+msgstr "Isključi računar"
+
+#: crates/wm-core/src/runner/model.rs:259
+#: crates/wm-core/src/runner/model.rs:259
+#: crates/wm-core/src/runner/model.rs:272
+msgid "Application"
+msgstr "Program"
+
+#: crates/wm-core/src/runner/model.rs:269
+#, qt-format
+msgid "Launch %1"
+msgstr "Pokreni %1"
+
+#: crates/wm-core/src/runner/model.rs:280
+msgid "Action"
+msgstr "Akcija"
+
+#: crates/wm-core/src/runner/model.rs:341
+msgid "Type a command"
+msgstr "Upiši komandu"
+
+#: crates/wm-core/src/runner/model.rs:342
+msgid "e.g. > htop  (Enter = in a terminal, Shift+Enter = without a terminal)"
+msgstr "npr. > htop  (Enter = u terminalu, Shift+Enter = bez terminala)"
+
+#: crates/wm-core/src/runner/model.rs:346
+msgid "Run in a terminal"
+msgstr "Pokreni u terminalu"
+
+#: crates/wm-core/src/runner/model.rs:348
+msgid "Run without a terminal"
+msgstr "Pokreni bez terminala"
+
+#: crates/wm-core/src/runner/model.rs:369
+msgid "Recent command (in a terminal)"
+msgstr "Nedavna komanda (u terminalu)"
+
+#: crates/wm-core/src/runner/model.rs:402
+#, qt-format
+msgid "Open window · %1 · minimized"
+msgstr "Otvoren prozor · %1 · minimizovan"
+
+#: crates/wm-core/src/runner/model.rs:403
+#, qt-format
+msgid "Open window · %1"
+msgstr "Otvoren prozor · %1"
+
+#: crates/wm-core/src/runner/model.rs:405
+msgid "Window"
+msgstr "Prozor"
+
+#: crates/wm-core/src/runner/model.rs:431
+#, qt-format
+msgid "%1   ·   Enter copies the result"
+msgstr "%1   ·   Enter kopira rezultat"
+
+#: crates/wm-core/src/runner/model.rs:432
+#: crates/wm-core/src/runner/model.rs:436
+msgid "Calculator"
+msgstr "Račun"
+
+#: crates/wm-core/src/runner/model.rs:434
+msgid "Type a calculation"
+msgstr "Upiši račun"
+
+#: crates/wm-core/src/runner/model.rs:435
+msgid "e.g. = 15*1.2   (3+4)^2   20% of 150   sqrt(2)"
+msgstr "npr. = 15*1,2   (3+4)^2   20% od 150   sqrt(2)"
+
+#: crates/wm-core/src/wm/frames.rs:66
+#, qt-format
+msgid "%1 (not responding)"
+msgstr "%1 (ne odgovara)"
+
+#: crates/wm-core/src/wm/pointer.rs:241
+msgid "Minimize"
+msgstr "Minimizuj"
+
+#: crates/wm-core/src/wm/pointer.rs:251
+#, qt-format
+msgid "Move to: %1"
+msgstr "Premesti na: %1"
+
+#: crates/wm-lock/src/auth.rs:83
+#, qt-format
+msgid "%1 lacks the required functions"
+msgstr "%1 nema potrebne funkcije"
+
+#: crates/wm-lock/src/auth.rs:94
+msgid "libpam not found (package pam)"
+msgstr "libpam nije pronađen (paket pam)"
+
+#: crates/wm-lock/src/auth.rs:100
+msgid "invalid user name"
+msgstr "neispravno korisničko ime"
+
+#: crates/wm-lock/src/auth.rs:115
+#, qt-format
+msgid "pam_start failed (%1)"
+msgstr "pam_start nije uspeo (%1)"
+
+#: crates/wm-lock/src/view.rs:110
+msgid "Type your password and press Enter  ·  Esc clears"
+msgstr "Upiši lozinku i pritisni Enter  ·  Esc briše"
+
+#: crates/wm-lock/src/view.rs:237
+#, qt-format
+msgid "Verification failed: %1"
+msgstr "Provera nije uspela: %1"
+
+#: crates/wm-lock/src/view.rs:241
+msgid "Locked"
+msgstr "Zaključano"
+
+#: crates/wm-notify/src/main.rs:579
+msgid "This is how a notification looks in your theme. <b>Bold</b>, <i>italic</i> and buttons below."
+msgstr "Ovako izgleda obaveštenje u tvojoj temi. <b>Podebljano</b>, <i>koso</i> i dugmad ispod."
+
+#: crates/wm-notify/src/render.rs:200
+msgid "Notification"
+msgstr "Obaveštenje"

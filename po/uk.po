@@ -1,0 +1,3826 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: WaveWM\n"
+"Language: uk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"X-Language-Name: Українська\n"
+
+#: settings/qml/Main.qml:23
+msgid "WaveWM Settings"
+msgstr "Налаштування WaveWM"
+
+#: settings/qml/Main.qml:58
+msgid "never"
+msgstr "ніколи"
+
+#: settings/qml/Main.qml:58
+#: settings/qml/Main.qml:59
+#: settings/qml/Main.qml:2338
+#, qt-format
+msgid "%1 min"
+msgstr "%1 хв"
+
+#: settings/qml/Main.qml:59
+#, qt-format
+msgid "%1 h"
+msgstr "%1 год"
+
+#: settings/qml/Main.qml:61
+msgid "Off"
+msgstr "Вимк."
+
+#: settings/qml/Main.qml:61
+msgid "Slight (recommended)"
+msgstr "Слабке (рекомендовано)"
+
+#: settings/qml/Main.qml:62
+msgid "Medium"
+msgstr "Середнє"
+
+#: settings/qml/Main.qml:62
+msgid "Full (sharp, coarse)"
+msgstr "Повне (чітко, грубо)"
+
+#: settings/qml/Main.qml:63
+msgid "Grayscale (OLED, unusual panels)"
+msgstr "Відтінки сірого (OLED, незвичні екрани)"
+
+#: settings/qml/Main.qml:63
+msgid "RGB (most LCD screens)"
+msgstr "RGB (більшість LCD-екранів)"
+
+#: settings/qml/Main.qml:64
+msgid "BGR"
+msgstr "BGR"
+
+#: settings/qml/Main.qml:64
+msgid "Vertical RGB"
+msgstr "Вертикальний RGB"
+
+#: settings/qml/Main.qml:64
+msgid "Vertical BGR"
+msgstr "Вертикальний BGR"
+
+#: settings/qml/Main.qml:65
+msgid "No filter"
+msgstr "Без фільтра"
+
+#: settings/qml/Main.qml:65
+#: settings/qml/Main.qml:1870
+#: settings/qml/Main.qml:3011
+msgid "Default"
+msgstr "Типово"
+
+#: settings/qml/Main.qml:65
+msgid "Light"
+msgstr "Легкий"
+
+#: settings/qml/Main.qml:66
+msgid "Leave as is"
+msgstr "Не змінювати"
+
+#: settings/qml/Main.qml:66
+msgid "qt6ct"
+msgstr "qt6ct"
+
+#: settings/qml/Main.qml:67
+msgid "Kvantum (via qt6ct)"
+msgstr "Kvantum (через qt6ct)"
+
+#: settings/qml/Main.qml:67
+msgid "Follow GTK theme"
+msgstr "Як у темі GTK"
+
+#: settings/qml/Main.qml:74
+msgid "Clock and date"
+msgstr "Годинник і дата"
+
+#: settings/qml/Main.qml:74
+msgid "A large clock and today's date."
+msgstr "Великий годинник і сьогоднішня дата."
+
+#: settings/qml/Main.qml:75
+#: settings/qml/Main.qml:136
+#: settings/qml/Main.qml:2027
+msgid "Weather"
+msgstr "Погода"
+
+#: settings/qml/Main.qml:75
+msgid "Current weather and a 3-day forecast; click the widget to refresh."
+msgstr "Поточна погода і прогноз на 3 дні; клацання по віджету оновлює."
+
+#: settings/qml/Main.qml:76
+#: settings/qml/Main.qml:137
+#: desktop/src/menuitems.cpp:94
+msgid "System"
+msgstr "Система"
+
+#: settings/qml/Main.qml:76
+msgid "Rings for CPU, memory and temperature; updated every 2 s."
+msgstr "Кільця для процесора, пам'яті й температури; оновлюються кожні 2 с."
+
+#: settings/qml/Main.qml:77
+msgid "Pomodoro"
+msgstr "Помодоро"
+
+#: settings/qml/Main.qml:77
+msgid "A timer for focused work blocks, with breaks, a notification and a sound."
+msgstr "Таймер для блоків зосередженої роботи, з перервами, сповіщенням і звуком."
+
+#: settings/qml/Main.qml:78
+#: desktop/qml/Desktop.qml:771
+msgid "Countdown"
+msgstr "Зворотний відлік"
+
+#: settings/qml/Main.qml:78
+msgid "Time left until a deadline, a trip or a holiday."
+msgstr "Скільки лишилося до терміну, подорожі чи свята."
+
+#: settings/qml/Main.qml:79
+#: desktop/qml/Desktop.qml:1129
+msgid "Note"
+msgstr "Нотатка"
+
+#: settings/qml/Main.qml:79
+msgid "A sticky note: click and type, it saves itself."
+msgstr "Нотатка-стікер: клацніть і пишіть, вона зберігається сама."
+
+#: settings/qml/Main.qml:80
+msgid "To-do list"
+msgstr "Список справ"
+
+#: settings/qml/Main.qml:80
+msgid "A short task list: Enter adds, the circle completes, double-click edits."
+msgstr "Короткий список справ: Enter додає, кружечок завершує, подвійне клацання змінює."
+
+#: settings/qml/Main.qml:81
+#: desktop/qml/Desktop.qml:811
+msgid "World clock"
+msgstr "Світовий час"
+
+#: settings/qml/Main.qml:81
+msgid "The time in other cities, the hour difference and day/night."
+msgstr "Час в інших містах, різниця в годинах і день/ніч."
+
+#: settings/qml/Main.qml:82
+#: desktop/qml/Desktop.qml:875
+msgid "Shifts"
+msgstr "Зміни"
+
+#: settings/qml/Main.qml:82
+msgid "A repeating shift rotation: today, tomorrow and the next 7 days."
+msgstr "Графік змін, що повторюється: сьогодні, завтра й наступні 7 днів."
+
+#: settings/qml/Main.qml:83
+msgid "Tea timer"
+msgstr "Таймер для чаю"
+
+#: settings/qml/Main.qml:83
+msgid "Click a kind of tea; when it's done you get a notification and a sound."
+msgstr "Клацніть сорт чаю; коли він буде готовий, надійде сповіщення і звук."
+
+#: settings/qml/Main.qml:84
+#: settings/qml/Main.qml:2803
+#: desktop/src/desktopbackend.cpp:902
+msgid "Quote of the day"
+msgstr "Цитата дня"
+
+#: settings/qml/Main.qml:84
+msgid "A new quote or proverb every day (or your own word of the day); click for the next one."
+msgstr "Щодня нова цитата чи прислів'я (або власне слово дня); клацання — наступна."
+
+#: settings/qml/Main.qml:118
+msgid "Appearance"
+msgstr "Вигляд"
+
+#: settings/qml/Main.qml:119
+#: settings/qml/Main.qml:1024
+msgid "Theme"
+msgstr "Тема"
+
+#: settings/qml/Main.qml:119
+msgid "colors titlebar title bar buttons theme"
+msgstr "кольори заголовок кнопки тема colors titlebar theme"
+
+#: settings/qml/Main.qml:120
+msgid "Wallpaper"
+msgstr "Шпалери"
+
+#: settings/qml/Main.qml:120
+msgid "image picture slideshow wallpaper background folder monitor"
+msgstr "зображення картинка слайд-шоу шпалери тло тека монітор wallpaper"
+
+#: settings/qml/Main.qml:121
+msgid "Fonts"
+msgstr "Шрифти"
+
+#: settings/qml/Main.qml:121
+msgid "text font hinting antialiasing dpi"
+msgstr "текст шрифт хінтинг згладжування antialiasing dpi font"
+
+#: settings/qml/Main.qml:122
+#: settings/qml/Main.qml:1021
+msgid "Cursor"
+msgstr "Курсор"
+
+#: settings/qml/Main.qml:122
+msgid "pointer mouse size cursor theme"
+msgstr "вказівник миша розмір тема курсора cursor"
+
+#: settings/qml/Main.qml:123
+msgid "Application style"
+msgstr "Стиль програм"
+
+#: settings/qml/Main.qml:123
+msgid "qt gtk qt6ct kvantum icons application style"
+msgstr "qt gtk qt6ct kvantum піктограми іконки стиль програм"
+
+#: settings/qml/Main.qml:124
+msgid "Windows"
+msgstr "Вікна"
+
+#: settings/qml/Main.qml:125
+msgid "Behavior"
+msgstr "Поведінка"
+
+#: settings/qml/Main.qml:125
+msgid "focus snap tiling title bar border alt tab animations osd"
+msgstr "фокус прилипання мозаїка заголовок рамка alt tab анімації osd snap"
+
+#: settings/qml/Main.qml:126
+#: settings/qml/Main.qml:3019
+msgid "Workspaces"
+msgstr "Робочі простори"
+
+#: settings/qml/Main.qml:126
+msgid "desktops count names workspaces"
+msgstr "робочі столи кількість назви простори workspaces desktops"
+
+#: settings/qml/Main.qml:127
+msgid "Rules"
+msgstr "Правила"
+
+#: settings/qml/Main.qml:127
+msgid "rules application class title always on top"
+msgstr "правила програма клас заголовок поверх усіх rules"
+
+#: settings/qml/Main.qml:128
+msgid "Keyboard & Mouse"
+msgstr "Клавіатура і миша"
+
+#: settings/qml/Main.qml:129
+msgid "Keyboard"
+msgstr "Клавіатура"
+
+#: settings/qml/Main.qml:129
+msgid "layout language cyrillic latin caps lock"
+msgstr "розкладка мова кирилиця латиниця caps lock"
+
+#: settings/qml/Main.qml:130
+#: settings/qml/Main.qml:979
+msgid "Mouse & Touchpad"
+msgstr "Миша і тачпад"
+
+#: settings/qml/Main.qml:130
+msgid "speed scroll left-handed tap touchpad"
+msgstr "швидкість прокручування шульга дотик тачпад touchpad"
+
+#: settings/qml/Main.qml:131
+msgid "Shortcuts"
+msgstr "Гарячі клавіші"
+
+#: settings/qml/Main.qml:131
+msgid "shortcuts keys combinations win super hotkeys"
+msgstr "скорочення клавіші комбінації win super гарячі клавіші hotkeys shortcuts"
+
+#: settings/qml/Main.qml:132
+msgid "Desktop"
+msgstr "Стільниця"
+
+#: settings/qml/Main.qml:133
+#: settings/qml/Main.qml:2091
+msgid "Widgets"
+msgstr "Віджети"
+
+#: settings/qml/Main.qml:133
+msgid "widget clock system pomodoro note todo shifts tea quote world clock"
+msgstr "віджет годинник система помодоро нотатка завдання зміни чай цитата світовий час"
+
+#: settings/qml/Main.qml:134
+msgid "Icons"
+msgstr "Піктограми"
+
+#: settings/qml/Main.qml:134
+msgid "icons desktop files grid"
+msgstr "піктограми іконки стільниця файли сітка icons desktop"
+
+#: settings/qml/Main.qml:135
+msgid "Menu"
+msgstr "Меню"
+
+#: settings/qml/Main.qml:135
+msgid "menu right click openbox categories"
+msgstr "меню правий клік openbox категорії menu"
+
+#: settings/qml/Main.qml:136
+msgid "weather forecast city temperature runner"
+msgstr "погода прогноз місто температура запуск runner weather"
+
+#: settings/qml/Main.qml:138
+#: settings/qml/Main.qml:1969
+msgid "Screen"
+msgstr "Екран"
+
+#: settings/qml/Main.qml:138
+msgid "blank lock screensaver screen saver dpms idle"
+msgstr "вимкнення блокування заставка зберігач екрана dpms бездіяльність lock screensaver"
+
+#: settings/qml/Main.qml:139
+#: settings/qml/Main.qml:1903
+msgid "Notifications"
+msgstr "Сповіщення"
+
+#: settings/qml/Main.qml:139
+msgid "notifications do not disturb"
+msgstr "сповіщення не турбувати notifications"
+
+#: settings/qml/Main.qml:140
+#: desktop/src/menuitems.cpp:23
+msgid "Applications"
+msgstr "Програми"
+
+#: settings/qml/Main.qml:140
+msgid "default terminal browser files polkit password"
+msgstr "типові термінал браузер файли polkit пароль default"
+
+#: settings/qml/Main.qml:141
+msgid "Startup"
+msgstr "Автозапуск"
+
+#: settings/qml/Main.qml:141
+msgid "autostart login startup programs"
+msgstr "автозапуск вхід запуск програм autostart startup"
+
+#: settings/qml/Main.qml:142
+#: settings/qml/Main.qml:1858
+msgid "Screenshots"
+msgstr "Знімки екрана"
+
+#: settings/qml/Main.qml:142
+msgid "screenshot capture video recording print"
+msgstr "знімок скриншот запис відео print screenshot"
+
+#: settings/qml/Main.qml:143
+#: settings/qml/Main.qml:3071
+msgid "Language"
+msgstr "Мова"
+
+#: settings/qml/Main.qml:143
+msgid "language translation english serbian locale"
+msgstr "мова переклад українська англійська локаль locale language"
+
+#: settings/qml/Main.qml:187
+#: settings/qml/Main.qml:968
+#: settings/qml/Main.qml:1430
+msgid "leave"
+msgstr "не змінювати"
+
+#: settings/qml/Main.qml:187
+#: desktop/qml/Desktop.qml:1368
+msgid "yes"
+msgstr "так"
+
+#: settings/qml/Main.qml:187
+#: desktop/qml/Desktop.qml:1368
+msgid "no"
+msgstr "ні"
+
+#: settings/qml/Main.qml:190
+#, qt-format
+msgid "class: %1"
+msgstr "клас: %1"
+
+#: settings/qml/Main.qml:191
+#, qt-format
+msgid "title contains: %1"
+msgstr "заголовок містить: %1"
+
+#: settings/qml/Main.qml:193
+#, qt-format
+msgid "workspace %1"
+msgstr "простір %1"
+
+#: settings/qml/Main.qml:195
+msgid "always on top"
+msgstr "поверх усіх"
+
+#: settings/qml/Main.qml:195
+msgid "never on top"
+msgstr "ніколи не поверх"
+
+#: settings/qml/Main.qml:196
+msgid "on all workspaces"
+msgstr "на всіх просторах"
+
+#: settings/qml/Main.qml:196
+msgid "on one workspace only"
+msgstr "лише на одному просторі"
+
+#: settings/qml/Main.qml:197
+msgid "with title bar"
+msgstr "із заголовком"
+
+#: settings/qml/Main.qml:197
+msgid "without title bar"
+msgstr "без заголовка"
+
+#: settings/qml/Main.qml:198
+msgid "maximized"
+msgstr "розгорнуте"
+
+#: settings/qml/Main.qml:198
+msgid "not maximized"
+msgstr "не розгорнуте"
+
+#: settings/qml/Main.qml:199
+msgid "hidden from the panel"
+msgstr "приховане на панелі"
+
+#: settings/qml/Main.qml:199
+msgid "shown in the panel"
+msgstr "видиме на панелі"
+
+#: settings/qml/Main.qml:200
+msgid "nothing changes"
+msgstr "нічого не змінюється"
+
+#: settings/qml/Main.qml:465
+msgid "Search…  (Ctrl+F)"
+msgstr "Пошук…  (Ctrl+F)"
+
+#: settings/qml/Main.qml:508
+#: crates/wm-core/src/runner/mod.rs:498
+msgid "Nothing found."
+msgstr "Нічого не знайдено."
+
+#: settings/qml/Main.qml:633
+msgid "Window themes"
+msgstr "Теми вікон"
+
+#: settings/qml/Main.qml:634
+msgid "The theme sets the title bar (gradient, title, buttons), window borders and panel colors. Click a theme to select it; \"Apply\" puts it on screen."
+msgstr "Тема визначає заголовок вікна (градієнт, назва, кнопки), рамки вікон і кольори панелі. Клацання по темі вибирає її; «Застосувати» показує її на екрані."
+
+#: settings/qml/Main.qml:638
+msgid "Search themes…"
+msgstr "Пошук теми…"
+
+#: settings/qml/Main.qml:683
+msgid "Desktop wallpaper"
+msgstr "Шпалери стільниці"
+
+#: settings/qml/Main.qml:684
+msgid "The WM sets the wallpaper itself (no feh needed), separately for each monitor; transparent terminals and the panel see it too. With no image or folder chosen, the WM leaves the background alone."
+msgstr "WM сам встановлює шпалери (без feh), окремо для кожного монітора; їх бачать і прозорі термінали, і панель. Якщо зображення чи теку не вибрано, WM не чіпає тло."
+
+#: settings/qml/Main.qml:687
+msgid "Single image"
+msgstr "Одне зображення"
+
+#: settings/qml/Main.qml:688
+msgid "From folders"
+msgstr "З тек"
+
+#: settings/qml/Main.qml:698
+msgid "/path/to/image.jpg"
+msgstr "/шлях/до/зображення.jpg"
+
+#: settings/qml/Main.qml:704
+#: settings/qml/Main.qml:1869
+#: settings/qml/Main.qml:3010
+msgid "Choose…"
+msgstr "Вибрати…"
+
+#: settings/qml/Main.qml:705
+#: settings/qml/Main.qml:719
+#: settings/qml/Main.qml:1284
+msgid "Remove"
+msgstr "Прибрати"
+
+#: settings/qml/Main.qml:723
+msgid "Add folder…"
+msgstr "Додати теку…"
+
+#: settings/qml/Main.qml:727
+msgid "Add WaveWM wallpapers"
+msgstr "Додати шпалери WaveWM"
+
+#: settings/qml/Main.qml:732
+msgid "Add a folder with images. Every subfolder is its own category (e.g. Nature / Mountains)."
+msgstr "Додайте теку із зображеннями. Кожна підтека — окрема категорія (наприклад, Природа / Гори)."
+
+#: settings/qml/Main.qml:733
+msgid "Images: JPEG, PNG, WebP, BMP. Subfolders are categories."
+msgstr "Зображення: JPEG, PNG, WebP, BMP. Підтеки — це категорії."
+
+#: settings/qml/Main.qml:738
+msgid "Category"
+msgstr "Категорія"
+
+#: settings/qml/Main.qml:745
+msgid "Order"
+msgstr "Порядок"
+
+#: settings/qml/Main.qml:749
+msgid "Random"
+msgstr "Випадково"
+
+#: settings/qml/Main.qml:749
+msgid "In order"
+msgstr "По черзі"
+
+#: settings/qml/Main.qml:756
+msgid "Change image"
+msgstr "Змінювати зображення"
+
+#: settings/qml/Main.qml:762
+msgid "Never (change by hand)"
+msgstr "Ніколи (вручну)"
+
+#: settings/qml/Main.qml:762
+msgid "every 5 minutes"
+msgstr "кожні 5 хвилин"
+
+#: settings/qml/Main.qml:763
+msgid "every 15 minutes"
+msgstr "кожні 15 хвилин"
+
+#: settings/qml/Main.qml:763
+msgid "every 30 minutes"
+msgstr "кожні 30 хвилин"
+
+#: settings/qml/Main.qml:764
+msgid "every hour"
+msgstr "щогодини"
+
+#: settings/qml/Main.qml:764
+msgid "every 3 hours"
+msgstr "кожні 3 години"
+
+#: settings/qml/Main.qml:765
+msgid "every 12 hours"
+msgstr "кожні 12 годин"
+
+#: settings/qml/Main.qml:765
+msgid "once a day"
+msgstr "раз на день"
+
+#: settings/qml/Main.qml:768
+#, qt-format
+msgid "every %1 min"
+msgstr "кожні %1 хв"
+
+#: settings/qml/Main.qml:774
+msgid "A different image on each monitor"
+msgstr "Інше зображення на кожному моніторі"
+
+#: settings/qml/Main.qml:784
+msgid "Fit"
+msgstr "Розміщення"
+
+#: settings/qml/Main.qml:791
+msgid "Fill"
+msgstr "Заповнити"
+
+#: settings/qml/Main.qml:792
+msgid "Stretch"
+msgstr "Розтягнути"
+
+#: settings/qml/Main.qml:793
+msgid "Fit (max)"
+msgstr "Вписати (макс.)"
+
+#: settings/qml/Main.qml:794
+msgid "Center"
+msgstr "По центру"
+
+#: settings/qml/Main.qml:795
+msgid "Tile"
+msgstr "Плиткою"
+
+#: settings/qml/Main.qml:800
+msgid "Background color"
+msgstr "Колір тла"
+
+#: settings/qml/Main.qml:810
+msgid "Next image"
+msgstr "Наступне зображення"
+
+#: settings/qml/Main.qml:814
+#: settings/qml/Main.qml:2006
+msgid "\"Apply\" first"
+msgstr "Спершу «Застосувати»"
+
+#: settings/qml/Main.qml:814
+msgid "Shortcut: the \"Next wallpaper\" action on the Shortcuts tab"
+msgstr "Скорочення: дія «Наступні шпалери» на вкладці «Гарячі клавіші»"
+
+#: settings/qml/Main.qml:868
+msgid "Double-click: use only this image"
+msgstr "Подвійне клацання: лише це зображення"
+
+#: settings/qml/Main.qml:875
+msgid "No images in the chosen folders"
+msgstr "У вибраних теках немає зображень"
+
+#: settings/qml/Main.qml:875
+msgid "No image chosen"
+msgstr "Зображення не вибрано"
+
+#: settings/qml/Main.qml:883
+msgid "Font"
+msgstr "Шрифт"
+
+#: settings/qml/Main.qml:884
+msgid "Used for window titles and GTK applications. Empty means the theme's font; size 0 means the theme's size. Recommended: Inter."
+msgstr "Використовується в заголовках вікон і програмах GTK. Порожньо — шрифт теми; розмір 0 — розмір із теми. Рекомендовано: Inter."
+
+#: settings/qml/Main.qml:886
+msgid "Family"
+msgstr "Гарнітура"
+
+#: settings/qml/Main.qml:890
+msgid "(from theme)"
+msgstr "(з теми)"
+
+#: settings/qml/Main.qml:896
+#: settings/qml/Main.qml:1034
+#: settings/qml/Main.qml:1433
+msgid "Size"
+msgstr "Розмір"
+
+#: settings/qml/Main.qml:901
+#: settings/qml/Main.qml:1332
+#: settings/qml/Main.qml:1342
+msgid "from theme"
+msgstr "з теми"
+
+#: settings/qml/Main.qml:919
+msgid "Window title — The quick brown fox"
+msgstr "Заголовок вікна — Чуєш їх, доцю, га? Ґанок, їжак, щука"
+
+#: settings/qml/Main.qml:927
+msgid "Tune font rendering (sharpness and weight, like on Ubuntu)"
+msgstr "Налаштувати відображення шрифтів (різкість і насиченість, як в Ubuntu)"
+
+#: settings/qml/Main.qml:937
+msgid "Antialiasing"
+msgstr "Згладжування"
+
+#: settings/qml/Main.qml:939
+msgid "Hinting"
+msgstr "Хінтинг"
+
+#: settings/qml/Main.qml:947
+msgid "Subpixel order"
+msgstr "Порядок субпікселів"
+
+#: settings/qml/Main.qml:955
+msgid "LCD filter"
+msgstr "LCD-фільтр"
+
+#: settings/qml/Main.qml:963
+msgid "DPI"
+msgstr "DPI"
+
+#: settings/qml/Main.qml:973
+msgid "Written to fontconfig, Xft and GTK. GTK applications pick up the change live (XSETTINGS), Qt applications after a restart."
+msgstr "Записується у fontconfig, Xft і GTK. Програми GTK застосовують зміну одразу (XSETTINGS), програми Qt — після перезапуску."
+
+#: settings/qml/Main.qml:980
+msgid "Configured through xinput (libinput). If you turn the first option off, the WM doesn't touch mouse settings and the system ones apply."
+msgstr "Налаштовується через xinput (libinput). Якщо вимкнути перший параметр, WM не чіпає налаштування миші й діють системні."
+
+#: settings/qml/Main.qml:982
+msgid "Apply these settings at every start"
+msgstr "Застосовувати ці налаштування під час кожного запуску"
+
+#: settings/qml/Main.qml:991
+msgid "Pointer speed"
+msgstr "Швидкість вказівника"
+
+#: settings/qml/Main.qml:1001
+msgid "Natural scrolling (reversed)"
+msgstr "Природне прокручування (обернене)"
+
+#: settings/qml/Main.qml:1006
+msgid "Left-handed (swap buttons)"
+msgstr "Для шульги (поміняти кнопки)"
+
+#: settings/qml/Main.qml:1011
+msgid "Tap to click (touchpad)"
+msgstr "Дотик як клацання (тачпад)"
+
+#: settings/qml/Main.qml:1022
+msgid "Applies to the WM right away (the arrow on the desktop, resize cursors). Running applications pick it up after a restart."
+msgstr "Одразу діє для WM (стрілка на стільниці, курсори зміни розміру). Уже запущені програми застосують його після перезапуску."
+
+#: settings/qml/Main.qml:1028
+#: settings/qml/Main.qml:2936
+msgid "(system)"
+msgstr "(системний)"
+
+#: settings/qml/Main.qml:1038
+msgid "system"
+msgstr "системний"
+
+#: settings/qml/Main.qml:1048
+msgid "Keyboard layout"
+msgstr "Розкладка клавіатури"
+
+#: settings/qml/Main.qml:1049
+msgid "Set with setxkbmap at every WM start and on \"Apply\". If you turn the first option off, the WM doesn't touch the keyboard and the system layout applies."
+msgstr "Встановлюється через setxkbmap під час кожного запуску WM і за «Застосувати». Якщо вимкнути перший параметр, WM не чіпає клавіатуру й діє системна розкладка."
+
+#: settings/qml/Main.qml:1051
+msgid "Apply these settings"
+msgstr "Застосувати ці налаштування"
+
+#: settings/qml/Main.qml:1060
+msgid "Layouts (the first one is the default)"
+msgstr "Розкладки (перша — типова)"
+
+#: settings/qml/Main.qml:1095
+msgid "Add layout…"
+msgstr "Додати розкладку…"
+
+#: settings/qml/Main.qml:1099
+#: settings/qml/Main.qml:1215
+#: settings/qml/Main.qml:1558
+msgid "Add"
+msgstr "Додати"
+
+#: settings/qml/Main.qml:1106
+msgid "Switch layouts with"
+msgstr "Перемикання розкладки"
+
+#: settings/qml/Main.qml:1116
+msgid "Caps Lock acts as Escape"
+msgstr "Caps Lock працює як Escape"
+
+#: settings/qml/Main.qml:1120
+msgid "Try typing here (after \"Apply\")"
+msgstr "Спробуйте надрукувати тут (після «Застосувати»)"
+
+#: settings/qml/Main.qml:1156
+msgid "Keyboard shortcuts"
+msgstr "Гарячі клавіші"
+
+#: settings/qml/Main.qml:1157
+msgid "For example Win+B starts the browser, Win+F the file manager. Your shortcuts override the defaults. Changes apply after \"Apply\"."
+msgstr "Наприклад, Win+B відкриває браузер, а Win+F — файловий менеджер. Ваші скорочення замінюють типові. Зміни діють після «Застосувати»."
+
+#: settings/qml/Main.qml:1167
+msgid "New shortcut"
+msgstr "Нове скорочення"
+
+#: settings/qml/Main.qml:1167
+msgid "Edit shortcut"
+msgstr "Змінити скорочення"
+
+#: settings/qml/Main.qml:1176
+msgid "Press a key combination…"
+msgstr "Натисніть комбінацію клавіш…"
+
+#: settings/qml/Main.qml:1177
+msgid "Click and press the keys"
+msgstr "Клацніть і натисніть клавіші"
+
+#: settings/qml/Main.qml:1198
+msgid "command, e.g. firefox"
+msgstr "команда, наприклад firefox"
+
+#: settings/qml/Main.qml:1198
+msgid "workspace number"
+msgstr "номер простору"
+
+#: settings/qml/Main.qml:1215
+msgid "Save"
+msgstr "Зберегти"
+
+#: settings/qml/Main.qml:1221
+#: settings/qml/Main.qml:1470
+#: settings/qml/Main.qml:1783
+msgid "Cancel"
+msgstr "Скасувати"
+
+#: settings/qml/Main.qml:1272
+msgid "replaces: "
+msgstr "замінює:"
+
+#: settings/qml/Main.qml:1277
+#: settings/qml/Main.qml:1523
+#: settings/qml/Main.qml:1845
+msgid "Edit"
+msgstr "Змінити"
+
+#: settings/qml/Main.qml:1284
+msgid "Disable"
+msgstr "Вимкнути"
+
+#: settings/qml/Main.qml:1292
+#: settings/qml/Main.qml:2708
+#: settings/qml/Main.qml:3168
+msgid "Revert"
+msgstr "Повернути"
+
+#: settings/qml/Main.qml:1304
+msgid "Window behavior"
+msgstr "Поведінка вікон"
+
+#: settings/qml/Main.qml:1305
+msgid "Applies right after \"Apply\". Overrides [general] in config.toml."
+msgstr "Діє одразу після «Застосувати». Замінює [general] з config.toml."
+
+#: settings/qml/Main.qml:1307
+msgid "Focus follows the mouse (the window under the pointer gets focus)"
+msgstr "Фокус слідує за мишею (вікно під вказівником отримує фокус)"
+
+#: settings/qml/Main.qml:1312
+msgid "Clicking a window focuses and raises it"
+msgstr "Клацання у вікно передає йому фокус і піднімає його"
+
+#: settings/qml/Main.qml:1317
+msgid "Dragging a window to a screen edge snaps it (left/right/corners); to the top maximizes it"
+msgstr "Якщо перетягнути вікно до краю екрана, воно прилипає (ліворуч/праворуч/кути); до верхнього краю — розгортається"
+
+#: settings/qml/Main.qml:1322
+#: settings/qml/Main.qml:1724
+msgid "Right-click menu on the desktop"
+msgstr "Меню правого клацання на стільниці"
+
+#: settings/qml/Main.qml:1327
+msgid "Title bar height"
+msgstr "Висота заголовка"
+
+#: settings/qml/Main.qml:1338
+msgid "Border width"
+msgstr "Товщина рамки"
+
+#: settings/qml/Main.qml:1347
+msgid "Alt+Tab and runner (Alt+F2)"
+msgstr "Alt+Tab і запуск (Alt+F2)"
+
+#: settings/qml/Main.qml:1349
+msgid "Alt+Tab shows window thumbnails (otherwise only icons)"
+msgstr "Alt+Tab показує мініатюри вікон (інакше лише піктограми)"
+
+#: settings/qml/Main.qml:1354
+msgid "Alt+Tab shows windows from all workspaces"
+msgstr "Alt+Tab показує вікна з усіх просторів"
+
+#: settings/qml/Main.qml:1359
+msgid "Alt+Tab groups windows of the same application (Alt+` picks among them)"
+msgstr "Alt+Tab групує вікна однієї програми (Alt+` вибирає між ними)"
+
+#: settings/qml/Main.qml:1364
+msgid "Short fade-in for the runner and Alt+Tab (visible with a compositor, e.g. picom)"
+msgstr "Плавна поява вікна запуску й Alt+Tab (видно з композитором, наприклад picom)"
+
+#: settings/qml/Main.qml:1369
+msgid "Volume and brightness bar (OSD) after media keys"
+msgstr "Смуга гучності та яскравості (OSD) після мультимедійних клавіш"
+
+#: settings/qml/Main.qml:1374
+msgid "A new window doesn't steal focus while you type in another one (it gets an attention mark in the panel)"
+msgstr "Нове вікно не забирає фокус, поки ви друкуєте в іншому (на панелі воно отримує позначку уваги)"
+
+#: settings/qml/Main.qml:1379
+msgid "Transparent windows (e.g. a terminal) stay transparent inside the frame — needs a compositor, e.g. picom"
+msgstr "Прозорі вікна (наприклад, термінал) лишаються прозорими і в рамці — потрібен композитор, наприклад picom"
+
+#: settings/qml/Main.qml:1383
+msgid "Double-clicking the title maximizes, Alt + left click moves, Alt + right click resizes. Super+arrows snap a window to half the screen (change it under \"Shortcuts\"). Menu items live in ~/.config/wavewm/menu.toml."
+msgstr "Подвійне клацання по заголовку розгортає вікно, Alt + ліва кнопка переміщує, Alt + права кнопка змінює розмір. Super+стрілки притискають вікно до половини екрана (змінюється в «Гарячі клавіші»). Пункти меню зберігаються в ~/.config/wavewm/menu.toml."
+
+#: settings/qml/Main.qml:1408
+msgid "Application rules"
+msgstr "Правила для програм"
+
+#: settings/qml/Main.qml:1409
+msgid "A rule applies to windows opened after \"Apply\". The first matching rule wins, so order them from specific to general. See a window's class with: xprop WM_CLASS (then click the window); the instance name works too, case-insensitive."
+msgstr "Правило діє для вікон, відкритих після «Застосувати». Спрацьовує перше відповідне правило, тож розташовуйте їх від часткового до загального. Клас вікна покаже: xprop WM_CLASS (потім клацання по вікну); підходить і назва екземпляра, без урахування регістру."
+
+#: settings/qml/Main.qml:1420
+msgid "Class or name, e.g. steam"
+msgstr "Клас або назва, наприклад steam"
+
+#: settings/qml/Main.qml:1421
+msgid "Part of the title (optional)"
+msgstr "Частина заголовка (необов'язково)"
+
+#: settings/qml/Main.qml:1426
+msgid "Workspace"
+msgstr "Робочий простір"
+
+#: settings/qml/Main.qml:1454
+msgid "Always on top"
+msgstr "Поверх усіх"
+
+#: settings/qml/Main.qml:1456
+msgid "On all workspaces"
+msgstr "На всіх просторах"
+
+#: settings/qml/Main.qml:1458
+msgid "Title bar"
+msgstr "Заголовок"
+
+#: settings/qml/Main.qml:1460
+msgid "Maximized"
+msgstr "Розгорнуте"
+
+#: settings/qml/Main.qml:1462
+msgid "Hidden from panel"
+msgstr "Приховане на панелі"
+
+#: settings/qml/Main.qml:1474
+#: settings/qml/Main.qml:1771
+msgid "Save changes"
+msgstr "Зберегти зміни"
+
+#: settings/qml/Main.qml:1474
+msgid "Add rule"
+msgstr "Додати правило"
+
+#: settings/qml/Main.qml:1496
+msgid "No rules."
+msgstr "Правил немає."
+
+#: settings/qml/Main.qml:1537
+msgid "Startup applications"
+msgstr "Програми в автозапуску"
+
+#: settings/qml/Main.qml:1538
+msgid "These programs start when the WM starts (not on \"Apply\"). Programs from config.toml are listed here but are changed in that file."
+msgstr "Ці програми запускаються разом із WM (не за «Застосувати»). Програми з config.toml показано тут, але змінюються вони в цьому файлі."
+
+#: settings/qml/Main.qml:1546
+msgid "Choose an installed application…"
+msgstr "Вибрати встановлену програму…"
+
+#: settings/qml/Main.qml:1553
+msgid "or type a command, e.g. nm-applet"
+msgstr "або введіть команду, наприклад nm-applet"
+
+#: settings/qml/Main.qml:1574
+msgid "No startup applications."
+msgstr "В автозапуску немає програм."
+
+#: settings/qml/Main.qml:1597
+msgid "From config.toml (read-only)"
+msgstr "З config.toml (лише читання)"
+
+#: settings/qml/Main.qml:1622
+msgid "Default applications"
+msgstr "Типові програми"
+
+#: settings/qml/Main.qml:1623
+msgid "What opens links, folders and files. Written to the standard ~/.config/mimeapps.list, so it applies to xdg-open, file managers, Firefox, GTK and Qt applications. Super+Enter, Super+W and Super+E open the chosen terminal, browser and file manager. The list shows applications that declare they open that kind of file."
+msgstr "Чим відкриваються посилання, теки й файли. Записується у стандартний ~/.config/mimeapps.list, тож діє для xdg-open, файлових менеджерів, Firefox, програм GTK і Qt. Super+Enter, Super+W і Super+E відкривають вибрані термінал, браузер і файловий менеджер. У списку програми, які заявляють, що відкривають такі файли."
+
+#: settings/qml/Main.qml:1668
+msgid "(no installed application)"
+msgstr "(немає встановлених програм)"
+
+#: settings/qml/Main.qml:1669
+msgid "(not set — choose…)"
+msgstr "(не вибрано — вибрати…)"
+
+#: settings/qml/Main.qml:1700
+msgid "Themed administrator password dialog (wavewm-polkit) — when a program asks for administrator rights (pkexec, mounting a disk…)"
+msgstr "Вікно пароля адміністратора в кольорах теми (wavewm-polkit) — коли програма просить права адміністратора (pkexec, монтування диска…)"
+
+#: settings/qml/Main.qml:1704
+msgid "The password is checked by polkit itself (the system helper and PAM), not by this dialog. Turn it off if you use another agent (polkit-gnome, lxqt-policykit) from autostart; takes effect at the next login."
+msgstr "Пароль перевіряє сам polkit (системний помічник і PAM), а не це вікно. Вимкніть, якщо використовуєте інший агент (polkit-gnome, lxqt-policykit) з автозапуску; діє з наступного входу."
+
+#: settings/qml/Main.qml:1725
+msgid "Click an item to edit it (e.g. another terminal), or add a new one. \"Like Openbox\" puts application categories (Graphics, Internet, Office…) with all installed applications at the top and your items below. Takes effect the next time the menu opens, after \"Apply\"."
+msgstr "Клацніть пункт, щоб змінити його (наприклад, інший термінал), або додайте новий. «Як в Openbox» ставить нагору категорії програм (Графіка, Інтернет, Офіс…) з усіма встановленими програмами, а нижче — ваші пункти. Діє під час наступного відкриття меню, після «Застосувати»."
+
+#: settings/qml/Main.qml:1729
+msgid "Menu style"
+msgstr "Вигляд меню"
+
+#: settings/qml/Main.qml:1732
+msgid "Simple: only the items below"
+msgstr "Просте: лише пункти нижче"
+
+#: settings/qml/Main.qml:1733
+msgid "Like Openbox: application categories on top, then the items below"
+msgstr "Як в Openbox: категорії програм угорі, потім пункти нижче"
+
+#: settings/qml/Main.qml:1734
+msgid "An \"Applications\" submenu with categories, then the items below"
+msgstr "Підменю «Програми» з категоріями, потім пункти нижче"
+
+#: settings/qml/Main.qml:1740
+msgid "Restore default menu"
+msgstr "Відновити типове меню"
+
+#: settings/qml/Main.qml:1747
+msgid "The menu is customized (saved in appearance.toml)."
+msgstr "Меню змінено (зберігається в appearance.toml)."
+
+#: settings/qml/Main.qml:1747
+msgid "Using the default menu; any change customizes it."
+msgstr "Використовується типове меню; будь-яка зміна робить його власним."
+
+#: settings/qml/Main.qml:1758
+msgid "Choose application…"
+msgstr "Вибрати програму…"
+
+#: settings/qml/Main.qml:1762
+#: settings/qml/Main.qml:2900
+msgid "Name"
+msgstr "Назва"
+
+#: settings/qml/Main.qml:1766
+msgid "Command (e.g. kitty)"
+msgstr "Команда (наприклад, kitty)"
+
+#: settings/qml/Main.qml:1788
+msgid "Separator"
+msgstr "Роздільник"
+
+#: settings/qml/Main.qml:1824
+msgid "──── separator ────"
+msgstr "──── роздільник ────"
+
+#: settings/qml/Main.qml:1859
+msgid "Print = full screen, Alt+Print = active window, Shift+Print = area with the mouse, Ctrl+Print = start/stop video recording (needs ffmpeg). Change the keys on the \"Shortcuts\" tab. From a terminal: wavewm --shot full|window|area, wavewm --record full|window|area."
+msgstr "Print = весь екран, Alt+Print = активне вікно, Shift+Print = область мишею, Ctrl+Print = почати/зупинити запис відео (потрібен ffmpeg). Клавіші змінюються на вкладці «Гарячі клавіші». З термінала: wavewm --shot full|window|area, wavewm --record full|window|area."
+
+#: settings/qml/Main.qml:1862
+#: settings/qml/Main.qml:3003
+#: desktop/src/desktopbackend.cpp:620
+msgid "Folder"
+msgstr "Тека"
+
+#: settings/qml/Main.qml:1866
+msgid "~/Pictures/Screenshots (default)"
+msgstr "~/Pictures/Screenshots (типово)"
+
+#: settings/qml/Main.qml:1873
+msgid "Delay (seconds)"
+msgstr "Затримка (секунди)"
+
+#: settings/qml/Main.qml:1881
+msgid "Copy the screenshot to the clipboard (needs xclip)"
+msgstr "Копіювати знімок у буфер обміну (потрібен xclip)"
+
+#: settings/qml/Main.qml:1886
+msgid "Notify when the screenshot is saved (needs notify-send)"
+msgstr "Сповіщати про збереження знімка (потрібен notify-send)"
+
+#: settings/qml/Main.qml:1891
+msgid "Video: frames per second"
+msgstr "Відео: кадрів на секунду"
+
+#: settings/qml/Main.qml:1904
+msgid "wavewm-notify shows application notifications (messages, downloads, screenshots) in your theme's colors. Hovering a card pauses it, a click opens it, × closes it, a right click just closes it. Critical notifications (e.g. battery) stay until you close them."
+msgstr "wavewm-notify показує сповіщення програм (повідомлення, завантаження, знімки екрана) у кольорах вашої теми. Наведення миші затримує картку, клацання відкриває її, × закриває, праве клацання просто закриває. Важливі сповіщення (наприклад, про батарею) лишаються, доки ви їх не закриєте."
+
+#: settings/qml/Main.qml:1906
+msgid "Use WaveWM notifications (turn off if you prefer dunst or another daemon)"
+msgstr "Використовувати сповіщення WaveWM (вимкніть, якщо віддаєте перевагу dunst чи іншій службі)"
+
+#: settings/qml/Main.qml:1910
+msgid "While this is on, dunst and similar daemons are skipped in autostart. Switching takes effect at the next login."
+msgstr "Поки це ввімкнено, dunst і подібні служби пропускаються в автозапуску. Перемикання діє з наступного входу."
+
+#: settings/qml/Main.qml:1917
+msgid "Position"
+msgstr "Положення"
+
+#: settings/qml/Main.qml:1919
+#: settings/qml/Main.qml:2210
+msgid "Top left"
+msgstr "Угорі ліворуч"
+
+#: settings/qml/Main.qml:1919
+#: settings/qml/Main.qml:2210
+msgid "Top right"
+msgstr "Угорі праворуч"
+
+#: settings/qml/Main.qml:1920
+#: settings/qml/Main.qml:2211
+msgid "Bottom left"
+msgstr "Унизу ліворуч"
+
+#: settings/qml/Main.qml:1920
+#: settings/qml/Main.qml:2211
+msgid "Bottom right"
+msgstr "Унизу праворуч"
+
+#: settings/qml/Main.qml:1931
+msgid "Duration (seconds)"
+msgstr "Тривалість (секунди)"
+
+#: settings/qml/Main.qml:1937
+msgid "stay until closed"
+msgstr "до закриття"
+
+#: settings/qml/Main.qml:1937
+msgid "(+4 s if they have buttons)"
+msgstr "(+4 с, якщо є кнопки)"
+
+#: settings/qml/Main.qml:1940
+msgid "Maximum on screen"
+msgstr "Максимум на екрані"
+
+#: settings/qml/Main.qml:1946
+msgid "the rest wait in a queue"
+msgstr "решта чекає в черзі"
+
+#: settings/qml/Main.qml:1949
+msgid "Do not disturb — show only critical notifications"
+msgstr "Не турбувати — показувати лише важливі сповіщення"
+
+#: settings/qml/Main.qml:1955
+msgid "Send a test notification"
+msgstr "Надіслати тестове сповіщення"
+
+#: settings/qml/Main.qml:1957
+msgid "Sent. (Changes apply after \"Apply\".)"
+msgstr "Надіслано. (Зміни діють після «Застосувати».)"
+
+#: settings/qml/Main.qml:1957
+msgid "Neither wavewm-notify nor notify-send was found."
+msgstr "Не знайдено ні wavewm-notify, ні notify-send."
+
+#: settings/qml/Main.qml:1962
+msgid "From scripts: wavewm-notify --send \"Title\" \"Text\" [--urgency critical] [--icon name] — or notify-send. Lock the screen with Win+L (wavewm-lock)."
+msgstr "Зі скриптів: wavewm-notify --send \"Заголовок\" \"Текст\" [--urgency critical] [--icon назва] — або notify-send. Блокування екрана — Win+L (wavewm-lock)."
+
+#: settings/qml/Main.qml:1970
+msgid "Times count from the last mouse movement or key press. The X server itself blanks the screen (DPMS), so it wakes up on the first movement."
+msgstr "Час рахується від останнього руху миші або натискання клавіші. Екран вимикає сам X-сервер (DPMS), тож він вмикається від першого руху."
+
+#: settings/qml/Main.qml:1973
+msgid "Blank the screen after"
+msgstr "Вимикати екран через"
+
+#: settings/qml/Main.qml:1975
+msgid "Lock after"
+msgstr "Блокувати через"
+
+#: settings/qml/Main.qml:1979
+msgid "Win+L also blanks the screen right away"
+msgstr "Win+L одразу ж вимикає екран"
+
+#: settings/qml/Main.qml:1984
+msgid "Don't blank or lock while a window is fullscreen (video, game)"
+msgstr "Не вимикати й не блокувати, поки вікно на весь екран (відео, гра)"
+
+#: settings/qml/Main.qml:1988
+msgid "Firefox, Chromium, VLC and the like report playing video even in a window, so the screen stays on then (through wavewm-notify)."
+msgstr "Firefox, Chromium, VLC і подібні повідомляють про відтворення відео навіть у вікні, тож екран тоді не гасне (через wavewm-notify)."
+
+#: settings/qml/Main.qml:1990
+msgid "Screensaver"
+msgstr "Зберігач екрана"
+
+#: settings/qml/Main.qml:1991
+msgid "Any program (e.g. your own screensaver): the WM starts it after inactivity and stops it as soon as you move the mouse or press a key. Ideally it opens a fullscreen window."
+msgstr "Будь-яка програма (наприклад, ваша заставка): WM запускає її після бездіяльності й зупиняє, щойно ви рухнете мишею чи натиснете клавішу. Найкраще, якщо вона відкриває повноекранне вікно."
+
+#: settings/qml/Main.qml:1998
+msgid "command, e.g. ~/bin/my-saver --fullscreen"
+msgstr "команда, наприклад ~/bin/my-saver --fullscreen"
+
+#: settings/qml/Main.qml:2002
+msgid "Try"
+msgstr "Перевірити"
+
+#: settings/qml/Main.qml:2006
+msgid "Start it now; it stops on the first mouse movement"
+msgstr "Запустити зараз; зупиниться від першого руху миші"
+
+#: settings/qml/Main.qml:2012
+msgid "Start after"
+msgstr "Запускати через"
+
+#: settings/qml/Main.qml:2017
+msgid "Blank screen now"
+msgstr "Вимкнути екран зараз"
+
+#: settings/qml/Main.qml:2018
+msgid "From a terminal: wavewm --screen status | blank | saver"
+msgstr "З термінала: wavewm --screen status | blank | saver"
+
+#: settings/qml/Main.qml:2028
+msgid "Temperature and forecast (Open-Meteo, no account; needs internet and curl). The same city as in WavePanel, or your own. The weather widget is turned on under \"Widgets\"."
+msgstr "Температура і прогноз (Open-Meteo, без облікового запису; потрібні інтернет і curl). Те саме місто, що й у WavePanel, або власне. Віджет погоди вмикається на вкладці «Віджети»."
+
+#: settings/qml/Main.qml:2030
+#: desktop/qml/Desktop.qml:1360
+msgid "Location"
+msgstr "Розташування"
+
+#: settings/qml/Main.qml:2034
+msgid "Same as WavePanel"
+msgstr "Як у WavePanel"
+
+#: settings/qml/Main.qml:2039
+msgid "Own city"
+msgstr "Власне місто"
+
+#: settings/qml/Main.qml:2047
+msgid "City"
+msgstr "Місто"
+
+#: settings/qml/Main.qml:2047
+msgid "City (if WavePanel has none)"
+msgstr "Місто (якщо у WavePanel немає)"
+
+#: settings/qml/Main.qml:2052
+msgid "e.g. Berlin"
+msgstr "наприклад, Львів"
+
+#: settings/qml/Main.qml:2062
+msgid "Try now"
+msgstr "Перевірити зараз"
+
+#: settings/qml/Main.qml:2074
+msgid "Where it is shown"
+msgstr "Де показується"
+
+#: settings/qml/Main.qml:2076
+msgid "Runner (Alt+F2): type your city or \"weather\" — \"weather Paris\" for another city"
+msgstr "Запуск (Alt+F2): введіть своє місто або «погода» — «погода Одеса» для іншого міста"
+
+#: settings/qml/Main.qml:2094
+#, qt-format
+msgid "%1 of %2 on"
+msgstr "увімкнено: %1 з %2"
+
+#: settings/qml/Main.qml:2174
+msgid "no widgets"
+msgstr "немає віджетів"
+
+#: settings/qml/Main.qml:2193
+msgid "Column in a corner"
+msgstr "Стовпчик у куті"
+
+#: settings/qml/Main.qml:2199
+msgid "Free (drag with the mouse)"
+msgstr "Вільно (перетягувати мишею)"
+
+#: settings/qml/Main.qml:2206
+msgid "Starting corner"
+msgstr "Початковий кут"
+
+#: settings/qml/Main.qml:2206
+msgid "Column position"
+msgstr "Положення стовпчика"
+
+#: settings/qml/Main.qml:2217
+msgid "On the desktop, hover a widget and drag it by the ⠿ handle (top right) wherever you like — the position is remembered. Widgets you haven't moved stay in a column from the chosen corner."
+msgstr "На стільниці наведіть мишу на віджет і перетягніть його за ручку ⠿ (угорі праворуч) куди завгодно — положення запам'ятовується. Непереміщені віджети стоять стовпчиком від вибраного кута."
+
+#: settings/qml/Main.qml:2218
+msgid "Click a corner in the picture. Widgets stack one below another and continue in the next column when they don't fit (never under the panel). Change the order with the ▲▼ arrows on the cards."
+msgstr "Клацніть кут на рисунку. Віджети стоять один під одним і переходять у наступний стовпчик, якщо не вміщаються (ніколи під панеллю). Порядок змінюється стрілками ▲▼ на картках."
+
+#: settings/qml/Main.qml:2226
+#, qt-format
+msgid "Placed by hand: %1"
+msgstr "Розміщено вручну: %1"
+
+#: settings/qml/Main.qml:2226
+msgid "No widget has been moved yet."
+msgstr "Жоден віджет ще не переміщено."
+
+#: settings/qml/Main.qml:2230
+msgid "Arrange again"
+msgstr "Розставити знову"
+
+#: settings/qml/Main.qml:2275
+msgid "Move up in the column"
+msgstr "Вгору в стовпчику"
+
+#: settings/qml/Main.qml:2281
+msgid "Move down in the column"
+msgstr "Вниз у стовпчику"
+
+#: settings/qml/Main.qml:2317
+#, qt-format
+msgid "City: %1 (own), %2"
+msgstr "Місто: %1 (власне), %2"
+
+#: settings/qml/Main.qml:2318
+#, qt-format
+msgid "City as in WavePanel, %1"
+msgstr "Місто як у WavePanel, %1"
+
+#: settings/qml/Main.qml:2321
+msgid "City and source…"
+msgstr "Місто і джерело…"
+
+#: settings/qml/Main.qml:2335
+msgid "Work"
+msgstr "Робота"
+
+#: settings/qml/Main.qml:2342
+#: desktop/qml/Desktop.qml:675
+#: desktop/src/widgets.cpp:226
+msgid "Break"
+msgstr "Перерва"
+
+#: settings/qml/Main.qml:2349
+#: desktop/qml/Desktop.qml:675
+#: desktop/src/widgets.cpp:226
+msgid "Long break"
+msgstr "Довга перерва"
+
+#: settings/qml/Main.qml:2356
+msgid "After"
+msgstr "Після"
+
+#: settings/qml/Main.qml:2359
+#, qt-format
+msgid "%1 sessions"
+msgstr "сесій: %1"
+
+#: settings/qml/Main.qml:2365
+#, qt-format
+msgid "One round: %1 × %2 min of work with %3 min breaks, then a %4 min long break. Breaks start by themselves; you start the next work session with the button on the widget."
+msgstr "Одне коло: %1 × %2 хв роботи з перервами по %3 хв, потім довга перерва %4 хв. Перерви починаються самі; наступну робочу сесію ви запускаєте кнопкою на віджеті."
+
+#: settings/qml/Main.qml:2405
+msgid "choose or type a city…"
+msgstr "виберіть або введіть місто…"
+
+#: settings/qml/Main.qml:2414
+msgid "Add city"
+msgstr "Додати місто"
+
+#: settings/qml/Main.qml:2420
+#, qt-format
+msgid "Unknown time zone \"%1\" (or it is already in the list)."
+msgstr "Невідомий часовий пояс «%1» (або він уже в списку)."
+
+#: settings/qml/Main.qml:2427
+msgid "Pick a city from the list or type a zone as Continent/City (e.g. Asia/Kathmandu). Up to 8 cities."
+msgstr "Виберіть місто зі списку або введіть пояс у вигляді Континент/Місто (наприклад, Asia/Kathmandu). Не більше 8 міст."
+
+#: settings/qml/Main.qml:2453
+#, qt-format
+msgid "As scheduled (%1)"
+msgstr "За графіком (%1)"
+
+#: settings/qml/Main.qml:2459
+msgid "Today is this day of the cycle"
+msgstr "Сьогодні цей день циклу"
+
+#: settings/qml/Main.qml:2495
+msgid "Remove this day from the cycle"
+msgstr "Прибрати цей день із циклу"
+
+#: settings/qml/Main.qml:2503
+msgid "Work pattern"
+msgstr "Режим роботи"
+
+#: settings/qml/Main.qml:2508
+msgid "Custom pattern"
+msgstr "Власний графік"
+
+#: settings/qml/Main.qml:2517
+msgid "Custom pattern: build the cycle below, day by day."
+msgstr "Власний графік: складіть цикл нижче, день за днем."
+
+#: settings/qml/Main.qml:2522
+msgid "Cycle — click a day to change its type or to mark it as today"
+msgstr "Цикл — клацніть день, щоб змінити його тип або позначити як сьогоднішній"
+
+#: settings/qml/Main.qml:2549
+msgid "today"
+msgstr "сьогодні"
+
+#: settings/qml/Main.qml:2575
+msgid "Add a day to the cycle"
+msgstr "Додати день до циклу"
+
+#: settings/qml/Main.qml:2581
+msgid "Click the day that is today and choose \"Today is this day of the cycle\"."
+msgstr "Клацніть день, який сьогодні, і виберіть «Сьогодні цей день циклу»."
+
+#: settings/qml/Main.qml:2588
+msgid "Working hours"
+msgstr "Робочий час"
+
+#: settings/qml/Main.qml:2628
+msgid "Calendar — click a day for a swap, vacation, sick leave… (that day only)"
+msgstr "Календар — клацніть день для заміни, відпустки, лікарняного… (лише цей день)"
+
+#: settings/qml/Main.qml:2637
+#: common/shifts.h:186
+#: crates/wm-core/src/weather.rs:118
+msgid "Mon"
+msgstr "пн"
+
+#: settings/qml/Main.qml:2637
+#: common/shifts.h:186
+#: crates/wm-core/src/weather.rs:118
+msgid "Tue"
+msgstr "вт"
+
+#: settings/qml/Main.qml:2637
+#: common/shifts.h:186
+#: crates/wm-core/src/weather.rs:118
+msgid "Wed"
+msgstr "ср"
+
+#: settings/qml/Main.qml:2637
+#: common/shifts.h:186
+#: crates/wm-core/src/weather.rs:118
+msgid "Thu"
+msgstr "чт"
+
+#: settings/qml/Main.qml:2637
+#: common/shifts.h:186
+#: crates/wm-core/src/weather.rs:118
+msgid "Fri"
+msgstr "пт"
+
+#: settings/qml/Main.qml:2637
+#: common/shifts.h:186
+#: crates/wm-core/src/weather.rs:118
+msgid "Sat"
+msgstr "сб"
+
+#: settings/qml/Main.qml:2637
+#: common/shifts.h:186
+#: crates/wm-core/src/weather.rs:118
+msgid "Sun"
+msgstr "нд"
+
+#: settings/qml/Main.qml:2689
+#, qt-format
+msgid " (changed; scheduled: %1)"
+msgstr " (змінено; за графіком: %1)"
+
+#: settings/qml/Main.qml:2703
+#, qt-format
+msgid "%1 %2.%3. — %4 (scheduled: %5)"
+msgstr "%1 %2.%3 — %4 (за графіком: %5)"
+
+#: settings/qml/Main.qml:2717
+msgid "Advanced (cycle as text, first day)"
+msgstr "Додатково (цикл текстом, перший день)"
+
+#: settings/qml/Main.qml:2728
+msgid "Cycle"
+msgstr "Цикл"
+
+#: settings/qml/Main.qml:2732
+#, qt-format
+msgid "e.g. %1"
+msgstr "наприклад, %1"
+
+#: settings/qml/Main.qml:2736
+msgid "First day of the cycle"
+msgstr "Перший день циклу"
+
+#: settings/qml/Main.qml:2741
+msgid "2026-11-28"
+msgstr "28.11.2026"
+
+#: settings/qml/Main.qml:2747
+#: settings/qml/Main.qml:2919
+msgid "✗ can't read this date"
+msgstr "✗ не вдається прочитати дату"
+
+#: settings/qml/Main.qml:2754
+#, qt-format
+msgid "Codes: %1; anything else is shown as typed."
+msgstr "Позначення: %1; усе інше показується як введено."
+
+#: settings/qml/Main.qml:2785
+msgid "+ Add tea"
+msgstr "+ Додати чай"
+
+#: settings/qml/Main.qml:2790
+msgid "The widget has a button for each kind (up to 6). The timer survives restarts; when it ends you get a notification and a sound."
+msgstr "На віджеті по кнопці на кожен сорт (не більше 6). Таймер переживає перезапуск; після завершення надійдуть сповіщення і звук."
+
+#: settings/qml/Main.qml:2799
+msgid "Title"
+msgstr "Заголовок"
+
+#: settings/qml/Main.qml:2809
+msgid "Source"
+msgstr "Джерело"
+
+#: settings/qml/Main.qml:2811
+msgid "Built-in quotes"
+msgstr "Вбудовані цитати"
+
+#: settings/qml/Main.qml:2817
+msgid "My file"
+msgstr "Мій файл"
+
+#: settings/qml/Main.qml:2829
+#, qt-format
+msgid "%1 lines in the file"
+msgstr "рядків у файлі: %1"
+
+#: settings/qml/Main.qml:2829
+msgid "the file is empty or missing (built-in quotes are used until then)"
+msgstr "файл порожній або відсутній (доти використовуються вбудовані цитати)"
+
+#: settings/qml/Main.qml:2833
+msgid "Open file…"
+msgstr "Відкрити файл…"
+
+#: settings/qml/Main.qml:2840
+#, qt-format
+msgid "File: %1 — one line = one quote; the author (or the meaning, for a word of the day) goes after \" — \". That's also how you get a Word of the Day: change the title to \"Word of the day\"."
+msgstr "Файл: %1 — один рядок = одна цитата; автор (або значення, для слова дня) пишеться після « — ». Так виходить і слово дня: змініть заголовок на «Слово дня»."
+
+#: settings/qml/Main.qml:2841
+msgid "About 55 proverbs and sayings of ancient authors; the same all day, the next one tomorrow."
+msgstr "Близько 55 прислів'їв і думок античних авторів; та сама весь день, завтра наступна."
+
+#: settings/qml/Main.qml:2851
+msgid "Color"
+msgstr "Колір"
+
+#: settings/qml/Main.qml:2853
+msgid "yellow"
+msgstr "жовтий"
+
+#: settings/qml/Main.qml:2853
+msgid "green"
+msgstr "зелений"
+
+#: settings/qml/Main.qml:2854
+msgid "blue"
+msgstr "синій"
+
+#: settings/qml/Main.qml:2854
+msgid "pink"
+msgstr "рожевий"
+
+#: settings/qml/Main.qml:2855
+msgid "theme"
+msgstr "як у темі"
+
+#: settings/qml/Main.qml:2879
+msgid "The text lives in ~/.local/share/wavewm/note.txt — you can also edit it in an editor and the widget follows. Esc finishes typing."
+msgstr "Текст зберігається в ~/.local/share/wavewm/note.txt — його можна редагувати й у редакторі, віджет це відстежить. Esc завершує введення."
+
+#: settings/qml/Main.qml:2887
+msgid "Show completed tasks too (struck through, below open ones)"
+msgstr "Показувати й виконані завдання (закреслені, під відкритими)"
+
+#: settings/qml/Main.qml:2891
+msgid "Tasks live in ~/.local/share/wavewm/todo.json. On the widget: Enter adds, the circle completes, double-click edits, × deletes, \"Clear completed\" removes done ones."
+msgstr "Завдання зберігаються в ~/.local/share/wavewm/todo.json. На віджеті: Enter додає, кружечок завершує, подвійне клацання змінює, × видаляє, «Очистити виконані» прибирає готові."
+
+#: settings/qml/Main.qml:2903
+msgid "e.g. New Year"
+msgstr "наприклад, Новий рік"
+
+#: settings/qml/Main.qml:2907
+msgid "Date and time"
+msgstr "Дата і час"
+
+#: settings/qml/Main.qml:2911
+msgid "2026-12-31 23:59 or 31.12.2026. 23:59"
+msgstr "2026-12-31 23:59 або 31.12.2026. 23:59"
+
+#: settings/qml/Main.qml:2918
+msgid "Without a time = midnight of that day."
+msgstr "Без часу = північ цього дня."
+
+#: settings/qml/Main.qml:2929
+msgid "Desktop icons"
+msgstr "Піктограми на стільниці"
+
+#: settings/qml/Main.qml:2930
+msgid "Shows applications and files from the Desktop folder. Icons are drawn by wavewm-desktop, which the WM starts when you turn this on."
+msgstr "Показує програми й файли з теки Desktop. Піктограми малює wavewm-desktop, який WM запускає, коли ви це вмикаєте."
+
+#: settings/qml/Main.qml:2932
+msgid "Icon theme"
+msgstr "Тема піктограм"
+
+#: settings/qml/Main.qml:2941
+msgid "Used for desktop icons and GTK applications (e.g. Papirus). Running applications pick it up after a restart."
+msgstr "Використовується для піктограм на стільниці та в програмах GTK (наприклад, Papirus). Запущені програми застосують її після перезапуску."
+
+#: settings/qml/Main.qml:2943
+msgid "Show icons"
+msgstr "Показувати піктограми"
+
+#: settings/qml/Main.qml:2956
+msgid "Aligned and locked"
+msgstr "Вирівняні й закріплені"
+
+#: settings/qml/Main.qml:2956
+msgid "A grid, row by row. Icons can't be moved."
+msgstr "Сітка, рядок за рядком. Піктограми не можна переміщувати."
+
+#: settings/qml/Main.qml:2957
+msgid "Free"
+msgstr "Вільно"
+
+#: settings/qml/Main.qml:2957
+msgid "Drag an icon wherever you like; the spot is remembered."
+msgstr "Перетягніть піктограму куди завгодно; місце запам'ятовується."
+
+#: settings/qml/Main.qml:2994
+msgid "Icon size"
+msgstr "Розмір піктограм"
+
+#: settings/qml/Main.qml:3007
+msgid "~/Desktop (default)"
+msgstr "~/Desktop (типово)"
+
+#: settings/qml/Main.qml:3020
+msgid "The count and names apply right after \"Apply\". Windows on removed workspaces move to the last remaining one. Super+1…9 switch workspaces."
+msgstr "Кількість і назви діють одразу після «Застосувати». Вікна з вилучених просторів переходять на останній, що лишився. Super+1…9 перемикають простори."
+
+#: settings/qml/Main.qml:3022
+msgid "Number of workspaces"
+msgstr "Кількість робочих просторів"
+
+#: settings/qml/Main.qml:3034
+#: settings/src/shortcuts.cpp:178
+#, qt-format
+msgid "Workspace %1"
+msgstr "Робочий простір %1"
+
+#: settings/qml/Main.qml:3047
+msgid "Qt and GTK applications"
+msgstr "Програми Qt і GTK"
+
+#: settings/qml/Main.qml:3049
+msgid "The WM publishes the font, DPI, cursor and icons to GTK applications live (XSETTINGS)"
+msgstr "WM одразу передає програмам GTK шрифт, DPI, курсор і піктограми (XSETTINGS)"
+
+#: settings/qml/Main.qml:3053
+msgid "Turn off if you already run xsettingsd or gnome-settings-daemon. With XSETTINGS, GTK applications follow changes right away, without a restart."
+msgstr "Вимкніть, якщо вже використовуєте xsettingsd або gnome-settings-daemon. З XSETTINGS програми GTK одразу стежать за змінами, без перезапуску."
+
+#: settings/qml/Main.qml:3055
+msgid "Qt application theme"
+msgstr "Тема програм Qt"
+
+#: settings/qml/Main.qml:3064
+msgid "Applies to programs started after \"Apply\" (the WM passes them QT_QPA_PLATFORMTHEME). Needs the qt6ct package (and kvantum for Kvantum). The font and icons from these settings are also written to qt6ct.conf; Qt colors and style are chosen in qt6ct or Kvantum Manager."
+msgstr "Діє для програм, запущених після «Застосувати» (WM передає їм QT_QPA_PLATFORMTHEME). Потрібен пакет qt6ct (і kvantum для Kvantum). Шрифт і піктограми з цих налаштувань записуються й у qt6ct.conf; кольори та стиль Qt вибираються в qt6ct або Kvantum Manager."
+
+#: settings/qml/Main.qml:3075
+msgid "Automatic"
+msgstr "Автоматично"
+
+#: settings/qml/Main.qml:3075
+#, qt-format
+msgid "Follow the system language (set by the installer or LANG). Currently: %1"
+msgstr "Як мова системи (задається інсталятором або LANG). Зараз: %1"
+
+#: settings/qml/Main.qml:3082
+msgid "Language of WaveWM: settings, desktop, menus, launcher, lock screen and notifications. The settings window switches right away; the rest after \"Apply\"."
+msgstr "Мова WaveWM: налаштування, стільниця, меню, запуск, екран блокування і сповіщення. Вікно налаштувань перемикається одразу, решта — після «Застосувати»."
+
+#: settings/qml/Main.qml:3143
+msgid "For distributions and installers"
+msgstr "Для дистрибутивів та інсталяторів"
+
+#: settings/qml/Main.qml:3146
+#, qt-format
+msgid "With <b>Automatic</b>, WaveWM uses the language from <tt>/etc/xdg/wavewm/appearance.toml</tt> (<tt>language = \"sr@latin\"</tt>) if present, otherwise the system locale (<tt>LANG</tt>, set by installers such as Calamares). Available codes: %1."
+msgstr "За значення <b>Автоматично</b> WaveWM бере мову з <tt>/etc/xdg/wavewm/appearance.toml</tt> (<tt>language = \"uk\"</tt>), якщо файл є, інакше — мову системи (<tt>LANG</tt>, її задають інсталятори, наприклад Calamares). Доступні коди: %1."
+
+#: settings/qml/Main.qml:3169
+msgid "Apply"
+msgstr "Застосувати"
+
+#: settings/qml/Main.qml:3177
+msgid "Choose the icons folder"
+msgstr "Виберіть теку з піктограмами"
+
+#: settings/qml/Main.qml:3183
+msgid "Choose the screenshots folder"
+msgstr "Виберіть теку для знімків"
+
+#: settings/qml/Main.qml:3189
+msgid "Choose a wallpapers folder"
+msgstr "Виберіть теку зі шпалерами"
+
+#: settings/qml/Main.qml:3195
+msgid "Choose a wallpaper image"
+msgstr "Виберіть зображення для шпалер"
+
+#: settings/qml/Main.qml:3196
+msgid "Images (*.png *.jpg *.jpeg *.webp *.bmp)"
+msgstr "Зображення (*.png *.jpg *.jpeg *.webp *.bmp)"
+
+#: settings/qml/Main.qml:3209
+msgid "Unapplied changes"
+msgstr "Зміни не застосовано"
+
+#: settings/qml/Main.qml:3214
+msgid "You changed settings but didn't click \"Apply\". Save them before closing?"
+msgstr "Ви змінили налаштування, але не натиснули «Застосувати». Зберегти їх перед закриттям?"
+
+#: settings/qml/Main.qml:3220
+msgid "Discard"
+msgstr "Відкинути"
+
+#: settings/qml/Main.qml:3222
+msgid "Apply and close"
+msgstr "Застосувати й закрити"
+
+#: settings/src/backend.cpp:570
+#: settings/src/backend.cpp:698
+#, qt-format
+msgid "Save failed: %1"
+msgstr "Помилка збереження: %1"
+
+#: settings/src/backend.cpp:688
+#, qt-format
+msgid "Cannot create the folder for %1"
+msgstr "Не вдається створити теку для %1"
+
+#: settings/src/backend.cpp:704
+#, qt-format
+msgid "Saved to %1"
+msgstr "Збережено в %1"
+
+#: settings/src/backend.cpp:718
+msgid "Saved, but the window manager was not notified (needs xprop and a running WaveWM). Restart the WM or press the reload shortcut."
+msgstr "Збережено, але віконний менеджер не сповіщено (потрібні xprop і запущений WaveWM). Перезапустіть WM або натисніть скорочення для перезавантаження."
+
+#: settings/src/backend.cpp:721
+msgid "Applied"
+msgstr "Застосовано"
+
+#: settings/src/backend.cpp:727
+msgid "Reverted to the saved state"
+msgstr "Повернуто збережений стан"
+
+#: settings/src/backend.cpp:790
+msgid "“Applications” submenu with categories"
+msgstr "Підменю «Програми» з категоріями"
+
+#: settings/src/backend.cpp:791
+msgid "Application categories (Graphics, Internet, Office…)"
+msgstr "Категорії програм (Графіка, Інтернет, Офіс…)"
+
+#: settings/src/backend.cpp:792
+msgid "automatic, from installed applications"
+msgstr "автоматично, зі встановлених програм"
+
+#: settings/src/backend.cpp:990
+msgid "No shortcut"
+msgstr "Без скорочення"
+
+#: settings/src/backend.cpp:1001
+msgid "(default)"
+msgstr "(типово)"
+
+#: settings/src/backend.cpp:1079
+msgid "Run a program"
+msgstr "Запустити програму"
+
+#: settings/src/backend.cpp:1080
+#: settings/src/shortcuts.cpp:180
+msgid "Default terminal"
+msgstr "Типовий термінал"
+
+#: settings/src/backend.cpp:1080
+#: settings/src/shortcuts.cpp:181
+msgid "Default web browser"
+msgstr "Типовий браузер"
+
+#: settings/src/backend.cpp:1081
+#: settings/src/shortcuts.cpp:182
+msgid "Default file manager"
+msgstr "Типовий файловий менеджер"
+
+#: settings/src/backend.cpp:1081
+#: settings/src/shortcuts.cpp:183
+msgid "Close window"
+msgstr "Закрити вікно"
+
+#: settings/src/backend.cpp:1082
+#: settings/src/shortcuts.cpp:184
+msgid "Minimize window"
+msgstr "Згорнути вікно"
+
+#: settings/src/backend.cpp:1082
+#: settings/src/shortcuts.cpp:185
+msgid "Maximize window"
+msgstr "Розгорнути вікно"
+
+#: settings/src/backend.cpp:1083
+#: settings/src/shortcuts.cpp:186
+msgid "On all workspaces (toggle)"
+msgstr "На всіх просторах (увімк./вимк.)"
+
+#: settings/src/backend.cpp:1084
+#: settings/src/shortcuts.cpp:187
+msgid "Fullscreen"
+msgstr "На весь екран"
+
+#: settings/src/backend.cpp:1084
+msgid "Go to workspace"
+msgstr "Перейти до простору"
+
+#: settings/src/backend.cpp:1085
+msgid "Move window to workspace"
+msgstr "Перемістити вікно до простору"
+
+#: settings/src/backend.cpp:1085
+#: settings/src/shortcuts.cpp:188
+msgid "Window switcher"
+msgstr "Перемикач вікон"
+
+#: settings/src/backend.cpp:1086
+#: settings/src/shortcuts.cpp:192
+msgid "Application launcher"
+msgstr "Запуск програм"
+
+#: settings/src/backend.cpp:1086
+#: settings/src/shortcuts.cpp:193
+msgid "Reload theme"
+msgstr "Перезавантажити тему"
+
+#: settings/src/backend.cpp:1087
+#: settings/src/shortcuts.cpp:196
+msgid "Window to the left half"
+msgstr "Вікно на ліву половину"
+
+#: settings/src/backend.cpp:1087
+#: settings/src/shortcuts.cpp:197
+msgid "Window to the right half"
+msgstr "Вікно на праву половину"
+
+#: settings/src/backend.cpp:1088
+#: settings/src/shortcuts.cpp:198
+msgid "Maximize (Super+Up)"
+msgstr "Розгорнути (Super+Вгору)"
+
+#: settings/src/backend.cpp:1088
+#: settings/src/shortcuts.cpp:199
+msgid "Restore / minimize (Super+Down)"
+msgstr "Відновити / згорнути (Super+Вниз)"
+
+#: settings/src/backend.cpp:1089
+#: settings/src/shortcuts.cpp:200
+msgid "Window to the top-left corner"
+msgstr "Вікно в лівий верхній кут"
+
+#: settings/src/backend.cpp:1089
+#: settings/src/shortcuts.cpp:201
+msgid "Window to the top-right corner"
+msgstr "Вікно в правий верхній кут"
+
+#: settings/src/backend.cpp:1090
+#: settings/src/shortcuts.cpp:202
+msgid "Window to the bottom-left corner"
+msgstr "Вікно в лівий нижній кут"
+
+#: settings/src/backend.cpp:1090
+#: settings/src/shortcuts.cpp:203
+msgid "Window to the bottom-right corner"
+msgstr "Вікно в правий нижній кут"
+
+#: settings/src/backend.cpp:1091
+#: settings/src/shortcuts.cpp:204
+msgid "Next workspace"
+msgstr "Наступний простір"
+
+#: settings/src/backend.cpp:1091
+#: settings/src/shortcuts.cpp:205
+msgid "Previous workspace"
+msgstr "Попередній простір"
+
+#: settings/src/backend.cpp:1092
+#: settings/src/shortcuts.cpp:195
+#: common/menu_defaults.h:13
+msgid "Log out"
+msgstr "Вийти із сеансу"
+
+#: settings/src/backend.cpp:1182
+#: crates/wm-notify/src/main.rs:578
+msgid "WaveWM notifications"
+msgstr "Сповіщення WaveWM"
+
+#: settings/src/backend.cpp:1183
+msgid "This is what a test notification looks like."
+msgstr "Так виглядає тестове сповіщення."
+
+#: settings/src/backend.cpp:1200
+#: settings/src/backend.cpp:1214
+msgid "wavewm not found"
+msgstr "wavewm не знайдено"
+
+#: settings/src/backend.cpp:1206
+#, qt-format
+msgid "Now: from WavePanel — %1%2"
+msgstr "Зараз: з WavePanel — %1%2"
+
+#: settings/src/backend.cpp:1208
+#, qt-format
+msgid "Now: from these settings — %1"
+msgstr "Зараз: з цих налаштувань — %1"
+
+#: settings/src/backend.cpp:1209
+msgid "Now: no location set (WavePanel has none and no city is entered here)"
+msgstr "Зараз: розташування не задано (у WavePanel його немає, а місто тут не введено)"
+
+#: settings/src/backend.cpp:1215
+msgid "Downloading…"
+msgstr "Завантаження…"
+
+#: settings/src/backend.cpp:1266
+msgid "All pictures"
+msgstr "Усі зображення"
+
+#: settings/src/defaultapps.cpp:12
+#: common/menu_defaults.h:12
+msgid "Terminal"
+msgstr "Термінал"
+
+#: settings/src/defaultapps.cpp:13
+msgid "Web browser"
+msgstr "Веббраузер"
+
+#: settings/src/defaultapps.cpp:16
+msgid "File manager"
+msgstr "Файловий менеджер"
+
+#: settings/src/defaultapps.cpp:18
+msgid "Email"
+msgstr "Електронна пошта"
+
+#: settings/src/defaultapps.cpp:20
+msgid "Torrent"
+msgstr "Торент"
+
+#: settings/src/defaultapps.cpp:22
+msgid "Music (audio files)"
+msgstr "Музика (аудіофайли)"
+
+#: settings/src/defaultapps.cpp:27
+msgid "Video"
+msgstr "Відео"
+
+#: settings/src/defaultapps.cpp:31
+msgid "Images"
+msgstr "Зображення"
+
+#: settings/src/defaultapps.cpp:35
+msgid "Text editor"
+msgstr "Текстовий редактор"
+
+#: settings/src/defaultapps.cpp:38
+msgid "PDF documents"
+msgstr "Документи PDF"
+
+#: settings/src/defaultapps.cpp:40
+msgid "Archives (zip, tar, 7z…)"
+msgstr "Архіви (zip, tar, 7z…)"
+
+#: settings/src/shortcuts.cpp:84
+msgid "Type or record a key combination."
+msgstr "Введіть або запишіть комбінацію клавіш."
+
+#: settings/src/shortcuts.cpp:88
+#, qt-format
+msgid "Unknown modifier “%1” (allowed: Super, Ctrl, Alt, Shift)."
+msgstr "Невідомий модифікатор «%1» (дозволені: Super, Ctrl, Alt, Shift)."
+
+#: settings/src/shortcuts.cpp:91
+#, qt-format
+msgid "The WM does not support the key “%1” in shortcuts."
+msgstr "WM не підтримує клавішу «%1» у скороченнях."
+
+#: settings/src/shortcuts.cpp:94
+msgid "Add at least one modifier (Super, Ctrl or Alt); a bare key would block typing."
+msgstr "Додайте хоча б один модифікатор (Super, Ctrl або Alt); сама клавіша заважала б друкувати."
+
+#: settings/src/shortcuts.cpp:98
+msgid "Enter the command to run."
+msgstr "Введіть команду для запуску."
+
+#: settings/src/shortcuts.cpp:102
+#, qt-format
+msgid "Unknown action “%1”."
+msgstr "Невідома дія «%1»."
+
+#: settings/src/shortcuts.cpp:177
+#, qt-format
+msgid "Run: %1"
+msgstr "Запустити: %1"
+
+#: settings/src/shortcuts.cpp:179
+#, qt-format
+msgid "Move window to workspace %1"
+msgstr "Перемістити вікно до простору %1"
+
+#: settings/src/shortcuts.cpp:189
+msgid "Windows of the same application (Alt+`)"
+msgstr "Вікна тієї ж програми (Alt+`)"
+
+#: settings/src/shortcuts.cpp:190
+msgid "Show desktop (hide/restore all windows)"
+msgstr "Показати стільницю (сховати/повернути всі вікна)"
+
+#: settings/src/shortcuts.cpp:191
+#: crates/wm-core/src/runner/model.rs:200
+msgid "Lock screen"
+msgstr "Заблокувати екран"
+
+#: settings/src/shortcuts.cpp:194
+msgid "Next wallpaper"
+msgstr "Наступні шпалери"
+
+#: settings/src/shortcuts.cpp:206
+msgid "Screenshot: choose in a dialog"
+msgstr "Знімок екрана: вибір у вікні"
+
+#: settings/src/shortcuts.cpp:207
+msgid "Screenshot of the whole screen"
+msgstr "Знімок усього екрана"
+
+#: settings/src/shortcuts.cpp:208
+msgid "Screenshot of the active window"
+msgstr "Знімок активного вікна"
+
+#: settings/src/shortcuts.cpp:209
+msgid "Screenshot of an area (select with the mouse)"
+msgstr "Знімок області (вибір мишею)"
+
+#: settings/src/shortcuts.cpp:210
+msgid "Screen recording: whole screen (toggle)"
+msgstr "Запис екрана: весь екран (увімк./вимк.)"
+
+#: settings/src/shortcuts.cpp:211
+msgid "Screen recording: active window (toggle)"
+msgstr "Запис екрана: активне вікно (увімк./вимк.)"
+
+#: settings/src/shortcuts.cpp:212
+msgid "Screen recording: area (toggle)"
+msgstr "Запис екрана: область (увімк./вимк.)"
+
+#: desktop/qml/Desktop.qml:431
+msgid "Drag to move the widget"
+msgstr "Перетягніть, щоб перемістити віджет"
+
+#: desktop/qml/Desktop.qml:447
+#: crates/wm-lock/src/clock.rs:34
+msgid "Sunday"
+msgstr "Неділя"
+
+#: desktop/qml/Desktop.qml:447
+#: crates/wm-lock/src/clock.rs:34
+msgid "Monday"
+msgstr "Понеділок"
+
+#: desktop/qml/Desktop.qml:447
+#: crates/wm-lock/src/clock.rs:34
+msgid "Tuesday"
+msgstr "Вівторок"
+
+#: desktop/qml/Desktop.qml:447
+#: crates/wm-lock/src/clock.rs:34
+msgid "Wednesday"
+msgstr "Середа"
+
+#: desktop/qml/Desktop.qml:447
+#: crates/wm-lock/src/clock.rs:34
+msgid "Thursday"
+msgstr "Четвер"
+
+#: desktop/qml/Desktop.qml:447
+#: crates/wm-lock/src/clock.rs:34
+msgid "Friday"
+msgstr "П'ятниця"
+
+#: desktop/qml/Desktop.qml:447
+#: crates/wm-lock/src/clock.rs:34
+msgid "Saturday"
+msgstr "Субота"
+
+#: desktop/qml/Desktop.qml:448
+#: crates/wm-lock/src/clock.rs:35
+msgid "January"
+msgstr "січня"
+
+#: desktop/qml/Desktop.qml:448
+#: crates/wm-lock/src/clock.rs:35
+msgid "February"
+msgstr "лютого"
+
+#: desktop/qml/Desktop.qml:448
+#: crates/wm-lock/src/clock.rs:35
+msgid "March"
+msgstr "березня"
+
+#: desktop/qml/Desktop.qml:448
+#: crates/wm-lock/src/clock.rs:35
+msgid "April"
+msgstr "квітня"
+
+#: desktop/qml/Desktop.qml:448
+#: crates/wm-lock/src/clock.rs:35
+msgid "May"
+msgstr "травня"
+
+#: desktop/qml/Desktop.qml:448
+#: crates/wm-lock/src/clock.rs:35
+msgid "June"
+msgstr "червня"
+
+#: desktop/qml/Desktop.qml:448
+#: crates/wm-lock/src/clock.rs:35
+msgid "July"
+msgstr "липня"
+
+#: desktop/qml/Desktop.qml:448
+#: crates/wm-lock/src/clock.rs:36
+msgid "August"
+msgstr "серпня"
+
+#: desktop/qml/Desktop.qml:448
+#: crates/wm-lock/src/clock.rs:36
+msgid "September"
+msgstr "вересня"
+
+#: desktop/qml/Desktop.qml:448
+#: crates/wm-lock/src/clock.rs:36
+msgid "October"
+msgstr "жовтня"
+
+#: desktop/qml/Desktop.qml:448
+#: crates/wm-lock/src/clock.rs:36
+msgid "November"
+msgstr "листопада"
+
+#: desktop/qml/Desktop.qml:448
+#: crates/wm-lock/src/clock.rs:36
+msgid "December"
+msgstr "грудня"
+
+#: desktop/qml/Desktop.qml:464
+#: crates/wm-lock/src/clock.rs:44
+#, qt-format
+msgid "%1, %3 %2"
+msgstr "%1, %2 %3"
+
+#: desktop/qml/Desktop.qml:486
+#, qt-format
+msgid "%1 min ago"
+msgstr "%1 хв тому"
+
+#: desktop/qml/Desktop.qml:487
+#, qt-format
+msgid "%1 h ago"
+msgstr "%1 год тому"
+
+#: desktop/qml/Desktop.qml:504
+msgid "Weather: waiting for data…\nNeeds internet and a city (Settings → Weather or WavePanel). Click to refresh."
+msgstr "Погода: чекаю даних…\nПотрібні інтернет і місто (Налаштування → Погода або WavePanel). Клацання оновлює."
+
+#: desktop/qml/Desktop.qml:547
+#, qt-format
+msgid "feels like %1"
+msgstr "відчувається як %1"
+
+#: desktop/qml/Desktop.qml:580
+#, qt-format
+msgid "Data from %1 (offline?)"
+msgstr "Дані від %1 (немає мережі?)"
+
+#: desktop/qml/Desktop.qml:675
+msgid "Pomodoro · work"
+msgstr "Помодоро · робота"
+
+#: desktop/qml/Desktop.qml:682
+#, qt-format
+msgid "round %1/%2 · today %3"
+msgstr "коло %1/%2 · сьогодні %3"
+
+#: desktop/qml/Desktop.qml:708
+msgid "Pause"
+msgstr "Пауза"
+
+#: desktop/qml/Desktop.qml:708
+msgid "Resume"
+msgstr "Продовжити"
+
+#: desktop/qml/Desktop.qml:708
+msgid "Start"
+msgstr "Старт"
+
+#: desktop/qml/Desktop.qml:709
+msgid "Skip"
+msgstr "Пропустити"
+
+#: desktop/qml/Desktop.qml:710
+msgid "Reset"
+msgstr "Скинути"
+
+#: desktop/qml/Desktop.qml:758
+msgid "It's here!"
+msgstr "Настало!"
+
+#: desktop/qml/Desktop.qml:786
+msgid "Set a date in Settings → Widgets"
+msgstr "Задайте дату в Налаштування → Віджети"
+
+#: desktop/qml/Desktop.qml:815
+msgid "Add cities in Settings → Widgets."
+msgstr "Додайте міста в Налаштування → Віджети."
+
+#: desktop/qml/Desktop.qml:835
+msgid "tomorrow"
+msgstr "завтра"
+
+#: desktop/qml/Desktop.qml:835
+msgid "yesterday"
+msgstr "учора"
+
+#: desktop/qml/Desktop.qml:859
+#, qt-format
+msgid "changed, planned: %1"
+msgstr "змінено, за графіком: %1"
+
+#: desktop/qml/Desktop.qml:879
+msgid "Enter your rotation and start day in Settings → Widgets."
+msgstr "Введіть графік змін і початковий день у Налаштування → Віджети."
+
+#: desktop/qml/Desktop.qml:897
+#, qt-format
+msgid "Today: %1"
+msgstr "Сьогодні: %1"
+
+#: desktop/qml/Desktop.qml:906
+#, qt-format
+msgid "Tomorrow: %1"
+msgstr "Завтра: %1"
+
+#: desktop/qml/Desktop.qml:983
+#: desktop/src/desktopbackend.cpp:61
+#: desktop/src/widgets.cpp:511
+msgid "Tea"
+msgstr "Чай"
+
+#: desktop/qml/Desktop.qml:1025
+msgid "Add teas in Settings → Widgets."
+msgstr "Додайте сорти чаю в Налаштування → Віджети."
+
+#: desktop/qml/Desktop.qml:1092
+msgid "click = next"
+msgstr "клацання = наступна"
+
+#: desktop/qml/Desktop.qml:1098
+#, qt-format
+msgid "“%1”"
+msgstr "«%1»"
+
+#: desktop/qml/Desktop.qml:1137
+msgid "Esc = done"
+msgstr "Esc = готово"
+
+#: desktop/qml/Desktop.qml:1157
+msgid "Click and type…"
+msgstr "Клацніть і пишіть…"
+
+#: desktop/qml/Desktop.qml:1197
+msgid "To-do"
+msgstr "Завдання"
+
+#: desktop/qml/Desktop.qml:1204
+#, qt-format
+msgid "%n open"
+msgid_plural "%n open"
+msgstr[0] "%n відкрите"
+msgstr[1] "%n відкриті"
+msgstr[2] "%n відкритих"
+
+#: desktop/qml/Desktop.qml:1205
+#, qt-format
+msgid "%n done"
+msgid_plural "%n done"
+msgstr[0] "%n виконане"
+msgstr[1] "%n виконані"
+msgstr[2] "%n виконаних"
+
+#: desktop/qml/Desktop.qml:1213
+msgid "All done."
+msgstr "Усе зроблено."
+
+#: desktop/qml/Desktop.qml:1213
+msgid "No tasks yet. Add the first one below."
+msgstr "Завдань поки немає. Додайте перше нижче."
+
+#: desktop/qml/Desktop.qml:1311
+msgid "+ New task (Enter)"
+msgstr "+ Нове завдання (Enter)"
+
+#: desktop/qml/Desktop.qml:1329
+msgid "Clear completed"
+msgstr "Очистити виконані"
+
+#: desktop/qml/Desktop.qml:1358
+#: crates/wm-capture/src/main.rs:204
+msgid "Type"
+msgstr "Тип"
+
+#: desktop/qml/Desktop.qml:1359
+msgid "MIME"
+msgstr "MIME"
+
+#: desktop/qml/Desktop.qml:1361
+#: crates/wm-core/src/runner/model.rs:316
+msgid "File"
+msgstr "Файл"
+
+#: desktop/qml/Desktop.qml:1362
+msgid "Points to"
+msgstr "Вказує на"
+
+#: desktop/qml/Desktop.qml:1364
+msgid "Contains"
+msgstr "Містить"
+
+#: desktop/qml/Desktop.qml:1366
+#: crates/wm-core/src/runner/model.rs:343
+#: crates/wm-core/src/runner/model.rs:347
+msgid "Command"
+msgstr "Команда"
+
+#: desktop/qml/Desktop.qml:1367
+msgid "Description"
+msgstr "Опис"
+
+#: desktop/qml/Desktop.qml:1368
+msgid "In terminal"
+msgstr "У терміналі"
+
+#: desktop/qml/Desktop.qml:1370
+msgid "Modified"
+msgstr "Змінено"
+
+#: desktop/qml/Desktop.qml:1371
+msgid "Created"
+msgstr "Створено"
+
+#: desktop/qml/Desktop.qml:1372
+msgid "Accessed"
+msgstr "Відкрито"
+
+#: desktop/qml/Desktop.qml:1373
+msgid "Owner"
+msgstr "Власник"
+
+#: desktop/qml/Desktop.qml:1374
+msgid "Permissions"
+msgstr "Права доступу"
+
+#: desktop/qml/Desktop.qml:1378
+#, qt-format
+msgid "Properties — %1"
+msgstr "Властивості — %1"
+
+#: desktop/qml/Desktop.qml:1446
+msgid "Press Enter in the field to rename"
+msgstr "Enter у полі перейменовує"
+
+#: desktop/qml/Desktop.qml:1493
+msgid "Allow launching (I trust this launcher)"
+msgstr "Дозволити запуск (я довіряю цьому ярлику)"
+
+#: desktop/qml/Desktop.qml:1494
+msgid "Allow executing the file as a program"
+msgstr "Дозволити виконання файлу як програми"
+
+#: desktop/qml/Desktop.qml:1502
+msgid "The permission can't be changed."
+msgstr "Права не можна змінити."
+
+#: desktop/qml/Desktop.qml:1511
+#: crates/wm-core/src/wm/pointer.rs:256
+msgid "Close"
+msgstr "Закрити"
+
+#: desktop/qml/Polkit.qml:11
+msgid "Authentication required — WaveWM"
+msgstr "Потрібне підтвердження — WaveWM"
+
+#: desktop/qml/Polkit.qml:229
+msgid "Requested by: "
+msgstr "Запит від:"
+
+#: desktop/qml/Polkit.qml:252
+msgid "Checking…"
+msgstr "Перевірка…"
+
+#: desktop/qml/Polkit.qml:252
+#: desktop/src/polkithelpers.cpp:54
+msgid "Password"
+msgstr "Пароль"
+
+#: desktop/qml/Polkit.qml:282
+#: crates/wm-lock/src/view.rs:239
+msgid "Checking the password…"
+msgstr "Перевірка пароля…"
+
+#: desktop/qml/Polkit.qml:283
+#: crates/wm-lock/src/view.rs:240
+msgid "⇪  Caps Lock is on"
+msgstr "⇪  Увімкнено Caps Lock"
+
+#: desktop/qml/Polkit.qml:285
+msgid "Administrator authentication required"
+msgstr "Потрібне підтвердження адміністратора"
+
+#: desktop/qml/Polkit.qml:291
+msgid "⇪ Caps Lock"
+msgstr "⇪ Caps Lock"
+
+#: desktop/qml/Polkit.qml:311
+msgid "Authenticate"
+msgstr "Підтвердити"
+
+#: desktop/qml/Polkit.qml:327
+msgid "Enter confirms  ·  Esc cancels"
+msgstr "Enter підтверджує  ·  Esc скасовує"
+
+#: desktop/qml/Polkit.qml:327
+#, qt-format
+msgid "  ·  %1 more waiting"
+msgstr "  ·  ще в черзі: %1"
+
+#: desktop/src/desktopbackend.cpp:400
+#, qt-format
+msgid "Open all (%1)"
+msgstr "Відкрити всі (%1)"
+
+#: desktop/src/desktopbackend.cpp:401
+#, qt-format
+msgid "Move to trash (%1)"
+msgstr "Перемістити до смітника (%1)"
+
+#: desktop/src/desktopbackend.cpp:408
+msgid "Allow launching"
+msgstr "Дозволити запуск"
+
+#: desktop/src/desktopbackend.cpp:413
+msgid "Open"
+msgstr "Відкрити"
+
+#: desktop/src/desktopbackend.cpp:415
+msgid "Rename…  (F2)"
+msgstr "Перейменувати…  (F2)"
+
+#: desktop/src/desktopbackend.cpp:417
+msgid "Move to trash"
+msgstr "Перемістити до смітника"
+
+#: desktop/src/desktopbackend.cpp:419
+msgid "Properties"
+msgstr "Властивості"
+
+#: desktop/src/desktopbackend.cpp:516
+msgid "The icon no longer exists."
+msgstr "Піктограми більше немає."
+
+#: desktop/src/desktopbackend.cpp:518
+msgid "The name cannot be empty."
+msgstr "Назва не може бути порожньою."
+
+#: desktop/src/desktopbackend.cpp:523
+msgid "The name cannot contain a line break."
+msgstr "Назва не може містити розрив рядка."
+
+#: desktop/src/desktopbackend.cpp:525
+msgid "The file cannot be read."
+msgstr "Не вдається прочитати файл."
+
+#: desktop/src/desktopbackend.cpp:530
+msgid "Writing failed (no permission?)."
+msgstr "Не вдалося записати (немає прав?)."
+
+#: desktop/src/desktopbackend.cpp:534
+msgid "The name cannot contain “/”."
+msgstr "Назва не може містити «/»."
+
+#: desktop/src/desktopbackend.cpp:535
+msgid "That name is not allowed."
+msgstr "Така назва недопустима."
+
+#: desktop/src/desktopbackend.cpp:539
+#, qt-format
+msgid "“%1” already exists."
+msgstr "«%1» вже існує."
+
+#: desktop/src/desktopbackend.cpp:540
+msgid "Renaming failed (no permission?)."
+msgstr "Не вдалося перейменувати (немає прав?)."
+
+#: desktop/src/desktopbackend.cpp:576
+msgid "yyyy-MM-dd HH:mm"
+msgstr "dd.MM.yyyy HH:mm"
+
+#: desktop/src/desktopbackend.cpp:621
+#, qt-format
+msgid "%1 files, %2 folders"
+msgstr "файлів: %1, тек: %2"
+
+#: desktop/src/desktopbackend.cpp:622
+#: desktop/src/desktopbackend.cpp:623
+#, qt-format
+msgid "more than %1"
+msgstr "понад %1"
+
+#: desktop/src/desktopbackend.cpp:626
+msgid "Application launcher (.desktop)"
+msgstr "Ярлик програми (.desktop)"
+
+#: desktop/src/desktopbackend.cpp:901
+msgid "Green"
+msgstr "Зелений"
+
+#: desktop/src/desktopbackend.cpp:901
+msgid "Black"
+msgstr "Чорний"
+
+#: desktop/src/desktopbackend.cpp:901
+msgid "Herbal"
+msgstr "Трав'яний"
+
+#: desktop/src/desktopbackend.cpp:901
+msgid "White"
+msgstr "Білий"
+
+#: desktop/src/menuitems.cpp:23
+msgid "Application categories"
+msgstr "Категорії програм"
+
+#: desktop/src/menuitems.cpp:84
+msgid "Graphics"
+msgstr "Графіка"
+
+#: desktop/src/menuitems.cpp:85
+msgid "Games"
+msgstr "Ігри"
+
+#: desktop/src/menuitems.cpp:86
+msgid "Internet"
+msgstr "Інтернет"
+
+#: desktop/src/menuitems.cpp:87
+msgid "Office"
+msgstr "Офіс"
+
+#: desktop/src/menuitems.cpp:88
+msgid "Multimedia"
+msgstr "Мультимедіа"
+
+#: desktop/src/menuitems.cpp:89
+msgid "Science"
+msgstr "Наука"
+
+#: desktop/src/menuitems.cpp:90
+msgid "Education"
+msgstr "Освіта"
+
+#: desktop/src/menuitems.cpp:91
+msgid "Preferences"
+msgstr "Параметри"
+
+#: desktop/src/menuitems.cpp:92
+msgid "Accessories"
+msgstr "Стандартні"
+
+#: desktop/src/menuitems.cpp:93
+msgid "Development"
+msgstr "Розробка"
+
+#: desktop/src/menuitems.cpp:134
+msgid "Other"
+msgstr "Інше"
+
+#: desktop/src/polkitagent.cpp:56
+#, qt-format
+msgid "no logind session for this process (%1)"
+msgstr "немає сеансу logind для цього процесу (%1)"
+
+#: desktop/src/polkitagent.cpp:64
+msgid "unknown error"
+msgstr "невідома помилка"
+
+#: desktop/src/polkitagent.cpp:242
+#: desktop/src/polkitagent.cpp:244
+#: desktop/src/polkithelpers.cpp:55
+msgid "Wrong password"
+msgstr "Неправильний пароль"
+
+#: desktop/src/polkitagent.cpp:243
+#: crates/wm-lock/src/view.rs:236
+#, qt-format
+msgid "Wrong password (%1×)"
+msgstr "Неправильний пароль (%1×)"
+
+#: desktop/src/polkitagent.cpp:254
+msgid "Could not verify (polkit-agent-helper-1). Confirm to try again, or cancel."
+msgstr "Перевірка неможлива (polkit-agent-helper-1). Підтвердьте, щоб спробувати знову, або скасуйте."
+
+#: desktop/src/polkithelpers.cpp:57
+#, qt-format
+msgid "The account is temporarily locked after too many failed attempts: %1"
+msgstr "Обліковий запис тимчасово заблоковано після надто багатьох невдалих спроб: %1"
+
+#: desktop/src/widgets.cpp:224
+msgid "Pomodoro: break"
+msgstr "Помодоро: перерва"
+
+#: desktop/src/widgets.cpp:225
+#, qt-format
+msgid "Work session %1 done. %2: %3 min."
+msgstr "Робочу сесію %1 завершено. %2: %3 хв."
+
+#: desktop/src/widgets.cpp:236
+msgid "Pomodoro: back to work"
+msgstr "Помодоро: час до роботи"
+
+#: desktop/src/widgets.cpp:237
+#, qt-format
+msgid "The break is over. Click “Start” for work session %1 (%2 min)."
+msgstr "Перерва скінчилася. Натисніть «Старт» для робочої сесії %1 (%2 хв)."
+
+#: desktop/src/widgets.cpp:475
+msgid "same time"
+msgstr "той самий час"
+
+#: desktop/src/widgets.cpp:533
+#, qt-format
+msgid "%1 is ready"
+msgstr "Готово: %1"
+
+#: desktop/src/widgets.cpp:533
+msgid "Take out the tea bag (or strainer) — enjoy!"
+msgstr "Вийміть пакетик (або ситечко) — смачного!"
+
+#: desktop/src/widgets.cpp:548
+msgid "The early bird catches the worm. — proverb"
+msgstr "Хто рано встає, тому Бог дає. — прислів'я"
+
+#: desktop/src/widgets.cpp:549
+msgid "No pain, no gain. — proverb"
+msgstr "Без труда нема плода. — прислів'я"
+
+#: desktop/src/widgets.cpp:550
+msgid "Still waters run deep. — proverb"
+msgstr "У тихому болоті чорти водяться. — прислів'я"
+
+#: desktop/src/widgets.cpp:551
+msgid "Little by little, a little becomes a lot. — proverb"
+msgstr "Зернятко до зернятка — та й буде мірка. — прислів'я"
+
+#: desktop/src/widgets.cpp:552
+msgid "Never put off till tomorrow what you can do today. — proverb"
+msgstr "Не відкладай на завтра те, що можна зробити сьогодні. — прислів'я"
+
+#: desktop/src/widgets.cpp:553
+msgid "A word to the wise is enough. — proverb"
+msgstr "Розумному досить одного слова. — прислів'я"
+
+#: desktop/src/widgets.cpp:554
+msgid "The higher you fly, the harder you fall. — proverb"
+msgstr "Високо літаєш — низько сідаєш. — прислів'я"
+
+#: desktop/src/widgets.cpp:555
+msgid "Patience is a virtue. — proverb"
+msgstr "Терпи, козаче, отаманом будеш. — прислів'я"
+
+#: desktop/src/widgets.cpp:556
+msgid "A good name travels far, a bad one farther. — proverb"
+msgstr "Добра слава лежить, а погана біжить. — прислів'я"
+
+#: desktop/src/widgets.cpp:557
+msgid "He who laughs last laughs best. — proverb"
+msgstr "Добре сміється той, хто сміється останнім. — прислів'я"
+
+#: desktop/src/widgets.cpp:558
+msgid "All in good time. — proverb"
+msgstr "Усьому свій час. — прислів'я"
+
+#: desktop/src/widgets.cpp:559
+msgid "Work is the best remedy. — proverb"
+msgstr "Праця — найкращі ліки. — прислів'я"
+
+#: desktop/src/widgets.cpp:560
+msgid "He who digs a pit for others falls into it himself. — proverb"
+msgstr "Не копай іншому яму, бо сам у неї впадеш. — прислів'я"
+
+#: desktop/src/widgets.cpp:561
+msgid "Where there's a will, there's a way. — proverb"
+msgstr "Де бажання, там і вміння. — прислів'я"
+
+#: desktop/src/widgets.cpp:562
+msgid "Measure twice, cut once. — proverb"
+msgstr "Сім разів відміряй, а раз відріж. — прислів'я"
+
+#: desktop/src/widgets.cpp:563
+msgid "A bird in the hand is worth two in the bush. — proverb"
+msgstr "Краще синиця в жмені, ніж журавель у небі. — прислів'я"
+
+#: desktop/src/widgets.cpp:564
+msgid "What you can do today, don't leave for tomorrow. — proverb"
+msgstr "Що можеш зробити сьогодні, не залишай на завтра. — прислів'я"
+
+#: desktop/src/widgets.cpp:565
+msgid "Better to ask the way than to go astray. — proverb"
+msgstr "Язик до Києва доведе. — прислів'я"
+
+#: desktop/src/widgets.cpp:566
+msgid "The apple doesn't fall far from the tree. — proverb"
+msgstr "Яблуко від яблуні недалеко падає. — прислів'я"
+
+#: desktop/src/widgets.cpp:567
+msgid "Every beginning is hard. — proverb"
+msgstr "Початок — найважча справа. — прислів'я"
+
+#: desktop/src/widgets.cpp:568
+msgid "It is no shame not to know; the shame is not to learn. — proverb"
+msgstr "Не соромно не знати, соромно не вчитися. — прислів'я"
+
+#: desktop/src/widgets.cpp:569
+msgid "A kind word opens even iron doors. — proverb"
+msgstr "Добре слово й залізні ворота відчиняє. — прислів'я"
+
+#: desktop/src/widgets.cpp:570
+msgid "All that glitters is not gold. — proverb"
+msgstr "Не все те золото, що блищить. — прислів'я"
+
+#: desktop/src/widgets.cpp:571
+msgid "Drop by drop, the sea is filled. — proverb"
+msgstr "Крапля по краплі — і камінь довбає. — прислів'я"
+
+#: desktop/src/widgets.cpp:572
+msgid "A friend in need is a friend indeed. — proverb"
+msgstr "Друзі пізнаються в біді. — прислів'я"
+
+#: desktop/src/widgets.cpp:573
+msgid "It does not matter how slowly you go as long as you do not stop. — Confucius"
+msgstr "Неважливо, як повільно ти йдеш, головне — не зупинятися. — Конфуцій"
+
+#: desktop/src/widgets.cpp:574
+msgid "A journey of a thousand miles begins with a single step. — Lao Tzu"
+msgstr "Подорож у тисячу лі починається з першого кроку. — Лао-цзи"
+
+#: desktop/src/widgets.cpp:575
+msgid "Knowing others is wisdom; knowing yourself is enlightenment. — Lao Tzu"
+msgstr "Хто знає інших — розумний; хто знає себе — просвітлений. — Лао-цзи"
+
+#: desktop/src/widgets.cpp:576
+msgid "Nature does not hurry, yet everything is accomplished. — Lao Tzu"
+msgstr "Природа не поспішає, і все ж усе здійснюється. — Лао-цзи"
+
+#: desktop/src/widgets.cpp:577
+msgid "Learning without thought is labor lost; thought without learning is perilous. — Confucius"
+msgstr "Вчитися й не думати — марно гаяти час; думати й не вчитися — небезпечно. — Конфуцій"
+
+#: desktop/src/widgets.cpp:578
+msgid "Choose a job you love, and you will never have to work a day in your life. — Confucius"
+msgstr "Обери роботу до душі, і тобі не доведеться працювати жодного дня в житті. — Конфуцій"
+
+#: desktop/src/widgets.cpp:579
+msgid "It is not that we have a short time to live, but that we waste a lot of it. — Seneca"
+msgstr "Не те щоб у нас було мало часу — просто ми багато його марнуємо. — Сенека"
+
+#: desktop/src/widgets.cpp:580
+msgid "While we are postponing, life speeds by. — Seneca"
+msgstr "Поки ми відкладаємо, життя минає. — Сенека"
+
+#: desktop/src/widgets.cpp:581
+msgid "Luck is what happens when preparation meets opportunity. — Seneca"
+msgstr "Удача — це коли підготовка зустрічається з можливістю. — Сенека"
+
+#: desktop/src/widgets.cpp:582
+msgid "We suffer more often in imagination than in reality. — Seneca"
+msgstr "Ми частіше страждаємо в уяві, ніж насправді. — Сенека"
+
+#: desktop/src/widgets.cpp:583
+msgid "You have power over your mind, not outside events. Realize this, and you will find strength. — Marcus Aurelius"
+msgstr "Ти маєш владу над своїм розумом, а не над зовнішніми подіями. Усвідом це — і знайдеш силу. — Марк Аврелій"
+
+#: desktop/src/widgets.cpp:584
+msgid "Waste no more time arguing what a good man should be. Be one. — Marcus Aurelius"
+msgstr "Досить сперечатися про те, яким має бути добра людина. Будь нею. — Марк Аврелій"
+
+#: desktop/src/widgets.cpp:585
+msgid "What stands in the way becomes the way. — Marcus Aurelius"
+msgstr "Те, що стоїть на шляху, стає шляхом. — Марк Аврелій"
+
+#: desktop/src/widgets.cpp:586
+msgid "The quality of your thoughts determines the quality of your life. — Marcus Aurelius"
+msgstr "Якість твоїх думок визначає якість твого життя. — Марк Аврелій"
+
+#: desktop/src/widgets.cpp:587
+msgid "It's not what happens to you, but how you react to it that matters. — Epictetus"
+msgstr "Важливо не те, що з тобою стається, а те, як ти на це реагуєш. — Епіктет"
+
+#: desktop/src/widgets.cpp:588
+msgid "First say to yourself what you would be, and then do what you have to do. — Epictetus"
+msgstr "Спершу скажи собі, ким хочеш бути, а потім роби те, що мусиш. — Епіктет"
+
+#: desktop/src/widgets.cpp:589
+msgid "We are what we repeatedly do. — Aristotle"
+msgstr "Ми — це те, що ми робимо постійно. — Аристотель"
+
+#: desktop/src/widgets.cpp:590
+msgid "Well begun is half done. — Aristotle"
+msgstr "Добрий початок — половина справи. — Аристотель"
+
+#: desktop/src/widgets.cpp:591
+msgid "The only constant in life is change. — Heraclitus"
+msgstr "Єдине постійне в житті — зміни. — Геракліт"
+
+#: desktop/src/widgets.cpp:592
+msgid "No man ever steps in the same river twice. — Heraclitus"
+msgstr "Не можна двічі увійти в ту саму річку. — Геракліт"
+
+#: desktop/src/widgets.cpp:593
+msgid "I know that I know nothing. — Socrates"
+msgstr "Я знаю, що нічого не знаю. — Сократ"
+
+#: desktop/src/widgets.cpp:594
+msgid "The unexamined life is not worth living. — Socrates"
+msgstr "Життя без роздумів не варте того, щоб його жити. — Сократ"
+
+#: desktop/src/widgets.cpp:595
+msgid "The beginning is the most important part of the work. — Plato"
+msgstr "Початок — найважливіша частина роботи. — Платон"
+
+#: desktop/src/widgets.cpp:596
+msgid "He is rich who is content with little. — Epicurus"
+msgstr "Багатий той, хто задоволений малим. — Епікур"
+
+#: desktop/src/widgets.cpp:597
+msgid "Time is the wisest counselor of all. — Pericles"
+msgstr "Час — наймудріший з порадників. — Перікл"
+
+#: desktop/src/widgets.cpp:598
+msgid "Dripping water hollows out stone. — Ovid"
+msgstr "Крапля камінь точить. — Овідій"
+
+#: desktop/src/widgets.cpp:599
+msgid "Fortune favors the bold. — Virgil"
+msgstr "Доля сприяє сміливим. — Вергілій"
+
+#: desktop/src/widgets.cpp:600
+msgid "Seize the day. — Horace"
+msgstr "Лови мить. — Горацій"
+
+#: desktop/src/widgets.cpp:601
+msgid "Where there's a will there's a way; where there's none, there's an excuse. — proverb"
+msgstr "Хто хоче — шукає можливість, хто не хоче — шукає причину. — прислів'я"
+
+#: desktop/src/widgets.cpp:602
+msgid "A wise man doesn't say all he knows, but knows all he says. — proverb"
+msgstr "Мудрий не каже всього, що знає, але знає все, що каже. — прислів'я"
+
+#: desktop/src/widgets.cpp:603
+msgid "Good things come to those who wait. — proverb"
+msgstr "Хто вміє чекати, той дочекається. — прислів'я"
+
+#: common/i18n.h:99
+msgid "English"
+msgstr "Англійська"
+
+#: common/i18n.h:99
+msgid "German"
+msgstr "Німецька"
+
+#: common/i18n.h:100
+msgid "Spanish"
+msgstr "Іспанська"
+
+#: common/i18n.h:100
+msgid "French"
+msgstr "Французька"
+
+#: common/i18n.h:101
+msgid "Polish"
+msgstr "Польська"
+
+#: common/i18n.h:101
+msgid "Portuguese (Brazil)"
+msgstr "Португальська (Бразилія)"
+
+#: common/i18n.h:102
+msgid "Russian"
+msgstr "Російська"
+
+#: common/i18n.h:102
+msgid "Serbian (Latin script)"
+msgstr "Сербська (латиниця)"
+
+#: common/i18n.h:103
+msgid "Serbian (Cyrillic script)"
+msgstr "Сербська (кирилиця)"
+
+#: common/i18n.h:103
+msgid "Ukrainian"
+msgstr "Українська"
+
+#: common/menu_defaults.h:12
+msgid "Files"
+msgstr "Файли"
+
+#: common/menu_defaults.h:12
+#: crates/wm-core/src/runner/model.rs:197
+msgid "Settings"
+msgstr "Налаштування"
+
+#: common/menu_defaults.h:12
+#: crates/wm-core/src/runner/model.rs:199
+msgid "Reload settings"
+msgstr "Перечитати налаштування"
+
+#: common/shifts.h:35
+msgid "Day"
+msgstr "Денна"
+
+#: common/shifts.h:36
+msgid "Night"
+msgstr "Нічна"
+
+#: common/shifts.h:37
+msgid "Morning"
+msgstr "Ранкова"
+
+#: common/shifts.h:38
+msgid "Afternoon"
+msgstr "Вечірня"
+
+#: common/shifts.h:39
+msgid "24 hours"
+msgstr "Доба"
+
+#: common/shifts.h:40
+msgid "After night"
+msgstr "Відсипний"
+
+#: common/shifts.h:41
+msgid "Day off"
+msgstr "Вихідний"
+
+#: common/shifts.h:42
+msgid "Vacation"
+msgstr "Відпустка"
+
+#: common/shifts.h:43
+msgid "Sick leave"
+msgstr "Лікарняний"
+
+#: common/shifts.h:218
+msgid "12-24-12-48 (day, night, after night, day off)"
+msgstr "12-24-12-48 (день, ніч, відсипний, вихідний)"
+
+#: common/shifts.h:219
+msgid "12 h day, 24 h off, 12 h night, 48 h off — a 4-day cycle."
+msgstr "12 год день, 24 год відпочинок, 12 год ніч, 48 год відпочинок — цикл із 4 днів."
+
+#: common/shifts.h:220
+msgid "12-24-12-72 (day, night, after night, 2 days off)"
+msgstr "12-24-12-72 (день, ніч, відсипний, 2 вихідні)"
+
+#: common/shifts.h:221
+msgid "Like 12-24-12-48 with one more day off — a 5-day cycle."
+msgstr "Як 12-24-12-48, але з ще одним вихідним — цикл із 5 днів."
+
+#: common/shifts.h:222
+msgid "2 days, 2 nights, 4 off"
+msgstr "2 дні, 2 ночі, 4 вихідні"
+
+#: common/shifts.h:223
+msgid "An 8-day cycle; the first day after the second night is “after night”."
+msgstr "Цикл із 8 днів; перший день після другої ночі — «відсипний»."
+
+#: common/shifts.h:224
+msgid "4 days on, 4 off"
+msgstr "4 дні роботи, 4 вихідні"
+
+#: common/shifts.h:224
+msgid "An 8-day cycle."
+msgstr "Цикл із 8 днів."
+
+#: common/shifts.h:225
+msgid "24 hours on, 48 off"
+msgstr "Доба через дві"
+
+#: common/shifts.h:225
+msgid "A 24-hour duty (e.g. 08–08), then two days off."
+msgstr "Чергування на добу (наприклад, 08–08), потім два вихідні."
+
+#: common/shifts.h:226
+msgid "24 hours on, 72 off"
+msgstr "Доба через три"
+
+#: common/shifts.h:226
+msgid "A 24-hour duty, then three days off."
+msgstr "Чергування на добу, потім три вихідні."
+
+#: common/shifts.h:227
+msgid "Three shifts, rotating weekly"
+msgstr "Три зміни, чергування щотижня"
+
+#: common/shifts.h:228
+msgid "A week of mornings, a week of afternoons, a week of nights (Mon–Fri) — a 3-week cycle."
+msgstr "Тиждень ранкових, тиждень вечірніх, тиждень нічних (пн–пт) — цикл із 3 тижнів."
+
+#: common/shifts.h:229
+msgid "Two shifts, rotating weekly"
+msgstr "Дві зміни, чергування щотижня"
+
+#: common/shifts.h:230
+msgid "A week of mornings, a week of afternoons (Mon–Fri)."
+msgstr "Тиждень ранкових, тиждень вечірніх (пн–пт)."
+
+#: common/shifts.h:231
+msgid "Weekdays (Mon–Fri)"
+msgstr "Будні (пн–пт)"
+
+#: common/shifts.h:231
+msgid "Monday to Friday, weekends off."
+msgstr "З понеділка по п'ятницю, вихідні вільні."
+
+#: common/shifts.h:35
+msgctxt "shift"
+msgid "D"
+msgstr "Д"
+
+#: common/shifts.h:36
+msgctxt "shift"
+msgid "N"
+msgstr "Н"
+
+#: common/shifts.h:37
+msgctxt "shift"
+msgid "M"
+msgstr "Р"
+
+#: common/shifts.h:38
+msgctxt "shift"
+msgid "A"
+msgstr "В"
+
+#: common/shifts.h:40
+msgctxt "shift"
+msgid "R"
+msgstr "ВС"
+
+#: common/shifts.h:41
+msgctxt "shift"
+msgid "O"
+msgstr "ВХ"
+
+#: common/shifts.h:42
+msgctxt "shift"
+msgid "V"
+msgstr "ВП"
+
+#: common/shifts.h:43
+msgctxt "shift"
+msgid "SL"
+msgstr "Л"
+
+#: common/world_cities.h:14
+msgid "Belgrade"
+msgstr "Белград"
+
+#: common/world_cities.h:14
+msgid "London"
+msgstr "Лондон"
+
+#: common/world_cities.h:14
+msgid "Dublin"
+msgstr "Дублін"
+
+#: common/world_cities.h:15
+msgid "Lisbon"
+msgstr "Лісабон"
+
+#: common/world_cities.h:15
+msgid "Paris"
+msgstr "Париж"
+
+#: common/world_cities.h:15
+msgid "Berlin"
+msgstr "Берлін"
+
+#: common/world_cities.h:16
+msgid "Vienna"
+msgstr "Відень"
+
+#: common/world_cities.h:16
+msgid "Zurich"
+msgstr "Цюрих"
+
+#: common/world_cities.h:16
+msgid "Rome"
+msgstr "Рим"
+
+#: common/world_cities.h:16
+msgid "Madrid"
+msgstr "Мадрид"
+
+#: common/world_cities.h:17
+msgid "Amsterdam"
+msgstr "Амстердам"
+
+#: common/world_cities.h:17
+msgid "Stockholm"
+msgstr "Стокгольм"
+
+#: common/world_cities.h:17
+msgid "Oslo"
+msgstr "Осло"
+
+#: common/world_cities.h:18
+msgid "Warsaw"
+msgstr "Варшава"
+
+#: common/world_cities.h:18
+msgid "Prague"
+msgstr "Прага"
+
+#: common/world_cities.h:18
+msgid "Budapest"
+msgstr "Будапешт"
+
+#: common/world_cities.h:19
+msgid "Zagreb"
+msgstr "Загреб"
+
+#: common/world_cities.h:19
+msgid "Ljubljana"
+msgstr "Любляна"
+
+#: common/world_cities.h:19
+msgid "Sarajevo"
+msgstr "Сараєво"
+
+#: common/world_cities.h:20
+msgid "Podgorica"
+msgstr "Подгориця"
+
+#: common/world_cities.h:20
+msgid "Skopje"
+msgstr "Скоп'є"
+
+#: common/world_cities.h:20
+msgid "Sofia"
+msgstr "Софія"
+
+#: common/world_cities.h:21
+msgid "Bucharest"
+msgstr "Бухарест"
+
+#: common/world_cities.h:21
+msgid "Athens"
+msgstr "Афіни"
+
+#: common/world_cities.h:21
+msgid "Istanbul"
+msgstr "Стамбул"
+
+#: common/world_cities.h:22
+msgid "Kyiv"
+msgstr "Київ"
+
+#: common/world_cities.h:22
+msgid "Moscow"
+msgstr "Москва"
+
+#: common/world_cities.h:22
+msgid "Dubai"
+msgstr "Дубай"
+
+#: common/world_cities.h:22
+msgid "Delhi"
+msgstr "Делі"
+
+#: common/world_cities.h:23
+msgid "Bangkok"
+msgstr "Бангкок"
+
+#: common/world_cities.h:23
+msgid "Singapore"
+msgstr "Сингапур"
+
+#: common/world_cities.h:23
+msgid "Beijing"
+msgstr "Пекін"
+
+#: common/world_cities.h:24
+msgid "Hong Kong"
+msgstr "Гонконг"
+
+#: common/world_cities.h:24
+msgid "Tokyo"
+msgstr "Токіо"
+
+#: common/world_cities.h:24
+msgid "Seoul"
+msgstr "Сеул"
+
+#: common/world_cities.h:25
+msgid "Sydney"
+msgstr "Сідней"
+
+#: common/world_cities.h:25
+msgid "Perth"
+msgstr "Перт"
+
+#: common/world_cities.h:25
+msgid "Auckland"
+msgstr "Окленд"
+
+#: common/world_cities.h:26
+msgid "Cairo"
+msgstr "Каїр"
+
+#: common/world_cities.h:26
+msgid "Johannesburg"
+msgstr "Йоганнесбург"
+
+#: common/world_cities.h:26
+msgid "New York"
+msgstr "Нью-Йорк"
+
+#: common/world_cities.h:27
+msgid "Toronto"
+msgstr "Торонто"
+
+#: common/world_cities.h:27
+msgid "Chicago"
+msgstr "Чикаго"
+
+#: common/world_cities.h:27
+msgid "Denver"
+msgstr "Денвер"
+
+#: common/world_cities.h:28
+msgid "Los Angeles"
+msgstr "Лос-Анджелес"
+
+#: common/world_cities.h:28
+msgid "Vancouver"
+msgstr "Ванкувер"
+
+#: common/world_cities.h:28
+msgid "Mexico City"
+msgstr "Мехіко"
+
+#: common/world_cities.h:29
+msgid "Sao Paulo"
+msgstr "Сан-Паулу"
+
+#: common/world_cities.h:29
+msgid "Buenos Aires"
+msgstr "Буенос-Айрес"
+
+#: crates/wm-capture/src/main.rs:194
+#: crates/wm-core/src/shot.rs:306
+#: crates/wm-core/src/runner/model.rs:198
+msgid "Screenshot"
+msgstr "Знімок екрана"
+
+#: crates/wm-capture/src/main.rs:195
+msgid "Screen recording in progress"
+msgstr "Триває запис екрана"
+
+#: crates/wm-capture/src/main.rs:196
+msgid "Stop (Enter)"
+msgstr "Зупинити (Enter)"
+
+#: crates/wm-capture/src/main.rs:197
+msgid "What to capture"
+msgstr "Що знімати"
+
+#: crates/wm-capture/src/main.rs:198
+msgid "Whole screen"
+msgstr "Весь екран"
+
+#: crates/wm-capture/src/main.rs:199
+msgid "all monitors"
+msgstr "усі монітори"
+
+#: crates/wm-capture/src/main.rs:200
+msgid "Active window"
+msgstr "Активне вікно"
+
+#: crates/wm-capture/src/main.rs:201
+#: crates/wm-core/src/shot.rs:220
+msgid "no active window"
+msgstr "немає активного вікна"
+
+#: crates/wm-capture/src/main.rs:202
+msgid "Area"
+msgstr "Область"
+
+#: crates/wm-capture/src/main.rs:203
+msgid "select with the mouse"
+msgstr "вибір мишею"
+
+#: crates/wm-capture/src/main.rs:205
+msgid "Picture  (S)"
+msgstr "Знімок  (S)"
+
+#: crates/wm-capture/src/main.rs:206
+msgid "Video  (V)"
+msgstr "Відео  (V)"
+
+#: crates/wm-capture/src/main.rs:207
+msgid "Video — ffmpeg missing"
+msgstr "Відео — немає ffmpeg"
+
+#: crates/wm-capture/src/main.rs:208
+msgid "Delay"
+msgstr "Затримка"
+
+#: crates/wm-capture/src/main.rs:209
+msgid "now"
+msgstr "одразу"
+
+#: crates/wm-capture/src/main.rs:210
+msgid "1 2 3 mode · S/V · ↑↓ delay · Esc"
+msgstr "1 2 3 режим · S/V · ↑↓ затримка · Esc"
+
+#: crates/wm-capture/src/main.rs:212
+msgid "Stop video"
+msgstr "Зупинити відео"
+
+#: crates/wm-capture/src/main.rs:213
+msgid "Record video"
+msgstr "Записати відео"
+
+#: crates/wm-capture/src/main.rs:214
+msgid "Capture"
+msgstr "Зняти"
+
+#: crates/wm-capture/src/main.rs:221
+msgid "untitled"
+msgstr "без назви"
+
+#: crates/wm-core/src/osd.rs:247
+msgid "Muted"
+msgstr "Без звуку"
+
+#: crates/wm-core/src/shot.rs:113
+#, qt-format
+msgid "no X server: %1"
+msgstr "немає X-сервера: %1"
+
+#: crates/wm-core/src/shot.rs:221
+msgid "area selection was cancelled"
+msgstr "вибір області скасовано"
+
+#: crates/wm-core/src/shot.rs:231
+#, qt-format
+msgid "unsupported image format (%1 bytes per pixel)"
+msgstr "непідтримуваний формат зображення (%1 байт на піксель)"
+
+#: crates/wm-core/src/shot.rs:319
+msgid "Screenshot saved"
+msgstr "Знімок екрана збережено"
+
+#: crates/wm-core/src/shot.rs:322
+msgid "Screenshot failed"
+msgstr "Не вдалося зробити знімок екрана"
+
+#: crates/wm-core/src/shot.rs:356
+msgid "Screen recording stopped"
+msgstr "Запис екрана зупинено"
+
+#: crates/wm-core/src/shot.rs:356
+msgid "The file was saved"
+msgstr "Файл збережено"
+
+#: crates/wm-core/src/shot.rs:370
+#: crates/wm-core/src/shot.rs:371
+msgid "Screen recording"
+msgstr "Запис екрана"
+
+#: crates/wm-core/src/shot.rs:370
+msgid "the area is too small"
+msgstr "область замала"
+
+#: crates/wm-core/src/shot.rs:387
+msgid "Screen recording started"
+msgstr "Запис екрана розпочато"
+
+#: crates/wm-core/src/shot.rs:387
+#, qt-format
+msgid "%1 (the same shortcut stops it)"
+msgstr "%1 (те саме скорочення зупинить його)"
+
+#: crates/wm-core/src/shot.rs:392
+msgid "Screen recording failed"
+msgstr "Не вдалося записати екран"
+
+#: crates/wm-core/src/shot.rs:392
+#, qt-format
+msgid "needs ffmpeg (%1)"
+msgstr "потрібен ffmpeg (%1)"
+
+#: crates/wm-core/src/switcher.rs:308
+msgid "Alt+` windows of the application · Q close · Esc cancel"
+msgstr "Alt+` вікна програми · Q закрити · Esc скасувати"
+
+#: crates/wm-core/src/switcher.rs:308
+msgid "Q close · ←→ select · Esc cancel"
+msgstr "Q закрити · ←→ вибір · Esc скасувати"
+
+#: crates/wm-core/src/weather.rs:72
+#, qt-format
+msgid "Feels like %1 · humidity %2% · wind %3"
+msgstr "Відчувається як %1 · вологість %2% · вітер %3"
+
+#: crates/wm-core/src/weather.rs:83
+msgid "Clear"
+msgstr "Ясно"
+
+#: crates/wm-core/src/weather.rs:84
+msgid "Mostly clear"
+msgstr "Переважно ясно"
+
+#: crates/wm-core/src/weather.rs:85
+msgid "Partly cloudy"
+msgstr "Мінлива хмарність"
+
+#: crates/wm-core/src/weather.rs:86
+msgid "Overcast"
+msgstr "Похмуро"
+
+#: crates/wm-core/src/weather.rs:87
+msgid "Fog"
+msgstr "Туман"
+
+#: crates/wm-core/src/weather.rs:88
+msgid "Drizzle"
+msgstr "Мряка"
+
+#: crates/wm-core/src/weather.rs:89
+msgid "Rain"
+msgstr "Дощ"
+
+#: crates/wm-core/src/weather.rs:90
+msgid "Heavy rain"
+msgstr "Сильний дощ"
+
+#: crates/wm-core/src/weather.rs:91
+msgid "Snow"
+msgstr "Сніг"
+
+#: crates/wm-core/src/weather.rs:92
+msgid "Heavy snow"
+msgstr "Сильний сніг"
+
+#: crates/wm-core/src/weather.rs:93
+msgid "Showers"
+msgstr "Зливи"
+
+#: crates/wm-core/src/weather.rs:94
+msgid "Heavy showers"
+msgstr "Сильні зливи"
+
+#: crates/wm-core/src/weather.rs:95
+msgid "Snow showers"
+msgstr "Снігопади"
+
+#: crates/wm-core/src/weather.rs:96
+msgid "Thunderstorm"
+msgstr "Гроза"
+
+#: crates/wm-core/src/weather.rs:97
+msgid "Thunderstorm with hail"
+msgstr "Гроза з градом"
+
+#: crates/wm-core/src/weather.rs:98
+msgid "Unknown"
+msgstr "Невідомо"
+
+#: crates/wm-core/src/weather.rs:595
+msgid "No location: enter a city in Settings → Weather (or in the WavePanel weather applet)."
+msgstr "Немає розташування: введіть місто в Налаштування → Погода (або в аплеті погоди WavePanel)."
+
+#: crates/wm-core/src/weather.rs:602
+msgid "City not found (or no internet)."
+msgstr "Місто не знайдено (або немає інтернету)."
+
+#: crates/wm-core/src/weather.rs:607
+msgid "Download failed (needs curl and internet)."
+msgstr "Не вдалося завантажити (потрібні curl та інтернет)."
+
+#: crates/wm-core/src/runner/calc.rs:42
+#, qt-format
+msgid "invalid number “%1”"
+msgstr "неправильне число «%1»"
+
+#: crates/wm-core/src/runner/calc.rs:60
+#, qt-format
+msgid "unknown character “%1”"
+msgstr "невідомий символ «%1»"
+
+#: crates/wm-core/src/runner/calc.rs:91
+msgid "division by zero"
+msgstr "ділення на нуль"
+
+#: crates/wm-core/src/runner/calc.rs:140
+msgid "missing “)”"
+msgstr "бракує «)»"
+
+#: crates/wm-core/src/runner/calc.rs:159
+#, qt-format
+msgid "unknown function “%1”"
+msgstr "невідома функція «%1»"
+
+#: crates/wm-core/src/runner/calc.rs:167
+msgid "unexpected “;”"
+msgstr "неочікувана «;»"
+
+#: crates/wm-core/src/runner/calc.rs:168
+msgid "extra “)”"
+msgstr "зайва «)»"
+
+#: crates/wm-core/src/runner/calc.rs:169
+#, qt-format
+msgid "unexpected “%1”"
+msgstr "неочікуване «%1»"
+
+#: crates/wm-core/src/runner/calc.rs:170
+msgid "incomplete expression"
+msgstr "неповний вираз"
+
+#: crates/wm-core/src/runner/calc.rs:178
+msgid "empty expression"
+msgstr "порожній вираз"
+
+#: crates/wm-core/src/runner/calc.rs:181
+msgid "unexpected text at the end"
+msgstr "зайвий текст у кінці"
+
+#: crates/wm-core/src/runner/calc.rs:182
+msgid "the result is not a number"
+msgstr "результат — не число"
+
+#: crates/wm-core/src/runner/mod.rs:143
+msgid "No weather data yet"
+msgstr "Даних про погоду поки немає"
+
+#: crates/wm-core/src/runner/mod.rs:144
+msgid "Needs internet (curl) and a city: Settings → Weather, or the weather applet in WavePanel"
+msgstr "Потрібні інтернет (curl) і місто: Налаштування → Погода або аплет погоди у WavePanel"
+
+#: crates/wm-core/src/runner/mod.rs:152
+#, qt-format
+msgid "Looking up the weather for “%1”…"
+msgstr "Шукаю погоду для «%1»…"
+
+#: crates/wm-core/src/runner/mod.rs:153
+#, qt-format
+msgid "No weather for “%1”"
+msgstr "Немає погоди для «%1»"
+
+#: crates/wm-core/src/runner/mod.rs:154
+msgid "City not found, or no internet"
+msgstr "Місто не знайдено або немає інтернету"
+
+#: crates/wm-core/src/runner/mod.rs:155
+#, qt-format
+msgid "Weather for “%1”"
+msgstr "Погода для «%1»"
+
+#: crates/wm-core/src/runner/mod.rs:156
+msgid "Enter: look up the temperature and forecast"
+msgstr "Enter: дізнатися температуру і прогноз"
+
+#: crates/wm-core/src/runner/mod.rs:478
+msgid "Search applications, windows, files…"
+msgstr "Пошук програм, вікон, файлів…"
+
+#: crates/wm-core/src/runner/mod.rs:496
+msgid "Type the name of an application, window or action (e.g. “log out”)."
+msgstr "Введіть назву програми, вікна або дії (наприклад, «вийти»)."
+
+#: crates/wm-core/src/runner/mod.rs:501
+msgid "=  calculator:  = 15*1.2   (3+4)^2   20% of 150"
+msgstr "=  калькулятор:  = 15*1,2   (3+4)^2   20% від 150"
+
+#: crates/wm-core/src/runner/mod.rs:502
+msgid ">  command in a terminal:  > htop"
+msgstr ">  команда в терміналі:  > htop"
+
+#: crates/wm-core/src/runner/mod.rs:503
+msgid "~/  or  /  files and folders (Tab completes)"
+msgstr "~/  або  /  файли й теки (Tab доповнює)"
+
+#: crates/wm-core/src/runner/mod.rs:567
+msgid "Enter launch · → application actions · ↑↓ select · Esc close"
+msgstr "Enter запустити · → дії програми · ↑↓ вибір · Esc закрити"
+
+#: crates/wm-core/src/runner/mod.rs:568
+msgid "Enter copies the result · Esc close"
+msgstr "Enter копіює результат · Esc закрити"
+
+#: crates/wm-core/src/runner/mod.rs:569
+msgid "Enter copies · “weather City” for another city · Esc close"
+msgstr "Enter копіює · «погода Місто» для іншого міста · Esc закрити"
+
+#: crates/wm-core/src/runner/mod.rs:570
+msgid "Enter look up the weather · Esc close"
+msgstr "Enter дізнатися погоду · Esc закрити"
+
+#: crates/wm-core/src/runner/mod.rs:571
+msgid "Enter in a terminal · Shift+Enter without a terminal · Esc close"
+msgstr "Enter у терміналі · Shift+Enter без термінала · Esc закрити"
+
+#: crates/wm-core/src/runner/mod.rs:572
+msgid "Enter open · Tab complete · ↑↓ select · Esc close"
+msgstr "Enter відкрити · Tab доповнити · ↑↓ вибір · Esc закрити"
+
+#: crates/wm-core/src/runner/mod.rs:573
+msgid "Enter switch to the window · ↑↓ select · Esc close"
+msgstr "Enter перейти до вікна · ↑↓ вибір · Esc закрити"
+
+#: crates/wm-core/src/runner/mod.rs:574
+msgid "Enter launch · ← back · Esc back"
+msgstr "Enter запустити · ← назад · Esc назад"
+
+#: crates/wm-core/src/runner/mod.rs:575
+msgid "Enter launch · ↑↓ select · = calculator · > command · ~/ files · Esc close"
+msgstr "Enter запустити · ↑↓ вибір · = калькулятор · > команда · ~/ файли · Esc закрити"
+
+#: crates/wm-core/src/runner/model.rs:197
+msgid "Themes, shortcuts, mouse, keyboard…"
+msgstr "Теми, гарячі клавіші, миша, клавіатура…"
+
+#: crates/wm-core/src/runner/model.rs:198
+msgid "Whole screen, window or area"
+msgstr "Весь екран, вікно або область"
+
+#: crates/wm-core/src/runner/model.rs:199
+msgid "Reload the theme and settings"
+msgstr "Перезавантажити тему й налаштування"
+
+#: crates/wm-core/src/runner/model.rs:201
+msgid "End the WaveWM session"
+msgstr "Завершити сеанс WaveWM"
+
+#: crates/wm-core/src/runner/model.rs:202
+msgid "Suspend"
+msgstr "Сон"
+
+#: crates/wm-core/src/runner/model.rs:203
+msgid "Restart"
+msgstr "Перезавантажити"
+
+#: crates/wm-core/src/runner/model.rs:204
+msgid "Shut down"
+msgstr "Вимкнути"
+
+#: crates/wm-core/src/runner/model.rs:259
+#: crates/wm-core/src/runner/model.rs:259
+#: crates/wm-core/src/runner/model.rs:272
+msgid "Application"
+msgstr "Програма"
+
+#: crates/wm-core/src/runner/model.rs:269
+#, qt-format
+msgid "Launch %1"
+msgstr "Запустити %1"
+
+#: crates/wm-core/src/runner/model.rs:280
+msgid "Action"
+msgstr "Дія"
+
+#: crates/wm-core/src/runner/model.rs:341
+msgid "Type a command"
+msgstr "Введіть команду"
+
+#: crates/wm-core/src/runner/model.rs:342
+msgid "e.g. > htop  (Enter = in a terminal, Shift+Enter = without a terminal)"
+msgstr "наприклад, > htop  (Enter = у терміналі, Shift+Enter = без термінала)"
+
+#: crates/wm-core/src/runner/model.rs:346
+msgid "Run in a terminal"
+msgstr "Запустити в терміналі"
+
+#: crates/wm-core/src/runner/model.rs:348
+msgid "Run without a terminal"
+msgstr "Запустити без термінала"
+
+#: crates/wm-core/src/runner/model.rs:369
+msgid "Recent command (in a terminal)"
+msgstr "Нещодавня команда (у терміналі)"
+
+#: crates/wm-core/src/runner/model.rs:402
+#, qt-format
+msgid "Open window · %1 · minimized"
+msgstr "Відкрите вікно · %1 · згорнуте"
+
+#: crates/wm-core/src/runner/model.rs:403
+#, qt-format
+msgid "Open window · %1"
+msgstr "Відкрите вікно · %1"
+
+#: crates/wm-core/src/runner/model.rs:405
+msgid "Window"
+msgstr "Вікно"
+
+#: crates/wm-core/src/runner/model.rs:431
+#, qt-format
+msgid "%1   ·   Enter copies the result"
+msgstr "%1   ·   Enter копіює результат"
+
+#: crates/wm-core/src/runner/model.rs:432
+#: crates/wm-core/src/runner/model.rs:436
+msgid "Calculator"
+msgstr "Калькулятор"
+
+#: crates/wm-core/src/runner/model.rs:434
+msgid "Type a calculation"
+msgstr "Введіть вираз"
+
+#: crates/wm-core/src/runner/model.rs:435
+msgid "e.g. = 15*1.2   (3+4)^2   20% of 150   sqrt(2)"
+msgstr "наприклад, = 15*1,2   (3+4)^2   20% від 150   sqrt(2)"
+
+#: crates/wm-core/src/wm/frames.rs:66
+#, qt-format
+msgid "%1 (not responding)"
+msgstr "%1 (не відповідає)"
+
+#: crates/wm-core/src/wm/pointer.rs:241
+msgid "Minimize"
+msgstr "Згорнути"
+
+#: crates/wm-core/src/wm/pointer.rs:251
+#, qt-format
+msgid "Move to: %1"
+msgstr "Перемістити на: %1"
+
+#: crates/wm-lock/src/auth.rs:83
+#, qt-format
+msgid "%1 lacks the required functions"
+msgstr "у %1 немає потрібних функцій"
+
+#: crates/wm-lock/src/auth.rs:94
+msgid "libpam not found (package pam)"
+msgstr "libpam не знайдено (пакет pam)"
+
+#: crates/wm-lock/src/auth.rs:100
+msgid "invalid user name"
+msgstr "неприпустиме ім'я користувача"
+
+#: crates/wm-lock/src/auth.rs:115
+#, qt-format
+msgid "pam_start failed (%1)"
+msgstr "помилка pam_start (%1)"
+
+#: crates/wm-lock/src/view.rs:110
+msgid "Type your password and press Enter  ·  Esc clears"
+msgstr "Введіть пароль і натисніть Enter  ·  Esc очищає"
+
+#: crates/wm-lock/src/view.rs:237
+#, qt-format
+msgid "Verification failed: %1"
+msgstr "Перевірка не вдалася: %1"
+
+#: crates/wm-lock/src/view.rs:241
+msgid "Locked"
+msgstr "Заблоковано"
+
+#: crates/wm-notify/src/main.rs:579
+msgid "This is how a notification looks in your theme. <b>Bold</b>, <i>italic</i> and buttons below."
+msgstr "Так виглядає сповіщення у вашій темі. <b>Жирний</b>, <i>курсив</i> і кнопки нижче."
+
+#: crates/wm-notify/src/render.rs:200
+msgid "Notification"
+msgstr "Сповіщення"

@@ -1,0 +1,8 @@
+[package]
+name    = "wm-i18n"
+version.workspace = true
+license.workspace = true
+edition.workspace = true
+
+# Prevodi (gettext .po iz po/, ugrađeni u binarku) za wavewm, wavewm-lock, wavewm-notify i wavewm-capture.
+[dependencies]

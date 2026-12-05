@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>WaveWM</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7aa2f7"/>
+      <stop offset="0.55" stop-color="#8f8cf2"/>
+      <stop offset="1" stop-color="#bb9af7"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.28"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="win"><rect x="16" y="16" width="224" height="224" rx="52"/></clipPath>
+  </defs>
+  <rect x="16" y="16" width="224" height="224" rx="52" fill="url(#bg)"/>
+  <rect x="16" y="16" width="224" height="224" rx="52" fill="url(#shine)"/>
+  <g clip-path="url(#win)">
+    <!-- naslovna traka prozora -->
+    <circle cx="62" cy="62" r="9" fill="#ffffff" fill-opacity="0.9"/>
+    <circle cx="90" cy="62" r="9" fill="#ffffff" fill-opacity="0.55"/>
+    <circle cx="118" cy="62" r="9" fill="#ffffff" fill-opacity="0.3"/>
+    <!-- talasi -->
+    <path d="M16 150 C 56 118, 92 118, 128 150 S 200 182, 240 150 L 240 240 L 16 240 Z" fill="#ffffff" fill-opacity="0.16"/>
+    <path d="M40 132 C 70 106, 98 106, 128 132 S 186 158, 216 132" fill="none" stroke="#ffffff" stroke-width="16" stroke-linecap="round"/>
+    <path d="M40 176 C 70 150, 98 150, 128 176 S 186 202, 216 176" fill="none" stroke="#ffffff" stroke-opacity="0.6" stroke-width="12" stroke-linecap="round"/>
+  </g>
+</svg>

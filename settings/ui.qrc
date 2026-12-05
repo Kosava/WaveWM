@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/ui">
+        <file alias="Main.qml">qml/Main.qml</file>
+        <file alias="ThemeCard.qml">qml/ThemeCard.qml</file>
+    </qresource>
+</RCC>

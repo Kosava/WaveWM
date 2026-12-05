@@ -1,0 +1,3826 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: WaveWM\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"X-Language-Name: Русский\n"
+
+#: settings/qml/Main.qml:23
+msgid "WaveWM Settings"
+msgstr "Настройки WaveWM"
+
+#: settings/qml/Main.qml:58
+msgid "never"
+msgstr "никогда"
+
+#: settings/qml/Main.qml:58
+#: settings/qml/Main.qml:59
+#: settings/qml/Main.qml:2338
+#, qt-format
+msgid "%1 min"
+msgstr "%1 мин"
+
+#: settings/qml/Main.qml:59
+#, qt-format
+msgid "%1 h"
+msgstr "%1 ч"
+
+#: settings/qml/Main.qml:61
+msgid "Off"
+msgstr "Выкл."
+
+#: settings/qml/Main.qml:61
+msgid "Slight (recommended)"
+msgstr "Слабое (рекомендуется)"
+
+#: settings/qml/Main.qml:62
+msgid "Medium"
+msgstr "Среднее"
+
+#: settings/qml/Main.qml:62
+msgid "Full (sharp, coarse)"
+msgstr "Полное (чётко, грубо)"
+
+#: settings/qml/Main.qml:63
+msgid "Grayscale (OLED, unusual panels)"
+msgstr "Оттенки серого (OLED, необычные экраны)"
+
+#: settings/qml/Main.qml:63
+msgid "RGB (most LCD screens)"
+msgstr "RGB (большинство LCD-экранов)"
+
+#: settings/qml/Main.qml:64
+msgid "BGR"
+msgstr "BGR"
+
+#: settings/qml/Main.qml:64
+msgid "Vertical RGB"
+msgstr "Вертикальный RGB"
+
+#: settings/qml/Main.qml:64
+msgid "Vertical BGR"
+msgstr "Вертикальный BGR"
+
+#: settings/qml/Main.qml:65
+msgid "No filter"
+msgstr "Без фильтра"
+
+#: settings/qml/Main.qml:65
+#: settings/qml/Main.qml:1870
+#: settings/qml/Main.qml:3011
+msgid "Default"
+msgstr "По умолчанию"
+
+#: settings/qml/Main.qml:65
+msgid "Light"
+msgstr "Лёгкий"
+
+#: settings/qml/Main.qml:66
+msgid "Leave as is"
+msgstr "Не трогать"
+
+#: settings/qml/Main.qml:66
+msgid "qt6ct"
+msgstr "qt6ct"
+
+#: settings/qml/Main.qml:67
+msgid "Kvantum (via qt6ct)"
+msgstr "Kvantum (через qt6ct)"
+
+#: settings/qml/Main.qml:67
+msgid "Follow GTK theme"
+msgstr "Как в теме GTK"
+
+#: settings/qml/Main.qml:74
+msgid "Clock and date"
+msgstr "Часы и дата"
+
+#: settings/qml/Main.qml:74
+msgid "A large clock and today's date."
+msgstr "Большие часы и сегодняшняя дата."
+
+#: settings/qml/Main.qml:75
+#: settings/qml/Main.qml:136
+#: settings/qml/Main.qml:2027
+msgid "Weather"
+msgstr "Погода"
+
+#: settings/qml/Main.qml:75
+msgid "Current weather and a 3-day forecast; click the widget to refresh."
+msgstr "Текущая погода и прогноз на 3 дня; щелчок по виджету обновляет."
+
+#: settings/qml/Main.qml:76
+#: settings/qml/Main.qml:137
+#: desktop/src/menuitems.cpp:94
+msgid "System"
+msgstr "Система"
+
+#: settings/qml/Main.qml:76
+msgid "Rings for CPU, memory and temperature; updated every 2 s."
+msgstr "Кольца для процессора, памяти и температуры; обновляются каждые 2 с."
+
+#: settings/qml/Main.qml:77
+msgid "Pomodoro"
+msgstr "Помодоро"
+
+#: settings/qml/Main.qml:77
+msgid "A timer for focused work blocks, with breaks, a notification and a sound."
+msgstr "Таймер для блоков сосредоточенной работы, с перерывами, уведомлением и звуком."
+
+#: settings/qml/Main.qml:78
+#: desktop/qml/Desktop.qml:771
+msgid "Countdown"
+msgstr "Обратный отсчёт"
+
+#: settings/qml/Main.qml:78
+msgid "Time left until a deadline, a trip or a holiday."
+msgstr "Сколько осталось до срока, поездки или праздника."
+
+#: settings/qml/Main.qml:79
+#: desktop/qml/Desktop.qml:1129
+msgid "Note"
+msgstr "Заметка"
+
+#: settings/qml/Main.qml:79
+msgid "A sticky note: click and type, it saves itself."
+msgstr "Заметка-стикер: щёлкните и пишите, она сохраняется сама."
+
+#: settings/qml/Main.qml:80
+msgid "To-do list"
+msgstr "Список дел"
+
+#: settings/qml/Main.qml:80
+msgid "A short task list: Enter adds, the circle completes, double-click edits."
+msgstr "Короткий список дел: Enter добавляет, кружок завершает, двойной щелчок изменяет."
+
+#: settings/qml/Main.qml:81
+#: desktop/qml/Desktop.qml:811
+msgid "World clock"
+msgstr "Мировое время"
+
+#: settings/qml/Main.qml:81
+msgid "The time in other cities, the hour difference and day/night."
+msgstr "Время в других городах, разница в часах и день/ночь."
+
+#: settings/qml/Main.qml:82
+#: desktop/qml/Desktop.qml:875
+msgid "Shifts"
+msgstr "Смены"
+
+#: settings/qml/Main.qml:82
+msgid "A repeating shift rotation: today, tomorrow and the next 7 days."
+msgstr "Повторяющийся график смен: сегодня, завтра и следующие 7 дней."
+
+#: settings/qml/Main.qml:83
+msgid "Tea timer"
+msgstr "Таймер для чая"
+
+#: settings/qml/Main.qml:83
+msgid "Click a kind of tea; when it's done you get a notification and a sound."
+msgstr "Щёлкните сорт чая; когда он будет готов, придут уведомление и звук."
+
+#: settings/qml/Main.qml:84
+#: settings/qml/Main.qml:2803
+#: desktop/src/desktopbackend.cpp:902
+msgid "Quote of the day"
+msgstr "Цитата дня"
+
+#: settings/qml/Main.qml:84
+msgid "A new quote or proverb every day (or your own word of the day); click for the next one."
+msgstr "Каждый день новая цитата или пословица (или своё слово дня); щелчок — следующая."
+
+#: settings/qml/Main.qml:118
+msgid "Appearance"
+msgstr "Внешний вид"
+
+#: settings/qml/Main.qml:119
+#: settings/qml/Main.qml:1024
+msgid "Theme"
+msgstr "Тема"
+
+#: settings/qml/Main.qml:119
+msgid "colors titlebar title bar buttons theme"
+msgstr "цвета заголовок кнопки тема colors titlebar theme"
+
+#: settings/qml/Main.qml:120
+msgid "Wallpaper"
+msgstr "Обои"
+
+#: settings/qml/Main.qml:120
+msgid "image picture slideshow wallpaper background folder monitor"
+msgstr "изображение картинка слайд-шоу обои фон папка монитор wallpaper"
+
+#: settings/qml/Main.qml:121
+msgid "Fonts"
+msgstr "Шрифты"
+
+#: settings/qml/Main.qml:121
+msgid "text font hinting antialiasing dpi"
+msgstr "текст шрифт хинтинг сглаживание antialiasing dpi font"
+
+#: settings/qml/Main.qml:122
+#: settings/qml/Main.qml:1021
+msgid "Cursor"
+msgstr "Курсор"
+
+#: settings/qml/Main.qml:122
+msgid "pointer mouse size cursor theme"
+msgstr "указатель мышь размер тема курсора cursor"
+
+#: settings/qml/Main.qml:123
+msgid "Application style"
+msgstr "Стиль приложений"
+
+#: settings/qml/Main.qml:123
+msgid "qt gtk qt6ct kvantum icons application style"
+msgstr "qt gtk qt6ct kvantum значки иконки стиль приложений"
+
+#: settings/qml/Main.qml:124
+msgid "Windows"
+msgstr "Окна"
+
+#: settings/qml/Main.qml:125
+msgid "Behavior"
+msgstr "Поведение"
+
+#: settings/qml/Main.qml:125
+msgid "focus snap tiling title bar border alt tab animations osd"
+msgstr "фокус прилипание мозаика заголовок рамка alt tab анимации osd snap"
+
+#: settings/qml/Main.qml:126
+#: settings/qml/Main.qml:3019
+msgid "Workspaces"
+msgstr "Рабочие столы"
+
+#: settings/qml/Main.qml:126
+msgid "desktops count names workspaces"
+msgstr "рабочие столы количество названия workspaces desktops"
+
+#: settings/qml/Main.qml:127
+msgid "Rules"
+msgstr "Правила"
+
+#: settings/qml/Main.qml:127
+msgid "rules application class title always on top"
+msgstr "правила приложение класс заголовок поверх всех rules"
+
+#: settings/qml/Main.qml:128
+msgid "Keyboard & Mouse"
+msgstr "Клавиатура и мышь"
+
+#: settings/qml/Main.qml:129
+msgid "Keyboard"
+msgstr "Клавиатура"
+
+#: settings/qml/Main.qml:129
+msgid "layout language cyrillic latin caps lock"
+msgstr "раскладка язык кириллица латиница caps lock"
+
+#: settings/qml/Main.qml:130
+#: settings/qml/Main.qml:979
+msgid "Mouse & Touchpad"
+msgstr "Мышь и тачпад"
+
+#: settings/qml/Main.qml:130
+msgid "speed scroll left-handed tap touchpad"
+msgstr "скорость прокрутка левша касание тачпад touchpad"
+
+#: settings/qml/Main.qml:131
+msgid "Shortcuts"
+msgstr "Горячие клавиши"
+
+#: settings/qml/Main.qml:131
+msgid "shortcuts keys combinations win super hotkeys"
+msgstr "сочетания клавиши комбинации win super горячие клавиши hotkeys shortcuts"
+
+#: settings/qml/Main.qml:132
+msgid "Desktop"
+msgstr "Рабочая область"
+
+#: settings/qml/Main.qml:133
+#: settings/qml/Main.qml:2091
+msgid "Widgets"
+msgstr "Виджеты"
+
+#: settings/qml/Main.qml:133
+msgid "widget clock system pomodoro note todo shifts tea quote world clock"
+msgstr "виджет часы система помодоро заметка задачи смены чай цитата мировое время"
+
+#: settings/qml/Main.qml:134
+msgid "Icons"
+msgstr "Значки"
+
+#: settings/qml/Main.qml:134
+msgid "icons desktop files grid"
+msgstr "значки иконки рабочая область файлы сетка icons desktop"
+
+#: settings/qml/Main.qml:135
+msgid "Menu"
+msgstr "Меню"
+
+#: settings/qml/Main.qml:135
+msgid "menu right click openbox categories"
+msgstr "меню правый щелчок openbox категории menu"
+
+#: settings/qml/Main.qml:136
+msgid "weather forecast city temperature runner"
+msgstr "погода прогноз город температура запуск runner weather"
+
+#: settings/qml/Main.qml:138
+#: settings/qml/Main.qml:1969
+msgid "Screen"
+msgstr "Экран"
+
+#: settings/qml/Main.qml:138
+msgid "blank lock screensaver screen saver dpms idle"
+msgstr "гашение блокировка заставка хранитель экрана dpms бездействие lock screensaver"
+
+#: settings/qml/Main.qml:139
+#: settings/qml/Main.qml:1903
+msgid "Notifications"
+msgstr "Уведомления"
+
+#: settings/qml/Main.qml:139
+msgid "notifications do not disturb"
+msgstr "уведомления не беспокоить notifications"
+
+#: settings/qml/Main.qml:140
+#: desktop/src/menuitems.cpp:23
+msgid "Applications"
+msgstr "Приложения"
+
+#: settings/qml/Main.qml:140
+msgid "default terminal browser files polkit password"
+msgstr "по умолчанию терминал браузер файлы polkit пароль default"
+
+#: settings/qml/Main.qml:141
+msgid "Startup"
+msgstr "Автозапуск"
+
+#: settings/qml/Main.qml:141
+msgid "autostart login startup programs"
+msgstr "автозапуск вход запуск программ autostart startup"
+
+#: settings/qml/Main.qml:142
+#: settings/qml/Main.qml:1858
+msgid "Screenshots"
+msgstr "Снимки экрана"
+
+#: settings/qml/Main.qml:142
+msgid "screenshot capture video recording print"
+msgstr "снимок скриншот запись видео print screenshot"
+
+#: settings/qml/Main.qml:143
+#: settings/qml/Main.qml:3071
+msgid "Language"
+msgstr "Язык"
+
+#: settings/qml/Main.qml:143
+msgid "language translation english serbian locale"
+msgstr "язык перевод русский английский локаль locale language"
+
+#: settings/qml/Main.qml:187
+#: settings/qml/Main.qml:968
+#: settings/qml/Main.qml:1430
+msgid "leave"
+msgstr "не трогать"
+
+#: settings/qml/Main.qml:187
+#: desktop/qml/Desktop.qml:1368
+msgid "yes"
+msgstr "да"
+
+#: settings/qml/Main.qml:187
+#: desktop/qml/Desktop.qml:1368
+msgid "no"
+msgstr "нет"
+
+#: settings/qml/Main.qml:190
+#, qt-format
+msgid "class: %1"
+msgstr "класс: %1"
+
+#: settings/qml/Main.qml:191
+#, qt-format
+msgid "title contains: %1"
+msgstr "заголовок содержит: %1"
+
+#: settings/qml/Main.qml:193
+#, qt-format
+msgid "workspace %1"
+msgstr "рабочий стол %1"
+
+#: settings/qml/Main.qml:195
+msgid "always on top"
+msgstr "поверх всех"
+
+#: settings/qml/Main.qml:195
+msgid "never on top"
+msgstr "никогда не поверх"
+
+#: settings/qml/Main.qml:196
+msgid "on all workspaces"
+msgstr "на всех рабочих столах"
+
+#: settings/qml/Main.qml:196
+msgid "on one workspace only"
+msgstr "только на одном рабочем столе"
+
+#: settings/qml/Main.qml:197
+msgid "with title bar"
+msgstr "с заголовком"
+
+#: settings/qml/Main.qml:197
+msgid "without title bar"
+msgstr "без заголовка"
+
+#: settings/qml/Main.qml:198
+msgid "maximized"
+msgstr "развёрнуто"
+
+#: settings/qml/Main.qml:198
+msgid "not maximized"
+msgstr "не развёрнуто"
+
+#: settings/qml/Main.qml:199
+msgid "hidden from the panel"
+msgstr "скрыто на панели"
+
+#: settings/qml/Main.qml:199
+msgid "shown in the panel"
+msgstr "видно на панели"
+
+#: settings/qml/Main.qml:200
+msgid "nothing changes"
+msgstr "ничего не меняется"
+
+#: settings/qml/Main.qml:465
+msgid "Search…  (Ctrl+F)"
+msgstr "Поиск…  (Ctrl+F)"
+
+#: settings/qml/Main.qml:508
+#: crates/wm-core/src/runner/mod.rs:498
+msgid "Nothing found."
+msgstr "Ничего не найдено."
+
+#: settings/qml/Main.qml:633
+msgid "Window themes"
+msgstr "Темы окон"
+
+#: settings/qml/Main.qml:634
+msgid "The theme sets the title bar (gradient, title, buttons), window borders and panel colors. Click a theme to select it; \"Apply\" puts it on screen."
+msgstr "Тема задаёт заголовок окна (градиент, название, кнопки), рамки окон и цвета панели. Щелчок по теме выбирает её; «Применить» показывает её на экране."
+
+#: settings/qml/Main.qml:638
+msgid "Search themes…"
+msgstr "Поиск темы…"
+
+#: settings/qml/Main.qml:683
+msgid "Desktop wallpaper"
+msgstr "Обои рабочего стола"
+
+#: settings/qml/Main.qml:684
+msgid "The WM sets the wallpaper itself (no feh needed), separately for each monitor; transparent terminals and the panel see it too. With no image or folder chosen, the WM leaves the background alone."
+msgstr "WM сам устанавливает обои (без feh), отдельно для каждого монитора; их видят и прозрачные терминалы, и панель. Если изображение или папка не выбраны, WM не трогает фон."
+
+#: settings/qml/Main.qml:687
+msgid "Single image"
+msgstr "Одно изображение"
+
+#: settings/qml/Main.qml:688
+msgid "From folders"
+msgstr "Из папок"
+
+#: settings/qml/Main.qml:698
+msgid "/path/to/image.jpg"
+msgstr "/путь/к/изображению.jpg"
+
+#: settings/qml/Main.qml:704
+#: settings/qml/Main.qml:1869
+#: settings/qml/Main.qml:3010
+msgid "Choose…"
+msgstr "Выбрать…"
+
+#: settings/qml/Main.qml:705
+#: settings/qml/Main.qml:719
+#: settings/qml/Main.qml:1284
+msgid "Remove"
+msgstr "Убрать"
+
+#: settings/qml/Main.qml:723
+msgid "Add folder…"
+msgstr "Добавить папку…"
+
+#: settings/qml/Main.qml:727
+msgid "Add WaveWM wallpapers"
+msgstr "Добавить обои WaveWM"
+
+#: settings/qml/Main.qml:732
+msgid "Add a folder with images. Every subfolder is its own category (e.g. Nature / Mountains)."
+msgstr "Добавьте папку с изображениями. Каждая подпапка — отдельная категория (например, Природа / Горы)."
+
+#: settings/qml/Main.qml:733
+msgid "Images: JPEG, PNG, WebP, BMP. Subfolders are categories."
+msgstr "Изображения: JPEG, PNG, WebP, BMP. Подпапки — это категории."
+
+#: settings/qml/Main.qml:738
+msgid "Category"
+msgstr "Категория"
+
+#: settings/qml/Main.qml:745
+msgid "Order"
+msgstr "Порядок"
+
+#: settings/qml/Main.qml:749
+msgid "Random"
+msgstr "Случайно"
+
+#: settings/qml/Main.qml:749
+msgid "In order"
+msgstr "По порядку"
+
+#: settings/qml/Main.qml:756
+msgid "Change image"
+msgstr "Менять изображение"
+
+#: settings/qml/Main.qml:762
+msgid "Never (change by hand)"
+msgstr "Никогда (вручную)"
+
+#: settings/qml/Main.qml:762
+msgid "every 5 minutes"
+msgstr "каждые 5 минут"
+
+#: settings/qml/Main.qml:763
+msgid "every 15 minutes"
+msgstr "каждые 15 минут"
+
+#: settings/qml/Main.qml:763
+msgid "every 30 minutes"
+msgstr "каждые 30 минут"
+
+#: settings/qml/Main.qml:764
+msgid "every hour"
+msgstr "каждый час"
+
+#: settings/qml/Main.qml:764
+msgid "every 3 hours"
+msgstr "каждые 3 часа"
+
+#: settings/qml/Main.qml:765
+msgid "every 12 hours"
+msgstr "каждые 12 часов"
+
+#: settings/qml/Main.qml:765
+msgid "once a day"
+msgstr "раз в день"
+
+#: settings/qml/Main.qml:768
+#, qt-format
+msgid "every %1 min"
+msgstr "каждые %1 мин"
+
+#: settings/qml/Main.qml:774
+msgid "A different image on each monitor"
+msgstr "Разное изображение на каждом мониторе"
+
+#: settings/qml/Main.qml:784
+msgid "Fit"
+msgstr "Размещение"
+
+#: settings/qml/Main.qml:791
+msgid "Fill"
+msgstr "Заполнить"
+
+#: settings/qml/Main.qml:792
+msgid "Stretch"
+msgstr "Растянуть"
+
+#: settings/qml/Main.qml:793
+msgid "Fit (max)"
+msgstr "Вписать (макс.)"
+
+#: settings/qml/Main.qml:794
+msgid "Center"
+msgstr "По центру"
+
+#: settings/qml/Main.qml:795
+msgid "Tile"
+msgstr "Плиткой"
+
+#: settings/qml/Main.qml:800
+msgid "Background color"
+msgstr "Цвет фона"
+
+#: settings/qml/Main.qml:810
+msgid "Next image"
+msgstr "Следующее изображение"
+
+#: settings/qml/Main.qml:814
+#: settings/qml/Main.qml:2006
+msgid "\"Apply\" first"
+msgstr "Сначала «Применить»"
+
+#: settings/qml/Main.qml:814
+msgid "Shortcut: the \"Next wallpaper\" action on the Shortcuts tab"
+msgstr "Сочетание: действие «Следующие обои» на вкладке «Горячие клавиши»"
+
+#: settings/qml/Main.qml:868
+msgid "Double-click: use only this image"
+msgstr "Двойной щелчок: только это изображение"
+
+#: settings/qml/Main.qml:875
+msgid "No images in the chosen folders"
+msgstr "В выбранных папках нет изображений"
+
+#: settings/qml/Main.qml:875
+msgid "No image chosen"
+msgstr "Изображение не выбрано"
+
+#: settings/qml/Main.qml:883
+msgid "Font"
+msgstr "Шрифт"
+
+#: settings/qml/Main.qml:884
+msgid "Used for window titles and GTK applications. Empty means the theme's font; size 0 means the theme's size. Recommended: Inter."
+msgstr "Используется в заголовках окон и приложениях GTK. Пусто — шрифт темы; размер 0 — размер из темы. Рекомендуется: Inter."
+
+#: settings/qml/Main.qml:886
+msgid "Family"
+msgstr "Семейство"
+
+#: settings/qml/Main.qml:890
+msgid "(from theme)"
+msgstr "(из темы)"
+
+#: settings/qml/Main.qml:896
+#: settings/qml/Main.qml:1034
+#: settings/qml/Main.qml:1433
+msgid "Size"
+msgstr "Размер"
+
+#: settings/qml/Main.qml:901
+#: settings/qml/Main.qml:1332
+#: settings/qml/Main.qml:1342
+msgid "from theme"
+msgstr "из темы"
+
+#: settings/qml/Main.qml:919
+msgid "Window title — The quick brown fox"
+msgstr "Заголовок окна — Съешь же ещё этих мягких французских булок"
+
+#: settings/qml/Main.qml:927
+msgid "Tune font rendering (sharpness and weight, like on Ubuntu)"
+msgstr "Настроить отрисовку шрифтов (резкость и насыщенность, как в Ubuntu)"
+
+#: settings/qml/Main.qml:937
+msgid "Antialiasing"
+msgstr "Сглаживание"
+
+#: settings/qml/Main.qml:939
+msgid "Hinting"
+msgstr "Хинтинг"
+
+#: settings/qml/Main.qml:947
+msgid "Subpixel order"
+msgstr "Порядок субпикселей"
+
+#: settings/qml/Main.qml:955
+msgid "LCD filter"
+msgstr "LCD-фильтр"
+
+#: settings/qml/Main.qml:963
+msgid "DPI"
+msgstr "DPI"
+
+#: settings/qml/Main.qml:973
+msgid "Written to fontconfig, Xft and GTK. GTK applications pick up the change live (XSETTINGS), Qt applications after a restart."
+msgstr "Записывается в fontconfig, Xft и GTK. Приложения GTK применяют изменение сразу (XSETTINGS), приложения Qt — после перезапуска."
+
+#: settings/qml/Main.qml:980
+msgid "Configured through xinput (libinput). If you turn the first option off, the WM doesn't touch mouse settings and the system ones apply."
+msgstr "Настраивается через xinput (libinput). Если выключить первый параметр, WM не трогает настройки мыши и действуют системные."
+
+#: settings/qml/Main.qml:982
+msgid "Apply these settings at every start"
+msgstr "Применять эти настройки при каждом запуске"
+
+#: settings/qml/Main.qml:991
+msgid "Pointer speed"
+msgstr "Скорость указателя"
+
+#: settings/qml/Main.qml:1001
+msgid "Natural scrolling (reversed)"
+msgstr "Естественная прокрутка (обратная)"
+
+#: settings/qml/Main.qml:1006
+msgid "Left-handed (swap buttons)"
+msgstr "Для левши (поменять кнопки)"
+
+#: settings/qml/Main.qml:1011
+msgid "Tap to click (touchpad)"
+msgstr "Касание как щелчок (тачпад)"
+
+#: settings/qml/Main.qml:1022
+msgid "Applies to the WM right away (the arrow on the desktop, resize cursors). Running applications pick it up after a restart."
+msgstr "Сразу действует для WM (стрелка на рабочем столе, курсоры изменения размера). Уже запущенные приложения применят его после перезапуска."
+
+#: settings/qml/Main.qml:1028
+#: settings/qml/Main.qml:2936
+msgid "(system)"
+msgstr "(системный)"
+
+#: settings/qml/Main.qml:1038
+msgid "system"
+msgstr "системный"
+
+#: settings/qml/Main.qml:1048
+msgid "Keyboard layout"
+msgstr "Раскладка клавиатуры"
+
+#: settings/qml/Main.qml:1049
+msgid "Set with setxkbmap at every WM start and on \"Apply\". If you turn the first option off, the WM doesn't touch the keyboard and the system layout applies."
+msgstr "Устанавливается через setxkbmap при каждом запуске WM и по кнопке «Применить». Если выключить первый параметр, WM не трогает клавиатуру и действует системная раскладка."
+
+#: settings/qml/Main.qml:1051
+msgid "Apply these settings"
+msgstr "Применить эти настройки"
+
+#: settings/qml/Main.qml:1060
+msgid "Layouts (the first one is the default)"
+msgstr "Раскладки (первая — по умолчанию)"
+
+#: settings/qml/Main.qml:1095
+msgid "Add layout…"
+msgstr "Добавить раскладку…"
+
+#: settings/qml/Main.qml:1099
+#: settings/qml/Main.qml:1215
+#: settings/qml/Main.qml:1558
+msgid "Add"
+msgstr "Добавить"
+
+#: settings/qml/Main.qml:1106
+msgid "Switch layouts with"
+msgstr "Переключение раскладки"
+
+#: settings/qml/Main.qml:1116
+msgid "Caps Lock acts as Escape"
+msgstr "Caps Lock работает как Escape"
+
+#: settings/qml/Main.qml:1120
+msgid "Try typing here (after \"Apply\")"
+msgstr "Попробуйте напечатать здесь (после «Применить»)"
+
+#: settings/qml/Main.qml:1156
+msgid "Keyboard shortcuts"
+msgstr "Горячие клавиши"
+
+#: settings/qml/Main.qml:1157
+msgid "For example Win+B starts the browser, Win+F the file manager. Your shortcuts override the defaults. Changes apply after \"Apply\"."
+msgstr "Например, Win+B открывает браузер, а Win+F — файловый менеджер. Ваши сочетания заменяют стандартные. Изменения действуют после «Применить»."
+
+#: settings/qml/Main.qml:1167
+msgid "New shortcut"
+msgstr "Новое сочетание"
+
+#: settings/qml/Main.qml:1167
+msgid "Edit shortcut"
+msgstr "Изменить сочетание"
+
+#: settings/qml/Main.qml:1176
+msgid "Press a key combination…"
+msgstr "Нажмите сочетание клавиш…"
+
+#: settings/qml/Main.qml:1177
+msgid "Click and press the keys"
+msgstr "Щёлкните и нажмите клавиши"
+
+#: settings/qml/Main.qml:1198
+msgid "command, e.g. firefox"
+msgstr "команда, например firefox"
+
+#: settings/qml/Main.qml:1198
+msgid "workspace number"
+msgstr "номер рабочего стола"
+
+#: settings/qml/Main.qml:1215
+msgid "Save"
+msgstr "Сохранить"
+
+#: settings/qml/Main.qml:1221
+#: settings/qml/Main.qml:1470
+#: settings/qml/Main.qml:1783
+msgid "Cancel"
+msgstr "Отмена"
+
+#: settings/qml/Main.qml:1272
+msgid "replaces: "
+msgstr "заменяет:"
+
+#: settings/qml/Main.qml:1277
+#: settings/qml/Main.qml:1523
+#: settings/qml/Main.qml:1845
+msgid "Edit"
+msgstr "Изменить"
+
+#: settings/qml/Main.qml:1284
+msgid "Disable"
+msgstr "Отключить"
+
+#: settings/qml/Main.qml:1292
+#: settings/qml/Main.qml:2708
+#: settings/qml/Main.qml:3168
+msgid "Revert"
+msgstr "Вернуть"
+
+#: settings/qml/Main.qml:1304
+msgid "Window behavior"
+msgstr "Поведение окон"
+
+#: settings/qml/Main.qml:1305
+msgid "Applies right after \"Apply\". Overrides [general] in config.toml."
+msgstr "Действует сразу после «Применить». Заменяет [general] из config.toml."
+
+#: settings/qml/Main.qml:1307
+msgid "Focus follows the mouse (the window under the pointer gets focus)"
+msgstr "Фокус следует за мышью (окно под указателем получает фокус)"
+
+#: settings/qml/Main.qml:1312
+msgid "Clicking a window focuses and raises it"
+msgstr "Щелчок по окну передаёт ему фокус и поднимает его"
+
+#: settings/qml/Main.qml:1317
+msgid "Dragging a window to a screen edge snaps it (left/right/corners); to the top maximizes it"
+msgstr "Если перетащить окно к краю экрана, оно прилипает (влево/вправо/углы); к верхнему краю — разворачивается"
+
+#: settings/qml/Main.qml:1322
+#: settings/qml/Main.qml:1724
+msgid "Right-click menu on the desktop"
+msgstr "Меню правого щелчка на рабочем столе"
+
+#: settings/qml/Main.qml:1327
+msgid "Title bar height"
+msgstr "Высота заголовка"
+
+#: settings/qml/Main.qml:1338
+msgid "Border width"
+msgstr "Толщина рамки"
+
+#: settings/qml/Main.qml:1347
+msgid "Alt+Tab and runner (Alt+F2)"
+msgstr "Alt+Tab и запуск (Alt+F2)"
+
+#: settings/qml/Main.qml:1349
+msgid "Alt+Tab shows window thumbnails (otherwise only icons)"
+msgstr "Alt+Tab показывает миниатюры окон (иначе только значки)"
+
+#: settings/qml/Main.qml:1354
+msgid "Alt+Tab shows windows from all workspaces"
+msgstr "Alt+Tab показывает окна со всех рабочих столов"
+
+#: settings/qml/Main.qml:1359
+msgid "Alt+Tab groups windows of the same application (Alt+` picks among them)"
+msgstr "Alt+Tab группирует окна одного приложения (Alt+` выбирает между ними)"
+
+#: settings/qml/Main.qml:1364
+msgid "Short fade-in for the runner and Alt+Tab (visible with a compositor, e.g. picom)"
+msgstr "Плавное появление окна запуска и Alt+Tab (видно с композитором, например picom)"
+
+#: settings/qml/Main.qml:1369
+msgid "Volume and brightness bar (OSD) after media keys"
+msgstr "Полоса громкости и яркости (OSD) после мультимедийных клавиш"
+
+#: settings/qml/Main.qml:1374
+msgid "A new window doesn't steal focus while you type in another one (it gets an attention mark in the panel)"
+msgstr "Новое окно не забирает фокус, пока вы печатаете в другом (на панели оно получает отметку внимания)"
+
+#: settings/qml/Main.qml:1379
+msgid "Transparent windows (e.g. a terminal) stay transparent inside the frame — needs a compositor, e.g. picom"
+msgstr "Прозрачные окна (например, терминал) остаются прозрачными и в рамке — нужен композитор, например picom"
+
+#: settings/qml/Main.qml:1383
+msgid "Double-clicking the title maximizes, Alt + left click moves, Alt + right click resizes. Super+arrows snap a window to half the screen (change it under \"Shortcuts\"). Menu items live in ~/.config/wavewm/menu.toml."
+msgstr "Двойной щелчок по заголовку разворачивает окно, Alt + левая кнопка перемещает, Alt + правая кнопка меняет размер. Super+стрелки прижимают окно к половине экрана (меняется в «Горячие клавиши»). Пункты меню хранятся в ~/.config/wavewm/menu.toml."
+
+#: settings/qml/Main.qml:1408
+msgid "Application rules"
+msgstr "Правила для приложений"
+
+#: settings/qml/Main.qml:1409
+msgid "A rule applies to windows opened after \"Apply\". The first matching rule wins, so order them from specific to general. See a window's class with: xprop WM_CLASS (then click the window); the instance name works too, case-insensitive."
+msgstr "Правило действует для окон, открытых после «Применить». Срабатывает первое подходящее правило, поэтому располагайте их от частного к общему. Класс окна покажет: xprop WM_CLASS (затем щелчок по окну); подходит и имя экземпляра, без учёта регистра."
+
+#: settings/qml/Main.qml:1420
+msgid "Class or name, e.g. steam"
+msgstr "Класс или имя, например steam"
+
+#: settings/qml/Main.qml:1421
+msgid "Part of the title (optional)"
+msgstr "Часть заголовка (необязательно)"
+
+#: settings/qml/Main.qml:1426
+msgid "Workspace"
+msgstr "Рабочий стол"
+
+#: settings/qml/Main.qml:1454
+msgid "Always on top"
+msgstr "Поверх всех"
+
+#: settings/qml/Main.qml:1456
+msgid "On all workspaces"
+msgstr "На всех рабочих столах"
+
+#: settings/qml/Main.qml:1458
+msgid "Title bar"
+msgstr "Заголовок"
+
+#: settings/qml/Main.qml:1460
+msgid "Maximized"
+msgstr "Развёрнуто"
+
+#: settings/qml/Main.qml:1462
+msgid "Hidden from panel"
+msgstr "Скрыто на панели"
+
+#: settings/qml/Main.qml:1474
+#: settings/qml/Main.qml:1771
+msgid "Save changes"
+msgstr "Сохранить изменения"
+
+#: settings/qml/Main.qml:1474
+msgid "Add rule"
+msgstr "Добавить правило"
+
+#: settings/qml/Main.qml:1496
+msgid "No rules."
+msgstr "Правил нет."
+
+#: settings/qml/Main.qml:1537
+msgid "Startup applications"
+msgstr "Приложения в автозапуске"
+
+#: settings/qml/Main.qml:1538
+msgid "These programs start when the WM starts (not on \"Apply\"). Programs from config.toml are listed here but are changed in that file."
+msgstr "Эти программы запускаются вместе с WM (не по «Применить»). Программы из config.toml показаны здесь, но меняются в этом файле."
+
+#: settings/qml/Main.qml:1546
+msgid "Choose an installed application…"
+msgstr "Выбрать установленное приложение…"
+
+#: settings/qml/Main.qml:1553
+msgid "or type a command, e.g. nm-applet"
+msgstr "или введите команду, например nm-applet"
+
+#: settings/qml/Main.qml:1574
+msgid "No startup applications."
+msgstr "В автозапуске нет приложений."
+
+#: settings/qml/Main.qml:1597
+msgid "From config.toml (read-only)"
+msgstr "Из config.toml (только чтение)"
+
+#: settings/qml/Main.qml:1622
+msgid "Default applications"
+msgstr "Приложения по умолчанию"
+
+#: settings/qml/Main.qml:1623
+msgid "What opens links, folders and files. Written to the standard ~/.config/mimeapps.list, so it applies to xdg-open, file managers, Firefox, GTK and Qt applications. Super+Enter, Super+W and Super+E open the chosen terminal, browser and file manager. The list shows applications that declare they open that kind of file."
+msgstr "Чем открываются ссылки, папки и файлы. Записывается в стандартный ~/.config/mimeapps.list, поэтому действует для xdg-open, файловых менеджеров, Firefox, приложений GTK и Qt. Super+Enter, Super+W и Super+E открывают выбранные терминал, браузер и файловый менеджер. В списке приложения, которые заявляют, что открывают такие файлы."
+
+#: settings/qml/Main.qml:1668
+msgid "(no installed application)"
+msgstr "(нет установленных приложений)"
+
+#: settings/qml/Main.qml:1669
+msgid "(not set — choose…)"
+msgstr "(не выбрано — выбрать…)"
+
+#: settings/qml/Main.qml:1700
+msgid "Themed administrator password dialog (wavewm-polkit) — when a program asks for administrator rights (pkexec, mounting a disk…)"
+msgstr "Окно пароля администратора в цветах темы (wavewm-polkit) — когда программа запрашивает права администратора (pkexec, монтирование диска…)"
+
+#: settings/qml/Main.qml:1704
+msgid "The password is checked by polkit itself (the system helper and PAM), not by this dialog. Turn it off if you use another agent (polkit-gnome, lxqt-policykit) from autostart; takes effect at the next login."
+msgstr "Пароль проверяет сам polkit (системный помощник и PAM), а не это окно. Выключите, если используете другой агент (polkit-gnome, lxqt-policykit) из автозапуска; действует со следующего входа."
+
+#: settings/qml/Main.qml:1725
+msgid "Click an item to edit it (e.g. another terminal), or add a new one. \"Like Openbox\" puts application categories (Graphics, Internet, Office…) with all installed applications at the top and your items below. Takes effect the next time the menu opens, after \"Apply\"."
+msgstr "Щёлкните пункт, чтобы изменить его (например, другой терминал), или добавьте новый. «Как в Openbox» ставит наверх категории приложений (Графика, Интернет, Офис…) со всеми установленными приложениями, а ниже — ваши пункты. Действует при следующем открытии меню, после «Применить»."
+
+#: settings/qml/Main.qml:1729
+msgid "Menu style"
+msgstr "Вид меню"
+
+#: settings/qml/Main.qml:1732
+msgid "Simple: only the items below"
+msgstr "Простое: только пункты ниже"
+
+#: settings/qml/Main.qml:1733
+msgid "Like Openbox: application categories on top, then the items below"
+msgstr "Как в Openbox: категории приложений наверху, затем пункты ниже"
+
+#: settings/qml/Main.qml:1734
+msgid "An \"Applications\" submenu with categories, then the items below"
+msgstr "Подменю «Приложения» с категориями, затем пункты ниже"
+
+#: settings/qml/Main.qml:1740
+msgid "Restore default menu"
+msgstr "Восстановить стандартное меню"
+
+#: settings/qml/Main.qml:1747
+msgid "The menu is customized (saved in appearance.toml)."
+msgstr "Меню изменено (сохраняется в appearance.toml)."
+
+#: settings/qml/Main.qml:1747
+msgid "Using the default menu; any change customizes it."
+msgstr "Используется стандартное меню; любое изменение делает его своим."
+
+#: settings/qml/Main.qml:1758
+msgid "Choose application…"
+msgstr "Выбрать приложение…"
+
+#: settings/qml/Main.qml:1762
+#: settings/qml/Main.qml:2900
+msgid "Name"
+msgstr "Название"
+
+#: settings/qml/Main.qml:1766
+msgid "Command (e.g. kitty)"
+msgstr "Команда (например, kitty)"
+
+#: settings/qml/Main.qml:1788
+msgid "Separator"
+msgstr "Разделитель"
+
+#: settings/qml/Main.qml:1824
+msgid "──── separator ────"
+msgstr "──── разделитель ────"
+
+#: settings/qml/Main.qml:1859
+msgid "Print = full screen, Alt+Print = active window, Shift+Print = area with the mouse, Ctrl+Print = start/stop video recording (needs ffmpeg). Change the keys on the \"Shortcuts\" tab. From a terminal: wavewm --shot full|window|area, wavewm --record full|window|area."
+msgstr "Print = весь экран, Alt+Print = активное окно, Shift+Print = область мышью, Ctrl+Print = начать/остановить запись видео (нужен ffmpeg). Клавиши меняются на вкладке «Горячие клавиши». Из терминала: wavewm --shot full|window|area, wavewm --record full|window|area."
+
+#: settings/qml/Main.qml:1862
+#: settings/qml/Main.qml:3003
+#: desktop/src/desktopbackend.cpp:620
+msgid "Folder"
+msgstr "Папка"
+
+#: settings/qml/Main.qml:1866
+msgid "~/Pictures/Screenshots (default)"
+msgstr "~/Pictures/Screenshots (по умолчанию)"
+
+#: settings/qml/Main.qml:1873
+msgid "Delay (seconds)"
+msgstr "Задержка (секунды)"
+
+#: settings/qml/Main.qml:1881
+msgid "Copy the screenshot to the clipboard (needs xclip)"
+msgstr "Копировать снимок в буфер обмена (нужен xclip)"
+
+#: settings/qml/Main.qml:1886
+msgid "Notify when the screenshot is saved (needs notify-send)"
+msgstr "Уведомлять о сохранении снимка (нужен notify-send)"
+
+#: settings/qml/Main.qml:1891
+msgid "Video: frames per second"
+msgstr "Видео: кадров в секунду"
+
+#: settings/qml/Main.qml:1904
+msgid "wavewm-notify shows application notifications (messages, downloads, screenshots) in your theme's colors. Hovering a card pauses it, a click opens it, × closes it, a right click just closes it. Critical notifications (e.g. battery) stay until you close them."
+msgstr "wavewm-notify показывает уведомления приложений (сообщения, загрузки, снимки экрана) в цветах вашей темы. Наведение мыши задерживает карточку, щелчок открывает её, × закрывает, правый щелчок просто закрывает. Важные уведомления (например, о батарее) остаются, пока вы их не закроете."
+
+#: settings/qml/Main.qml:1906
+msgid "Use WaveWM notifications (turn off if you prefer dunst or another daemon)"
+msgstr "Использовать уведомления WaveWM (выключите, если предпочитаете dunst или другую службу)"
+
+#: settings/qml/Main.qml:1910
+msgid "While this is on, dunst and similar daemons are skipped in autostart. Switching takes effect at the next login."
+msgstr "Пока это включено, dunst и похожие службы пропускаются при автозапуске. Переключение действует со следующего входа."
+
+#: settings/qml/Main.qml:1917
+msgid "Position"
+msgstr "Положение"
+
+#: settings/qml/Main.qml:1919
+#: settings/qml/Main.qml:2210
+msgid "Top left"
+msgstr "Вверху слева"
+
+#: settings/qml/Main.qml:1919
+#: settings/qml/Main.qml:2210
+msgid "Top right"
+msgstr "Вверху справа"
+
+#: settings/qml/Main.qml:1920
+#: settings/qml/Main.qml:2211
+msgid "Bottom left"
+msgstr "Внизу слева"
+
+#: settings/qml/Main.qml:1920
+#: settings/qml/Main.qml:2211
+msgid "Bottom right"
+msgstr "Внизу справа"
+
+#: settings/qml/Main.qml:1931
+msgid "Duration (seconds)"
+msgstr "Длительность (секунды)"
+
+#: settings/qml/Main.qml:1937
+msgid "stay until closed"
+msgstr "до закрытия"
+
+#: settings/qml/Main.qml:1937
+msgid "(+4 s if they have buttons)"
+msgstr "(+4 с, если есть кнопки)"
+
+#: settings/qml/Main.qml:1940
+msgid "Maximum on screen"
+msgstr "Максимум на экране"
+
+#: settings/qml/Main.qml:1946
+msgid "the rest wait in a queue"
+msgstr "остальные ждут в очереди"
+
+#: settings/qml/Main.qml:1949
+msgid "Do not disturb — show only critical notifications"
+msgstr "Не беспокоить — показывать только важные уведомления"
+
+#: settings/qml/Main.qml:1955
+msgid "Send a test notification"
+msgstr "Отправить тестовое уведомление"
+
+#: settings/qml/Main.qml:1957
+msgid "Sent. (Changes apply after \"Apply\".)"
+msgstr "Отправлено. (Изменения действуют после «Применить».)"
+
+#: settings/qml/Main.qml:1957
+msgid "Neither wavewm-notify nor notify-send was found."
+msgstr "Не найдены ни wavewm-notify, ни notify-send."
+
+#: settings/qml/Main.qml:1962
+msgid "From scripts: wavewm-notify --send \"Title\" \"Text\" [--urgency critical] [--icon name] — or notify-send. Lock the screen with Win+L (wavewm-lock)."
+msgstr "Из скриптов: wavewm-notify --send \"Заголовок\" \"Текст\" [--urgency critical] [--icon имя] — или notify-send. Блокировка экрана — Win+L (wavewm-lock)."
+
+#: settings/qml/Main.qml:1970
+msgid "Times count from the last mouse movement or key press. The X server itself blanks the screen (DPMS), so it wakes up on the first movement."
+msgstr "Время отсчитывается от последнего движения мыши или нажатия клавиши. Экран гасит сам X-сервер (DPMS), поэтому он включается при первом движении."
+
+#: settings/qml/Main.qml:1973
+msgid "Blank the screen after"
+msgstr "Гасить экран через"
+
+#: settings/qml/Main.qml:1975
+msgid "Lock after"
+msgstr "Блокировать через"
+
+#: settings/qml/Main.qml:1979
+msgid "Win+L also blanks the screen right away"
+msgstr "Win+L сразу же гасит экран"
+
+#: settings/qml/Main.qml:1984
+msgid "Don't blank or lock while a window is fullscreen (video, game)"
+msgstr "Не гасить и не блокировать, пока окно развёрнуто на весь экран (видео, игра)"
+
+#: settings/qml/Main.qml:1988
+msgid "Firefox, Chromium, VLC and the like report playing video even in a window, so the screen stays on then (through wavewm-notify)."
+msgstr "Firefox, Chromium, VLC и подобные сообщают о воспроизведении видео даже в окне, поэтому экран тогда не гаснет (через wavewm-notify)."
+
+#: settings/qml/Main.qml:1990
+msgid "Screensaver"
+msgstr "Хранитель экрана"
+
+#: settings/qml/Main.qml:1991
+msgid "Any program (e.g. your own screensaver): the WM starts it after inactivity and stops it as soon as you move the mouse or press a key. Ideally it opens a fullscreen window."
+msgstr "Любая программа (например, ваша заставка): WM запускает её после бездействия и останавливает, как только вы двинете мышь или нажмёте клавишу. Лучше всего, если она открывает полноэкранное окно."
+
+#: settings/qml/Main.qml:1998
+msgid "command, e.g. ~/bin/my-saver --fullscreen"
+msgstr "команда, например ~/bin/my-saver --fullscreen"
+
+#: settings/qml/Main.qml:2002
+msgid "Try"
+msgstr "Проверить"
+
+#: settings/qml/Main.qml:2006
+msgid "Start it now; it stops on the first mouse movement"
+msgstr "Запустить сейчас; остановится при первом движении мыши"
+
+#: settings/qml/Main.qml:2012
+msgid "Start after"
+msgstr "Запускать через"
+
+#: settings/qml/Main.qml:2017
+msgid "Blank screen now"
+msgstr "Погасить экран сейчас"
+
+#: settings/qml/Main.qml:2018
+msgid "From a terminal: wavewm --screen status | blank | saver"
+msgstr "Из терминала: wavewm --screen status | blank | saver"
+
+#: settings/qml/Main.qml:2028
+msgid "Temperature and forecast (Open-Meteo, no account; needs internet and curl). The same city as in WavePanel, or your own. The weather widget is turned on under \"Widgets\"."
+msgstr "Температура и прогноз (Open-Meteo, без аккаунта; нужны интернет и curl). Тот же город, что и в WavePanel, или свой. Виджет погоды включается на вкладке «Виджеты»."
+
+#: settings/qml/Main.qml:2030
+#: desktop/qml/Desktop.qml:1360
+msgid "Location"
+msgstr "Местоположение"
+
+#: settings/qml/Main.qml:2034
+msgid "Same as WavePanel"
+msgstr "Как в WavePanel"
+
+#: settings/qml/Main.qml:2039
+msgid "Own city"
+msgstr "Свой город"
+
+#: settings/qml/Main.qml:2047
+msgid "City"
+msgstr "Город"
+
+#: settings/qml/Main.qml:2047
+msgid "City (if WavePanel has none)"
+msgstr "Город (если в WavePanel нет)"
+
+#: settings/qml/Main.qml:2052
+msgid "e.g. Berlin"
+msgstr "например, Казань"
+
+#: settings/qml/Main.qml:2062
+msgid "Try now"
+msgstr "Проверить сейчас"
+
+#: settings/qml/Main.qml:2074
+msgid "Where it is shown"
+msgstr "Где показывается"
+
+#: settings/qml/Main.qml:2076
+msgid "Runner (Alt+F2): type your city or \"weather\" — \"weather Paris\" for another city"
+msgstr "Запуск (Alt+F2): введите свой город или «погода» — «погода Самара» для другого города"
+
+#: settings/qml/Main.qml:2094
+#, qt-format
+msgid "%1 of %2 on"
+msgstr "включено: %1 из %2"
+
+#: settings/qml/Main.qml:2174
+msgid "no widgets"
+msgstr "нет виджетов"
+
+#: settings/qml/Main.qml:2193
+msgid "Column in a corner"
+msgstr "Столбец в углу"
+
+#: settings/qml/Main.qml:2199
+msgid "Free (drag with the mouse)"
+msgstr "Свободно (перетаскивать мышью)"
+
+#: settings/qml/Main.qml:2206
+msgid "Starting corner"
+msgstr "Начальный угол"
+
+#: settings/qml/Main.qml:2206
+msgid "Column position"
+msgstr "Положение столбца"
+
+#: settings/qml/Main.qml:2217
+msgid "On the desktop, hover a widget and drag it by the ⠿ handle (top right) wherever you like — the position is remembered. Widgets you haven't moved stay in a column from the chosen corner."
+msgstr "На рабочем столе наведите мышь на виджет и перетащите его за ручку ⠿ (вверху справа) куда угодно — положение запоминается. Неперемещённые виджеты стоят столбцом от выбранного угла."
+
+#: settings/qml/Main.qml:2218
+msgid "Click a corner in the picture. Widgets stack one below another and continue in the next column when they don't fit (never under the panel). Change the order with the ▲▼ arrows on the cards."
+msgstr "Щёлкните угол на рисунке. Виджеты стоят друг под другом и переходят в следующий столбец, если не помещаются (никогда под панелью). Порядок меняется стрелками ▲▼ на карточках."
+
+#: settings/qml/Main.qml:2226
+#, qt-format
+msgid "Placed by hand: %1"
+msgstr "Размещено вручную: %1"
+
+#: settings/qml/Main.qml:2226
+msgid "No widget has been moved yet."
+msgstr "Ни один виджет ещё не перемещён."
+
+#: settings/qml/Main.qml:2230
+msgid "Arrange again"
+msgstr "Расставить заново"
+
+#: settings/qml/Main.qml:2275
+msgid "Move up in the column"
+msgstr "Вверх в столбце"
+
+#: settings/qml/Main.qml:2281
+msgid "Move down in the column"
+msgstr "Вниз в столбце"
+
+#: settings/qml/Main.qml:2317
+#, qt-format
+msgid "City: %1 (own), %2"
+msgstr "Город: %1 (свой), %2"
+
+#: settings/qml/Main.qml:2318
+#, qt-format
+msgid "City as in WavePanel, %1"
+msgstr "Город как в WavePanel, %1"
+
+#: settings/qml/Main.qml:2321
+msgid "City and source…"
+msgstr "Город и источник…"
+
+#: settings/qml/Main.qml:2335
+msgid "Work"
+msgstr "Работа"
+
+#: settings/qml/Main.qml:2342
+#: desktop/qml/Desktop.qml:675
+#: desktop/src/widgets.cpp:226
+msgid "Break"
+msgstr "Перерыв"
+
+#: settings/qml/Main.qml:2349
+#: desktop/qml/Desktop.qml:675
+#: desktop/src/widgets.cpp:226
+msgid "Long break"
+msgstr "Длинный перерыв"
+
+#: settings/qml/Main.qml:2356
+msgid "After"
+msgstr "После"
+
+#: settings/qml/Main.qml:2359
+#, qt-format
+msgid "%1 sessions"
+msgstr "сессий: %1"
+
+#: settings/qml/Main.qml:2365
+#, qt-format
+msgid "One round: %1 × %2 min of work with %3 min breaks, then a %4 min long break. Breaks start by themselves; you start the next work session with the button on the widget."
+msgstr "Один круг: %1 × %2 мин работы с перерывами по %3 мин, затем длинный перерыв %4 мин. Перерывы начинаются сами; следующую рабочую сессию вы запускаете кнопкой на виджете."
+
+#: settings/qml/Main.qml:2405
+msgid "choose or type a city…"
+msgstr "выберите или введите город…"
+
+#: settings/qml/Main.qml:2414
+msgid "Add city"
+msgstr "Добавить город"
+
+#: settings/qml/Main.qml:2420
+#, qt-format
+msgid "Unknown time zone \"%1\" (or it is already in the list)."
+msgstr "Неизвестный часовой пояс «%1» (или он уже в списке)."
+
+#: settings/qml/Main.qml:2427
+msgid "Pick a city from the list or type a zone as Continent/City (e.g. Asia/Kathmandu). Up to 8 cities."
+msgstr "Выберите город из списка или введите пояс в виде Континент/Город (например, Asia/Kathmandu). Не более 8 городов."
+
+#: settings/qml/Main.qml:2453
+#, qt-format
+msgid "As scheduled (%1)"
+msgstr "По графику (%1)"
+
+#: settings/qml/Main.qml:2459
+msgid "Today is this day of the cycle"
+msgstr "Сегодня этот день цикла"
+
+#: settings/qml/Main.qml:2495
+msgid "Remove this day from the cycle"
+msgstr "Убрать этот день из цикла"
+
+#: settings/qml/Main.qml:2503
+msgid "Work pattern"
+msgstr "Режим работы"
+
+#: settings/qml/Main.qml:2508
+msgid "Custom pattern"
+msgstr "Свой график"
+
+#: settings/qml/Main.qml:2517
+msgid "Custom pattern: build the cycle below, day by day."
+msgstr "Свой график: соберите цикл ниже, день за днём."
+
+#: settings/qml/Main.qml:2522
+msgid "Cycle — click a day to change its type or to mark it as today"
+msgstr "Цикл — щёлкните день, чтобы сменить его тип или отметить как сегодняшний"
+
+#: settings/qml/Main.qml:2549
+msgid "today"
+msgstr "сегодня"
+
+#: settings/qml/Main.qml:2575
+msgid "Add a day to the cycle"
+msgstr "Добавить день в цикл"
+
+#: settings/qml/Main.qml:2581
+msgid "Click the day that is today and choose \"Today is this day of the cycle\"."
+msgstr "Щёлкните день, который сегодня, и выберите «Сегодня этот день цикла»."
+
+#: settings/qml/Main.qml:2588
+msgid "Working hours"
+msgstr "Рабочее время"
+
+#: settings/qml/Main.qml:2628
+msgid "Calendar — click a day for a swap, vacation, sick leave… (that day only)"
+msgstr "Календарь — щёлкните день для замены, отпуска, больничного… (только этот день)"
+
+#: settings/qml/Main.qml:2637
+#: common/shifts.h:186
+#: crates/wm-core/src/weather.rs:118
+msgid "Mon"
+msgstr "пн"
+
+#: settings/qml/Main.qml:2637
+#: common/shifts.h:186
+#: crates/wm-core/src/weather.rs:118
+msgid "Tue"
+msgstr "вт"
+
+#: settings/qml/Main.qml:2637
+#: common/shifts.h:186
+#: crates/wm-core/src/weather.rs:118
+msgid "Wed"
+msgstr "ср"
+
+#: settings/qml/Main.qml:2637
+#: common/shifts.h:186
+#: crates/wm-core/src/weather.rs:118
+msgid "Thu"
+msgstr "чт"
+
+#: settings/qml/Main.qml:2637
+#: common/shifts.h:186
+#: crates/wm-core/src/weather.rs:118
+msgid "Fri"
+msgstr "пт"
+
+#: settings/qml/Main.qml:2637
+#: common/shifts.h:186
+#: crates/wm-core/src/weather.rs:118
+msgid "Sat"
+msgstr "сб"
+
+#: settings/qml/Main.qml:2637
+#: common/shifts.h:186
+#: crates/wm-core/src/weather.rs:118
+msgid "Sun"
+msgstr "вс"
+
+#: settings/qml/Main.qml:2689
+#, qt-format
+msgid " (changed; scheduled: %1)"
+msgstr " (изменено; по графику: %1)"
+
+#: settings/qml/Main.qml:2703
+#, qt-format
+msgid "%1 %2.%3. — %4 (scheduled: %5)"
+msgstr "%1 %2.%3 — %4 (по графику: %5)"
+
+#: settings/qml/Main.qml:2717
+msgid "Advanced (cycle as text, first day)"
+msgstr "Дополнительно (цикл текстом, первый день)"
+
+#: settings/qml/Main.qml:2728
+msgid "Cycle"
+msgstr "Цикл"
+
+#: settings/qml/Main.qml:2732
+#, qt-format
+msgid "e.g. %1"
+msgstr "например, %1"
+
+#: settings/qml/Main.qml:2736
+msgid "First day of the cycle"
+msgstr "Первый день цикла"
+
+#: settings/qml/Main.qml:2741
+msgid "2026-11-28"
+msgstr "28.11.2026"
+
+#: settings/qml/Main.qml:2747
+#: settings/qml/Main.qml:2919
+msgid "✗ can't read this date"
+msgstr "✗ не удаётся прочитать дату"
+
+#: settings/qml/Main.qml:2754
+#, qt-format
+msgid "Codes: %1; anything else is shown as typed."
+msgstr "Обозначения: %1; всё остальное показывается как введено."
+
+#: settings/qml/Main.qml:2785
+msgid "+ Add tea"
+msgstr "+ Добавить чай"
+
+#: settings/qml/Main.qml:2790
+msgid "The widget has a button for each kind (up to 6). The timer survives restarts; when it ends you get a notification and a sound."
+msgstr "На виджете по кнопке на каждый сорт (не более 6). Таймер переживает перезапуск; по окончании придут уведомление и звук."
+
+#: settings/qml/Main.qml:2799
+msgid "Title"
+msgstr "Заголовок"
+
+#: settings/qml/Main.qml:2809
+msgid "Source"
+msgstr "Источник"
+
+#: settings/qml/Main.qml:2811
+msgid "Built-in quotes"
+msgstr "Встроенные цитаты"
+
+#: settings/qml/Main.qml:2817
+msgid "My file"
+msgstr "Мой файл"
+
+#: settings/qml/Main.qml:2829
+#, qt-format
+msgid "%1 lines in the file"
+msgstr "строк в файле: %1"
+
+#: settings/qml/Main.qml:2829
+msgid "the file is empty or missing (built-in quotes are used until then)"
+msgstr "файл пуст или отсутствует (до тех пор используются встроенные цитаты)"
+
+#: settings/qml/Main.qml:2833
+msgid "Open file…"
+msgstr "Открыть файл…"
+
+#: settings/qml/Main.qml:2840
+#, qt-format
+msgid "File: %1 — one line = one quote; the author (or the meaning, for a word of the day) goes after \" — \". That's also how you get a Word of the Day: change the title to \"Word of the day\"."
+msgstr "Файл: %1 — одна строка = одна цитата; автор (или значение, для слова дня) пишется после « — ». Так получается и слово дня: смените заголовок на «Слово дня»."
+
+#: settings/qml/Main.qml:2841
+msgid "About 55 proverbs and sayings of ancient authors; the same all day, the next one tomorrow."
+msgstr "Около 55 пословиц и мыслей античных авторов; одна и та же весь день, завтра следующая."
+
+#: settings/qml/Main.qml:2851
+msgid "Color"
+msgstr "Цвет"
+
+#: settings/qml/Main.qml:2853
+msgid "yellow"
+msgstr "жёлтый"
+
+#: settings/qml/Main.qml:2853
+msgid "green"
+msgstr "зелёный"
+
+#: settings/qml/Main.qml:2854
+msgid "blue"
+msgstr "синий"
+
+#: settings/qml/Main.qml:2854
+msgid "pink"
+msgstr "розовый"
+
+#: settings/qml/Main.qml:2855
+msgid "theme"
+msgstr "как в теме"
+
+#: settings/qml/Main.qml:2879
+msgid "The text lives in ~/.local/share/wavewm/note.txt — you can also edit it in an editor and the widget follows. Esc finishes typing."
+msgstr "Текст хранится в ~/.local/share/wavewm/note.txt — его можно править и в редакторе, виджет это отследит. Esc завершает ввод."
+
+#: settings/qml/Main.qml:2887
+msgid "Show completed tasks too (struck through, below open ones)"
+msgstr "Показывать и выполненные задачи (зачёркнутые, под открытыми)"
+
+#: settings/qml/Main.qml:2891
+msgid "Tasks live in ~/.local/share/wavewm/todo.json. On the widget: Enter adds, the circle completes, double-click edits, × deletes, \"Clear completed\" removes done ones."
+msgstr "Задачи хранятся в ~/.local/share/wavewm/todo.json. На виджете: Enter добавляет, кружок завершает, двойной щелчок изменяет, × удаляет, «Очистить выполненные» убирает готовые."
+
+#: settings/qml/Main.qml:2903
+msgid "e.g. New Year"
+msgstr "например, Новый год"
+
+#: settings/qml/Main.qml:2907
+msgid "Date and time"
+msgstr "Дата и время"
+
+#: settings/qml/Main.qml:2911
+msgid "2026-12-31 23:59 or 31.12.2026. 23:59"
+msgstr "2026-12-31 23:59 или 31.12.2026. 23:59"
+
+#: settings/qml/Main.qml:2918
+msgid "Without a time = midnight of that day."
+msgstr "Без времени = полночь этого дня."
+
+#: settings/qml/Main.qml:2929
+msgid "Desktop icons"
+msgstr "Значки на рабочем столе"
+
+#: settings/qml/Main.qml:2930
+msgid "Shows applications and files from the Desktop folder. Icons are drawn by wavewm-desktop, which the WM starts when you turn this on."
+msgstr "Показывает приложения и файлы из папки Desktop. Значки рисует wavewm-desktop, который WM запускает, когда вы это включаете."
+
+#: settings/qml/Main.qml:2932
+msgid "Icon theme"
+msgstr "Тема значков"
+
+#: settings/qml/Main.qml:2941
+msgid "Used for desktop icons and GTK applications (e.g. Papirus). Running applications pick it up after a restart."
+msgstr "Используется для значков на рабочем столе и в приложениях GTK (например, Papirus). Запущенные приложения применят её после перезапуска."
+
+#: settings/qml/Main.qml:2943
+msgid "Show icons"
+msgstr "Показывать значки"
+
+#: settings/qml/Main.qml:2956
+msgid "Aligned and locked"
+msgstr "Выровнены и закреплены"
+
+#: settings/qml/Main.qml:2956
+msgid "A grid, row by row. Icons can't be moved."
+msgstr "Сетка, строка за строкой. Значки нельзя перемещать."
+
+#: settings/qml/Main.qml:2957
+msgid "Free"
+msgstr "Свободно"
+
+#: settings/qml/Main.qml:2957
+msgid "Drag an icon wherever you like; the spot is remembered."
+msgstr "Перетащите значок куда угодно; место запоминается."
+
+#: settings/qml/Main.qml:2994
+msgid "Icon size"
+msgstr "Размер значков"
+
+#: settings/qml/Main.qml:3007
+msgid "~/Desktop (default)"
+msgstr "~/Desktop (по умолчанию)"
+
+#: settings/qml/Main.qml:3020
+msgid "The count and names apply right after \"Apply\". Windows on removed workspaces move to the last remaining one. Super+1…9 switch workspaces."
+msgstr "Количество и названия действуют сразу после «Применить». Окна с удалённых рабочих столов переходят на последний оставшийся. Super+1…9 переключают рабочие столы."
+
+#: settings/qml/Main.qml:3022
+msgid "Number of workspaces"
+msgstr "Количество рабочих столов"
+
+#: settings/qml/Main.qml:3034
+#: settings/src/shortcuts.cpp:178
+#, qt-format
+msgid "Workspace %1"
+msgstr "Рабочий стол %1"
+
+#: settings/qml/Main.qml:3047
+msgid "Qt and GTK applications"
+msgstr "Приложения Qt и GTK"
+
+#: settings/qml/Main.qml:3049
+msgid "The WM publishes the font, DPI, cursor and icons to GTK applications live (XSETTINGS)"
+msgstr "WM сразу передаёт приложениям GTK шрифт, DPI, курсор и значки (XSETTINGS)"
+
+#: settings/qml/Main.qml:3053
+msgid "Turn off if you already run xsettingsd or gnome-settings-daemon. With XSETTINGS, GTK applications follow changes right away, without a restart."
+msgstr "Выключите, если уже используете xsettingsd или gnome-settings-daemon. С XSETTINGS приложения GTK сразу следуют изменениям, без перезапуска."
+
+#: settings/qml/Main.qml:3055
+msgid "Qt application theme"
+msgstr "Тема приложений Qt"
+
+#: settings/qml/Main.qml:3064
+msgid "Applies to programs started after \"Apply\" (the WM passes them QT_QPA_PLATFORMTHEME). Needs the qt6ct package (and kvantum for Kvantum). The font and icons from these settings are also written to qt6ct.conf; Qt colors and style are chosen in qt6ct or Kvantum Manager."
+msgstr "Действует для программ, запущенных после «Применить» (WM передаёт им QT_QPA_PLATFORMTHEME). Нужен пакет qt6ct (и kvantum для Kvantum). Шрифт и значки из этих настроек записываются и в qt6ct.conf; цвета и стиль Qt выбираются в qt6ct или Kvantum Manager."
+
+#: settings/qml/Main.qml:3075
+msgid "Automatic"
+msgstr "Автоматически"
+
+#: settings/qml/Main.qml:3075
+#, qt-format
+msgid "Follow the system language (set by the installer or LANG). Currently: %1"
+msgstr "Как язык системы (задаётся установщиком или LANG). Сейчас: %1"
+
+#: settings/qml/Main.qml:3082
+msgid "Language of WaveWM: settings, desktop, menus, launcher, lock screen and notifications. The settings window switches right away; the rest after \"Apply\"."
+msgstr "Язык WaveWM: настройки, рабочий стол, меню, запуск, экран блокировки и уведомления. Окно настроек переключается сразу, остальное — после «Применить»."
+
+#: settings/qml/Main.qml:3143
+msgid "For distributions and installers"
+msgstr "Для дистрибутивов и установщиков"
+
+#: settings/qml/Main.qml:3146
+#, qt-format
+msgid "With <b>Automatic</b>, WaveWM uses the language from <tt>/etc/xdg/wavewm/appearance.toml</tt> (<tt>language = \"sr@latin\"</tt>) if present, otherwise the system locale (<tt>LANG</tt>, set by installers such as Calamares). Available codes: %1."
+msgstr "При значении <b>Автоматически</b> WaveWM берёт язык из <tt>/etc/xdg/wavewm/appearance.toml</tt> (<tt>language = \"ru\"</tt>), если файл есть, иначе — язык системы (<tt>LANG</tt>, его задают установщики, например Calamares). Доступные коды: %1."
+
+#: settings/qml/Main.qml:3169
+msgid "Apply"
+msgstr "Применить"
+
+#: settings/qml/Main.qml:3177
+msgid "Choose the icons folder"
+msgstr "Выберите папку со значками"
+
+#: settings/qml/Main.qml:3183
+msgid "Choose the screenshots folder"
+msgstr "Выберите папку для снимков"
+
+#: settings/qml/Main.qml:3189
+msgid "Choose a wallpapers folder"
+msgstr "Выберите папку с обоями"
+
+#: settings/qml/Main.qml:3195
+msgid "Choose a wallpaper image"
+msgstr "Выберите изображение для обоев"
+
+#: settings/qml/Main.qml:3196
+msgid "Images (*.png *.jpg *.jpeg *.webp *.bmp)"
+msgstr "Изображения (*.png *.jpg *.jpeg *.webp *.bmp)"
+
+#: settings/qml/Main.qml:3209
+msgid "Unapplied changes"
+msgstr "Изменения не применены"
+
+#: settings/qml/Main.qml:3214
+msgid "You changed settings but didn't click \"Apply\". Save them before closing?"
+msgstr "Вы изменили настройки, но не нажали «Применить». Сохранить их перед закрытием?"
+
+#: settings/qml/Main.qml:3220
+msgid "Discard"
+msgstr "Отбросить"
+
+#: settings/qml/Main.qml:3222
+msgid "Apply and close"
+msgstr "Применить и закрыть"
+
+#: settings/src/backend.cpp:570
+#: settings/src/backend.cpp:698
+#, qt-format
+msgid "Save failed: %1"
+msgstr "Ошибка сохранения: %1"
+
+#: settings/src/backend.cpp:688
+#, qt-format
+msgid "Cannot create the folder for %1"
+msgstr "Не удаётся создать папку для %1"
+
+#: settings/src/backend.cpp:704
+#, qt-format
+msgid "Saved to %1"
+msgstr "Сохранено в %1"
+
+#: settings/src/backend.cpp:718
+msgid "Saved, but the window manager was not notified (needs xprop and a running WaveWM). Restart the WM or press the reload shortcut."
+msgstr "Сохранено, но оконный менеджер не уведомлён (нужны xprop и запущенный WaveWM). Перезапустите WM или нажмите сочетание для перезагрузки."
+
+#: settings/src/backend.cpp:721
+msgid "Applied"
+msgstr "Применено"
+
+#: settings/src/backend.cpp:727
+msgid "Reverted to the saved state"
+msgstr "Возвращено сохранённое состояние"
+
+#: settings/src/backend.cpp:790
+msgid "“Applications” submenu with categories"
+msgstr "Подменю «Приложения» с категориями"
+
+#: settings/src/backend.cpp:791
+msgid "Application categories (Graphics, Internet, Office…)"
+msgstr "Категории приложений (Графика, Интернет, Офис…)"
+
+#: settings/src/backend.cpp:792
+msgid "automatic, from installed applications"
+msgstr "автоматически, из установленных приложений"
+
+#: settings/src/backend.cpp:990
+msgid "No shortcut"
+msgstr "Без сочетания"
+
+#: settings/src/backend.cpp:1001
+msgid "(default)"
+msgstr "(по умолчанию)"
+
+#: settings/src/backend.cpp:1079
+msgid "Run a program"
+msgstr "Запустить программу"
+
+#: settings/src/backend.cpp:1080
+#: settings/src/shortcuts.cpp:180
+msgid "Default terminal"
+msgstr "Терминал по умолчанию"
+
+#: settings/src/backend.cpp:1080
+#: settings/src/shortcuts.cpp:181
+msgid "Default web browser"
+msgstr "Браузер по умолчанию"
+
+#: settings/src/backend.cpp:1081
+#: settings/src/shortcuts.cpp:182
+msgid "Default file manager"
+msgstr "Файловый менеджер по умолчанию"
+
+#: settings/src/backend.cpp:1081
+#: settings/src/shortcuts.cpp:183
+msgid "Close window"
+msgstr "Закрыть окно"
+
+#: settings/src/backend.cpp:1082
+#: settings/src/shortcuts.cpp:184
+msgid "Minimize window"
+msgstr "Свернуть окно"
+
+#: settings/src/backend.cpp:1082
+#: settings/src/shortcuts.cpp:185
+msgid "Maximize window"
+msgstr "Развернуть окно"
+
+#: settings/src/backend.cpp:1083
+#: settings/src/shortcuts.cpp:186
+msgid "On all workspaces (toggle)"
+msgstr "На всех рабочих столах (вкл./выкл.)"
+
+#: settings/src/backend.cpp:1084
+#: settings/src/shortcuts.cpp:187
+msgid "Fullscreen"
+msgstr "Во весь экран"
+
+#: settings/src/backend.cpp:1084
+msgid "Go to workspace"
+msgstr "Перейти на рабочий стол"
+
+#: settings/src/backend.cpp:1085
+msgid "Move window to workspace"
+msgstr "Переместить окно на рабочий стол"
+
+#: settings/src/backend.cpp:1085
+#: settings/src/shortcuts.cpp:188
+msgid "Window switcher"
+msgstr "Переключатель окон"
+
+#: settings/src/backend.cpp:1086
+#: settings/src/shortcuts.cpp:192
+msgid "Application launcher"
+msgstr "Запуск приложений"
+
+#: settings/src/backend.cpp:1086
+#: settings/src/shortcuts.cpp:193
+msgid "Reload theme"
+msgstr "Перезагрузить тему"
+
+#: settings/src/backend.cpp:1087
+#: settings/src/shortcuts.cpp:196
+msgid "Window to the left half"
+msgstr "Окно на левую половину"
+
+#: settings/src/backend.cpp:1087
+#: settings/src/shortcuts.cpp:197
+msgid "Window to the right half"
+msgstr "Окно на правую половину"
+
+#: settings/src/backend.cpp:1088
+#: settings/src/shortcuts.cpp:198
+msgid "Maximize (Super+Up)"
+msgstr "Развернуть (Super+Вверх)"
+
+#: settings/src/backend.cpp:1088
+#: settings/src/shortcuts.cpp:199
+msgid "Restore / minimize (Super+Down)"
+msgstr "Восстановить / свернуть (Super+Вниз)"
+
+#: settings/src/backend.cpp:1089
+#: settings/src/shortcuts.cpp:200
+msgid "Window to the top-left corner"
+msgstr "Окно в левый верхний угол"
+
+#: settings/src/backend.cpp:1089
+#: settings/src/shortcuts.cpp:201
+msgid "Window to the top-right corner"
+msgstr "Окно в правый верхний угол"
+
+#: settings/src/backend.cpp:1090
+#: settings/src/shortcuts.cpp:202
+msgid "Window to the bottom-left corner"
+msgstr "Окно в левый нижний угол"
+
+#: settings/src/backend.cpp:1090
+#: settings/src/shortcuts.cpp:203
+msgid "Window to the bottom-right corner"
+msgstr "Окно в правый нижний угол"
+
+#: settings/src/backend.cpp:1091
+#: settings/src/shortcuts.cpp:204
+msgid "Next workspace"
+msgstr "Следующий рабочий стол"
+
+#: settings/src/backend.cpp:1091
+#: settings/src/shortcuts.cpp:205
+msgid "Previous workspace"
+msgstr "Предыдущий рабочий стол"
+
+#: settings/src/backend.cpp:1092
+#: settings/src/shortcuts.cpp:195
+#: common/menu_defaults.h:13
+msgid "Log out"
+msgstr "Выйти из сеанса"
+
+#: settings/src/backend.cpp:1182
+#: crates/wm-notify/src/main.rs:578
+msgid "WaveWM notifications"
+msgstr "Уведомления WaveWM"
+
+#: settings/src/backend.cpp:1183
+msgid "This is what a test notification looks like."
+msgstr "Так выглядит тестовое уведомление."
+
+#: settings/src/backend.cpp:1200
+#: settings/src/backend.cpp:1214
+msgid "wavewm not found"
+msgstr "wavewm не найден"
+
+#: settings/src/backend.cpp:1206
+#, qt-format
+msgid "Now: from WavePanel — %1%2"
+msgstr "Сейчас: из WavePanel — %1%2"
+
+#: settings/src/backend.cpp:1208
+#, qt-format
+msgid "Now: from these settings — %1"
+msgstr "Сейчас: из этих настроек — %1"
+
+#: settings/src/backend.cpp:1209
+msgid "Now: no location set (WavePanel has none and no city is entered here)"
+msgstr "Сейчас: местоположение не задано (в WavePanel его нет, а город здесь не введён)"
+
+#: settings/src/backend.cpp:1215
+msgid "Downloading…"
+msgstr "Загрузка…"
+
+#: settings/src/backend.cpp:1266
+msgid "All pictures"
+msgstr "Все изображения"
+
+#: settings/src/defaultapps.cpp:12
+#: common/menu_defaults.h:12
+msgid "Terminal"
+msgstr "Терминал"
+
+#: settings/src/defaultapps.cpp:13
+msgid "Web browser"
+msgstr "Веб-браузер"
+
+#: settings/src/defaultapps.cpp:16
+msgid "File manager"
+msgstr "Файловый менеджер"
+
+#: settings/src/defaultapps.cpp:18
+msgid "Email"
+msgstr "Электронная почта"
+
+#: settings/src/defaultapps.cpp:20
+msgid "Torrent"
+msgstr "Торрент"
+
+#: settings/src/defaultapps.cpp:22
+msgid "Music (audio files)"
+msgstr "Музыка (аудиофайлы)"
+
+#: settings/src/defaultapps.cpp:27
+msgid "Video"
+msgstr "Видео"
+
+#: settings/src/defaultapps.cpp:31
+msgid "Images"
+msgstr "Изображения"
+
+#: settings/src/defaultapps.cpp:35
+msgid "Text editor"
+msgstr "Текстовый редактор"
+
+#: settings/src/defaultapps.cpp:38
+msgid "PDF documents"
+msgstr "Документы PDF"
+
+#: settings/src/defaultapps.cpp:40
+msgid "Archives (zip, tar, 7z…)"
+msgstr "Архивы (zip, tar, 7z…)"
+
+#: settings/src/shortcuts.cpp:84
+msgid "Type or record a key combination."
+msgstr "Введите или запишите сочетание клавиш."
+
+#: settings/src/shortcuts.cpp:88
+#, qt-format
+msgid "Unknown modifier “%1” (allowed: Super, Ctrl, Alt, Shift)."
+msgstr "Неизвестный модификатор «%1» (допустимы: Super, Ctrl, Alt, Shift)."
+
+#: settings/src/shortcuts.cpp:91
+#, qt-format
+msgid "The WM does not support the key “%1” in shortcuts."
+msgstr "WM не поддерживает клавишу «%1» в сочетаниях."
+
+#: settings/src/shortcuts.cpp:94
+msgid "Add at least one modifier (Super, Ctrl or Alt); a bare key would block typing."
+msgstr "Добавьте хотя бы один модификатор (Super, Ctrl или Alt); одна клавиша помешала бы набору текста."
+
+#: settings/src/shortcuts.cpp:98
+msgid "Enter the command to run."
+msgstr "Введите команду для запуска."
+
+#: settings/src/shortcuts.cpp:102
+#, qt-format
+msgid "Unknown action “%1”."
+msgstr "Неизвестное действие «%1»."
+
+#: settings/src/shortcuts.cpp:177
+#, qt-format
+msgid "Run: %1"
+msgstr "Запустить: %1"
+
+#: settings/src/shortcuts.cpp:179
+#, qt-format
+msgid "Move window to workspace %1"
+msgstr "Переместить окно на рабочий стол %1"
+
+#: settings/src/shortcuts.cpp:189
+msgid "Windows of the same application (Alt+`)"
+msgstr "Окна того же приложения (Alt+`)"
+
+#: settings/src/shortcuts.cpp:190
+msgid "Show desktop (hide/restore all windows)"
+msgstr "Показать рабочий стол (скрыть/вернуть все окна)"
+
+#: settings/src/shortcuts.cpp:191
+#: crates/wm-core/src/runner/model.rs:200
+msgid "Lock screen"
+msgstr "Заблокировать экран"
+
+#: settings/src/shortcuts.cpp:194
+msgid "Next wallpaper"
+msgstr "Следующие обои"
+
+#: settings/src/shortcuts.cpp:206
+msgid "Screenshot: choose in a dialog"
+msgstr "Снимок экрана: выбор в окне"
+
+#: settings/src/shortcuts.cpp:207
+msgid "Screenshot of the whole screen"
+msgstr "Снимок всего экрана"
+
+#: settings/src/shortcuts.cpp:208
+msgid "Screenshot of the active window"
+msgstr "Снимок активного окна"
+
+#: settings/src/shortcuts.cpp:209
+msgid "Screenshot of an area (select with the mouse)"
+msgstr "Снимок области (выбор мышью)"
+
+#: settings/src/shortcuts.cpp:210
+msgid "Screen recording: whole screen (toggle)"
+msgstr "Запись экрана: весь экран (вкл./выкл.)"
+
+#: settings/src/shortcuts.cpp:211
+msgid "Screen recording: active window (toggle)"
+msgstr "Запись экрана: активное окно (вкл./выкл.)"
+
+#: settings/src/shortcuts.cpp:212
+msgid "Screen recording: area (toggle)"
+msgstr "Запись экрана: область (вкл./выкл.)"
+
+#: desktop/qml/Desktop.qml:431
+msgid "Drag to move the widget"
+msgstr "Перетащите, чтобы переместить виджет"
+
+#: desktop/qml/Desktop.qml:447
+#: crates/wm-lock/src/clock.rs:34
+msgid "Sunday"
+msgstr "Воскресенье"
+
+#: desktop/qml/Desktop.qml:447
+#: crates/wm-lock/src/clock.rs:34
+msgid "Monday"
+msgstr "Понедельник"
+
+#: desktop/qml/Desktop.qml:447
+#: crates/wm-lock/src/clock.rs:34
+msgid "Tuesday"
+msgstr "Вторник"
+
+#: desktop/qml/Desktop.qml:447
+#: crates/wm-lock/src/clock.rs:34
+msgid "Wednesday"
+msgstr "Среда"
+
+#: desktop/qml/Desktop.qml:447
+#: crates/wm-lock/src/clock.rs:34
+msgid "Thursday"
+msgstr "Четверг"
+
+#: desktop/qml/Desktop.qml:447
+#: crates/wm-lock/src/clock.rs:34
+msgid "Friday"
+msgstr "Пятница"
+
+#: desktop/qml/Desktop.qml:447
+#: crates/wm-lock/src/clock.rs:34
+msgid "Saturday"
+msgstr "Суббота"
+
+#: desktop/qml/Desktop.qml:448
+#: crates/wm-lock/src/clock.rs:35
+msgid "January"
+msgstr "января"
+
+#: desktop/qml/Desktop.qml:448
+#: crates/wm-lock/src/clock.rs:35
+msgid "February"
+msgstr "февраля"
+
+#: desktop/qml/Desktop.qml:448
+#: crates/wm-lock/src/clock.rs:35
+msgid "March"
+msgstr "марта"
+
+#: desktop/qml/Desktop.qml:448
+#: crates/wm-lock/src/clock.rs:35
+msgid "April"
+msgstr "апреля"
+
+#: desktop/qml/Desktop.qml:448
+#: crates/wm-lock/src/clock.rs:35
+msgid "May"
+msgstr "мая"
+
+#: desktop/qml/Desktop.qml:448
+#: crates/wm-lock/src/clock.rs:35
+msgid "June"
+msgstr "июня"
+
+#: desktop/qml/Desktop.qml:448
+#: crates/wm-lock/src/clock.rs:35
+msgid "July"
+msgstr "июля"
+
+#: desktop/qml/Desktop.qml:448
+#: crates/wm-lock/src/clock.rs:36
+msgid "August"
+msgstr "августа"
+
+#: desktop/qml/Desktop.qml:448
+#: crates/wm-lock/src/clock.rs:36
+msgid "September"
+msgstr "сентября"
+
+#: desktop/qml/Desktop.qml:448
+#: crates/wm-lock/src/clock.rs:36
+msgid "October"
+msgstr "октября"
+
+#: desktop/qml/Desktop.qml:448
+#: crates/wm-lock/src/clock.rs:36
+msgid "November"
+msgstr "ноября"
+
+#: desktop/qml/Desktop.qml:448
+#: crates/wm-lock/src/clock.rs:36
+msgid "December"
+msgstr "декабря"
+
+#: desktop/qml/Desktop.qml:464
+#: crates/wm-lock/src/clock.rs:44
+#, qt-format
+msgid "%1, %3 %2"
+msgstr "%1, %2 %3"
+
+#: desktop/qml/Desktop.qml:486
+#, qt-format
+msgid "%1 min ago"
+msgstr "%1 мин назад"
+
+#: desktop/qml/Desktop.qml:487
+#, qt-format
+msgid "%1 h ago"
+msgstr "%1 ч назад"
+
+#: desktop/qml/Desktop.qml:504
+msgid "Weather: waiting for data…\nNeeds internet and a city (Settings → Weather or WavePanel). Click to refresh."
+msgstr "Погода: жду данные…\nНужны интернет и город (Настройки → Погода или WavePanel). Щелчок обновляет."
+
+#: desktop/qml/Desktop.qml:547
+#, qt-format
+msgid "feels like %1"
+msgstr "ощущается как %1"
+
+#: desktop/qml/Desktop.qml:580
+#, qt-format
+msgid "Data from %1 (offline?)"
+msgstr "Данные от %1 (нет сети?)"
+
+#: desktop/qml/Desktop.qml:675
+msgid "Pomodoro · work"
+msgstr "Помодоро · работа"
+
+#: desktop/qml/Desktop.qml:682
+#, qt-format
+msgid "round %1/%2 · today %3"
+msgstr "круг %1/%2 · сегодня %3"
+
+#: desktop/qml/Desktop.qml:708
+msgid "Pause"
+msgstr "Пауза"
+
+#: desktop/qml/Desktop.qml:708
+msgid "Resume"
+msgstr "Продолжить"
+
+#: desktop/qml/Desktop.qml:708
+msgid "Start"
+msgstr "Старт"
+
+#: desktop/qml/Desktop.qml:709
+msgid "Skip"
+msgstr "Пропустить"
+
+#: desktop/qml/Desktop.qml:710
+msgid "Reset"
+msgstr "Сброс"
+
+#: desktop/qml/Desktop.qml:758
+msgid "It's here!"
+msgstr "Наступило!"
+
+#: desktop/qml/Desktop.qml:786
+msgid "Set a date in Settings → Widgets"
+msgstr "Задайте дату в Настройки → Виджеты"
+
+#: desktop/qml/Desktop.qml:815
+msgid "Add cities in Settings → Widgets."
+msgstr "Добавьте города в Настройки → Виджеты."
+
+#: desktop/qml/Desktop.qml:835
+msgid "tomorrow"
+msgstr "завтра"
+
+#: desktop/qml/Desktop.qml:835
+msgid "yesterday"
+msgstr "вчера"
+
+#: desktop/qml/Desktop.qml:859
+#, qt-format
+msgid "changed, planned: %1"
+msgstr "изменено, по графику: %1"
+
+#: desktop/qml/Desktop.qml:879
+msgid "Enter your rotation and start day in Settings → Widgets."
+msgstr "Введите график смен и начальный день в Настройки → Виджеты."
+
+#: desktop/qml/Desktop.qml:897
+#, qt-format
+msgid "Today: %1"
+msgstr "Сегодня: %1"
+
+#: desktop/qml/Desktop.qml:906
+#, qt-format
+msgid "Tomorrow: %1"
+msgstr "Завтра: %1"
+
+#: desktop/qml/Desktop.qml:983
+#: desktop/src/desktopbackend.cpp:61
+#: desktop/src/widgets.cpp:511
+msgid "Tea"
+msgstr "Чай"
+
+#: desktop/qml/Desktop.qml:1025
+msgid "Add teas in Settings → Widgets."
+msgstr "Добавьте сорта чая в Настройки → Виджеты."
+
+#: desktop/qml/Desktop.qml:1092
+msgid "click = next"
+msgstr "щелчок = следующая"
+
+#: desktop/qml/Desktop.qml:1098
+#, qt-format
+msgid "“%1”"
+msgstr "«%1»"
+
+#: desktop/qml/Desktop.qml:1137
+msgid "Esc = done"
+msgstr "Esc = готово"
+
+#: desktop/qml/Desktop.qml:1157
+msgid "Click and type…"
+msgstr "Щёлкните и пишите…"
+
+#: desktop/qml/Desktop.qml:1197
+msgid "To-do"
+msgstr "Задачи"
+
+#: desktop/qml/Desktop.qml:1204
+#, qt-format
+msgid "%n open"
+msgid_plural "%n open"
+msgstr[0] "%n открытая"
+msgstr[1] "%n открытые"
+msgstr[2] "%n открытых"
+
+#: desktop/qml/Desktop.qml:1205
+#, qt-format
+msgid "%n done"
+msgid_plural "%n done"
+msgstr[0] "%n выполненная"
+msgstr[1] "%n выполненные"
+msgstr[2] "%n выполненных"
+
+#: desktop/qml/Desktop.qml:1213
+msgid "All done."
+msgstr "Всё сделано."
+
+#: desktop/qml/Desktop.qml:1213
+msgid "No tasks yet. Add the first one below."
+msgstr "Задач пока нет. Добавьте первую ниже."
+
+#: desktop/qml/Desktop.qml:1311
+msgid "+ New task (Enter)"
+msgstr "+ Новая задача (Enter)"
+
+#: desktop/qml/Desktop.qml:1329
+msgid "Clear completed"
+msgstr "Очистить выполненные"
+
+#: desktop/qml/Desktop.qml:1358
+#: crates/wm-capture/src/main.rs:204
+msgid "Type"
+msgstr "Тип"
+
+#: desktop/qml/Desktop.qml:1359
+msgid "MIME"
+msgstr "MIME"
+
+#: desktop/qml/Desktop.qml:1361
+#: crates/wm-core/src/runner/model.rs:316
+msgid "File"
+msgstr "Файл"
+
+#: desktop/qml/Desktop.qml:1362
+msgid "Points to"
+msgstr "Указывает на"
+
+#: desktop/qml/Desktop.qml:1364
+msgid "Contains"
+msgstr "Содержит"
+
+#: desktop/qml/Desktop.qml:1366
+#: crates/wm-core/src/runner/model.rs:343
+#: crates/wm-core/src/runner/model.rs:347
+msgid "Command"
+msgstr "Команда"
+
+#: desktop/qml/Desktop.qml:1367
+msgid "Description"
+msgstr "Описание"
+
+#: desktop/qml/Desktop.qml:1368
+msgid "In terminal"
+msgstr "В терминале"
+
+#: desktop/qml/Desktop.qml:1370
+msgid "Modified"
+msgstr "Изменён"
+
+#: desktop/qml/Desktop.qml:1371
+msgid "Created"
+msgstr "Создан"
+
+#: desktop/qml/Desktop.qml:1372
+msgid "Accessed"
+msgstr "Открыт"
+
+#: desktop/qml/Desktop.qml:1373
+msgid "Owner"
+msgstr "Владелец"
+
+#: desktop/qml/Desktop.qml:1374
+msgid "Permissions"
+msgstr "Права доступа"
+
+#: desktop/qml/Desktop.qml:1378
+#, qt-format
+msgid "Properties — %1"
+msgstr "Свойства — %1"
+
+#: desktop/qml/Desktop.qml:1446
+msgid "Press Enter in the field to rename"
+msgstr "Enter в поле переименовывает"
+
+#: desktop/qml/Desktop.qml:1493
+msgid "Allow launching (I trust this launcher)"
+msgstr "Разрешить запуск (я доверяю этому ярлыку)"
+
+#: desktop/qml/Desktop.qml:1494
+msgid "Allow executing the file as a program"
+msgstr "Разрешить выполнение файла как программы"
+
+#: desktop/qml/Desktop.qml:1502
+msgid "The permission can't be changed."
+msgstr "Права нельзя изменить."
+
+#: desktop/qml/Desktop.qml:1511
+#: crates/wm-core/src/wm/pointer.rs:256
+msgid "Close"
+msgstr "Закрыть"
+
+#: desktop/qml/Polkit.qml:11
+msgid "Authentication required — WaveWM"
+msgstr "Требуется подтверждение — WaveWM"
+
+#: desktop/qml/Polkit.qml:229
+msgid "Requested by: "
+msgstr "Запросил:"
+
+#: desktop/qml/Polkit.qml:252
+msgid "Checking…"
+msgstr "Проверка…"
+
+#: desktop/qml/Polkit.qml:252
+#: desktop/src/polkithelpers.cpp:54
+msgid "Password"
+msgstr "Пароль"
+
+#: desktop/qml/Polkit.qml:282
+#: crates/wm-lock/src/view.rs:239
+msgid "Checking the password…"
+msgstr "Проверка пароля…"
+
+#: desktop/qml/Polkit.qml:283
+#: crates/wm-lock/src/view.rs:240
+msgid "⇪  Caps Lock is on"
+msgstr "⇪  Включён Caps Lock"
+
+#: desktop/qml/Polkit.qml:285
+msgid "Administrator authentication required"
+msgstr "Требуется подтверждение администратора"
+
+#: desktop/qml/Polkit.qml:291
+msgid "⇪ Caps Lock"
+msgstr "⇪ Caps Lock"
+
+#: desktop/qml/Polkit.qml:311
+msgid "Authenticate"
+msgstr "Подтвердить"
+
+#: desktop/qml/Polkit.qml:327
+msgid "Enter confirms  ·  Esc cancels"
+msgstr "Enter подтверждает  ·  Esc отменяет"
+
+#: desktop/qml/Polkit.qml:327
+#, qt-format
+msgid "  ·  %1 more waiting"
+msgstr "  ·  ещё в очереди: %1"
+
+#: desktop/src/desktopbackend.cpp:400
+#, qt-format
+msgid "Open all (%1)"
+msgstr "Открыть все (%1)"
+
+#: desktop/src/desktopbackend.cpp:401
+#, qt-format
+msgid "Move to trash (%1)"
+msgstr "Переместить в корзину (%1)"
+
+#: desktop/src/desktopbackend.cpp:408
+msgid "Allow launching"
+msgstr "Разрешить запуск"
+
+#: desktop/src/desktopbackend.cpp:413
+msgid "Open"
+msgstr "Открыть"
+
+#: desktop/src/desktopbackend.cpp:415
+msgid "Rename…  (F2)"
+msgstr "Переименовать…  (F2)"
+
+#: desktop/src/desktopbackend.cpp:417
+msgid "Move to trash"
+msgstr "Переместить в корзину"
+
+#: desktop/src/desktopbackend.cpp:419
+msgid "Properties"
+msgstr "Свойства"
+
+#: desktop/src/desktopbackend.cpp:516
+msgid "The icon no longer exists."
+msgstr "Значка больше нет."
+
+#: desktop/src/desktopbackend.cpp:518
+msgid "The name cannot be empty."
+msgstr "Имя не может быть пустым."
+
+#: desktop/src/desktopbackend.cpp:523
+msgid "The name cannot contain a line break."
+msgstr "Имя не может содержать перевод строки."
+
+#: desktop/src/desktopbackend.cpp:525
+msgid "The file cannot be read."
+msgstr "Не удаётся прочитать файл."
+
+#: desktop/src/desktopbackend.cpp:530
+msgid "Writing failed (no permission?)."
+msgstr "Не удалось записать (нет прав?)."
+
+#: desktop/src/desktopbackend.cpp:534
+msgid "The name cannot contain “/”."
+msgstr "Имя не может содержать «/»."
+
+#: desktop/src/desktopbackend.cpp:535
+msgid "That name is not allowed."
+msgstr "Такое имя недопустимо."
+
+#: desktop/src/desktopbackend.cpp:539
+#, qt-format
+msgid "“%1” already exists."
+msgstr "«%1» уже существует."
+
+#: desktop/src/desktopbackend.cpp:540
+msgid "Renaming failed (no permission?)."
+msgstr "Не удалось переименовать (нет прав?)."
+
+#: desktop/src/desktopbackend.cpp:576
+msgid "yyyy-MM-dd HH:mm"
+msgstr "dd.MM.yyyy HH:mm"
+
+#: desktop/src/desktopbackend.cpp:621
+#, qt-format
+msgid "%1 files, %2 folders"
+msgstr "файлов: %1, папок: %2"
+
+#: desktop/src/desktopbackend.cpp:622
+#: desktop/src/desktopbackend.cpp:623
+#, qt-format
+msgid "more than %1"
+msgstr "больше %1"
+
+#: desktop/src/desktopbackend.cpp:626
+msgid "Application launcher (.desktop)"
+msgstr "Ярлык приложения (.desktop)"
+
+#: desktop/src/desktopbackend.cpp:901
+msgid "Green"
+msgstr "Зелёный"
+
+#: desktop/src/desktopbackend.cpp:901
+msgid "Black"
+msgstr "Чёрный"
+
+#: desktop/src/desktopbackend.cpp:901
+msgid "Herbal"
+msgstr "Травяной"
+
+#: desktop/src/desktopbackend.cpp:901
+msgid "White"
+msgstr "Белый"
+
+#: desktop/src/menuitems.cpp:23
+msgid "Application categories"
+msgstr "Категории приложений"
+
+#: desktop/src/menuitems.cpp:84
+msgid "Graphics"
+msgstr "Графика"
+
+#: desktop/src/menuitems.cpp:85
+msgid "Games"
+msgstr "Игры"
+
+#: desktop/src/menuitems.cpp:86
+msgid "Internet"
+msgstr "Интернет"
+
+#: desktop/src/menuitems.cpp:87
+msgid "Office"
+msgstr "Офис"
+
+#: desktop/src/menuitems.cpp:88
+msgid "Multimedia"
+msgstr "Мультимедиа"
+
+#: desktop/src/menuitems.cpp:89
+msgid "Science"
+msgstr "Наука"
+
+#: desktop/src/menuitems.cpp:90
+msgid "Education"
+msgstr "Образование"
+
+#: desktop/src/menuitems.cpp:91
+msgid "Preferences"
+msgstr "Параметры"
+
+#: desktop/src/menuitems.cpp:92
+msgid "Accessories"
+msgstr "Стандартные"
+
+#: desktop/src/menuitems.cpp:93
+msgid "Development"
+msgstr "Разработка"
+
+#: desktop/src/menuitems.cpp:134
+msgid "Other"
+msgstr "Прочее"
+
+#: desktop/src/polkitagent.cpp:56
+#, qt-format
+msgid "no logind session for this process (%1)"
+msgstr "нет сеанса logind для этого процесса (%1)"
+
+#: desktop/src/polkitagent.cpp:64
+msgid "unknown error"
+msgstr "неизвестная ошибка"
+
+#: desktop/src/polkitagent.cpp:242
+#: desktop/src/polkitagent.cpp:244
+#: desktop/src/polkithelpers.cpp:55
+msgid "Wrong password"
+msgstr "Неверный пароль"
+
+#: desktop/src/polkitagent.cpp:243
+#: crates/wm-lock/src/view.rs:236
+#, qt-format
+msgid "Wrong password (%1×)"
+msgstr "Неверный пароль (%1×)"
+
+#: desktop/src/polkitagent.cpp:254
+msgid "Could not verify (polkit-agent-helper-1). Confirm to try again, or cancel."
+msgstr "Проверка невозможна (polkit-agent-helper-1). Подтвердите, чтобы попробовать снова, или отмените."
+
+#: desktop/src/polkithelpers.cpp:57
+#, qt-format
+msgid "The account is temporarily locked after too many failed attempts: %1"
+msgstr "Учётная запись временно заблокирована после слишком многих неудачных попыток: %1"
+
+#: desktop/src/widgets.cpp:224
+msgid "Pomodoro: break"
+msgstr "Помодоро: перерыв"
+
+#: desktop/src/widgets.cpp:225
+#, qt-format
+msgid "Work session %1 done. %2: %3 min."
+msgstr "Рабочая сессия %1 завершена. %2: %3 мин."
+
+#: desktop/src/widgets.cpp:236
+msgid "Pomodoro: back to work"
+msgstr "Помодоро: пора за работу"
+
+#: desktop/src/widgets.cpp:237
+#, qt-format
+msgid "The break is over. Click “Start” for work session %1 (%2 min)."
+msgstr "Перерыв окончен. Нажмите «Старт» для рабочей сессии %1 (%2 мин)."
+
+#: desktop/src/widgets.cpp:475
+msgid "same time"
+msgstr "то же время"
+
+#: desktop/src/widgets.cpp:533
+#, qt-format
+msgid "%1 is ready"
+msgstr "Готово: %1"
+
+#: desktop/src/widgets.cpp:533
+msgid "Take out the tea bag (or strainer) — enjoy!"
+msgstr "Выньте пакетик (или ситечко) — приятного чаепития!"
+
+#: desktop/src/widgets.cpp:548
+msgid "The early bird catches the worm. — proverb"
+msgstr "Кто рано встаёт, тому Бог подаёт. — пословица"
+
+#: desktop/src/widgets.cpp:549
+msgid "No pain, no gain. — proverb"
+msgstr "Без труда не выловишь и рыбку из пруда. — пословица"
+
+#: desktop/src/widgets.cpp:550
+msgid "Still waters run deep. — proverb"
+msgstr "В тихом омуте черти водятся. — пословица"
+
+#: desktop/src/widgets.cpp:551
+msgid "Little by little, a little becomes a lot. — proverb"
+msgstr "С миру по нитке — голому рубашка. — пословица"
+
+#: desktop/src/widgets.cpp:552
+msgid "Never put off till tomorrow what you can do today. — proverb"
+msgstr "Не откладывай на завтра то, что можно сделать сегодня. — пословица"
+
+#: desktop/src/widgets.cpp:553
+msgid "A word to the wise is enough. — proverb"
+msgstr "Умному достаточно одного слова. — пословица"
+
+#: desktop/src/widgets.cpp:554
+msgid "The higher you fly, the harder you fall. — proverb"
+msgstr "Высоко летать — низко падать. — пословица"
+
+#: desktop/src/widgets.cpp:555
+msgid "Patience is a virtue. — proverb"
+msgstr "Терпение и труд всё перетрут. — пословица"
+
+#: desktop/src/widgets.cpp:556
+msgid "A good name travels far, a bad one farther. — proverb"
+msgstr "Добрая слава лежит, а худая бежит. — пословица"
+
+#: desktop/src/widgets.cpp:557
+msgid "He who laughs last laughs best. — proverb"
+msgstr "Хорошо смеётся тот, кто смеётся последним. — пословица"
+
+#: desktop/src/widgets.cpp:558
+msgid "All in good time. — proverb"
+msgstr "Всему своё время. — пословица"
+
+#: desktop/src/widgets.cpp:559
+msgid "Work is the best remedy. — proverb"
+msgstr "Работа — лучшее лекарство. — пословица"
+
+#: desktop/src/widgets.cpp:560
+msgid "He who digs a pit for others falls into it himself. — proverb"
+msgstr "Не рой другому яму — сам в неё попадёшь. — пословица"
+
+#: desktop/src/widgets.cpp:561
+msgid "Where there's a will, there's a way. — proverb"
+msgstr "Где хотение, там и умение. — пословица"
+
+#: desktop/src/widgets.cpp:562
+msgid "Measure twice, cut once. — proverb"
+msgstr "Семь раз отмерь, один раз отрежь. — пословица"
+
+#: desktop/src/widgets.cpp:563
+msgid "A bird in the hand is worth two in the bush. — proverb"
+msgstr "Лучше синица в руках, чем журавль в небе. — пословица"
+
+#: desktop/src/widgets.cpp:564
+msgid "What you can do today, don't leave for tomorrow. — proverb"
+msgstr "Что можешь сделать сегодня, не оставляй на завтра. — пословица"
+
+#: desktop/src/widgets.cpp:565
+msgid "Better to ask the way than to go astray. — proverb"
+msgstr "Язык до Киева доведёт. — пословица"
+
+#: desktop/src/widgets.cpp:566
+msgid "The apple doesn't fall far from the tree. — proverb"
+msgstr "Яблоко от яблони недалеко падает. — пословица"
+
+#: desktop/src/widgets.cpp:567
+msgid "Every beginning is hard. — proverb"
+msgstr "Лиха беда начало. — пословица"
+
+#: desktop/src/widgets.cpp:568
+msgid "It is no shame not to know; the shame is not to learn. — proverb"
+msgstr "Не стыдно не знать, стыдно не учиться. — пословица"
+
+#: desktop/src/widgets.cpp:569
+msgid "A kind word opens even iron doors. — proverb"
+msgstr "Доброе слово и железные ворота отворяет. — пословица"
+
+#: desktop/src/widgets.cpp:570
+msgid "All that glitters is not gold. — proverb"
+msgstr "Не всё то золото, что блестит. — пословица"
+
+#: desktop/src/widgets.cpp:571
+msgid "Drop by drop, the sea is filled. — proverb"
+msgstr "Капля по капле и камень долбит. — пословица"
+
+#: desktop/src/widgets.cpp:572
+msgid "A friend in need is a friend indeed. — proverb"
+msgstr "Друзья познаются в беде. — пословица"
+
+#: desktop/src/widgets.cpp:573
+msgid "It does not matter how slowly you go as long as you do not stop. — Confucius"
+msgstr "Неважно, как медленно ты идёшь, главное — не останавливаться. — Конфуций"
+
+#: desktop/src/widgets.cpp:574
+msgid "A journey of a thousand miles begins with a single step. — Lao Tzu"
+msgstr "Путь в тысячу ли начинается с первого шага. — Лао-цзы"
+
+#: desktop/src/widgets.cpp:575
+msgid "Knowing others is wisdom; knowing yourself is enlightenment. — Lao Tzu"
+msgstr "Знающий других — умён; знающий себя — просветлён. — Лао-цзы"
+
+#: desktop/src/widgets.cpp:576
+msgid "Nature does not hurry, yet everything is accomplished. — Lao Tzu"
+msgstr "Природа не торопится, и всё же всё свершается. — Лао-цзы"
+
+#: desktop/src/widgets.cpp:577
+msgid "Learning without thought is labor lost; thought without learning is perilous. — Confucius"
+msgstr "Учиться и не размышлять — напрасно терять время; размышлять и не учиться — опасно. — Конфуций"
+
+#: desktop/src/widgets.cpp:578
+msgid "Choose a job you love, and you will never have to work a day in your life. — Confucius"
+msgstr "Выбери работу по душе, и тебе не придётся работать ни одного дня в жизни. — Конфуций"
+
+#: desktop/src/widgets.cpp:579
+msgid "It is not that we have a short time to live, but that we waste a lot of it. — Seneca"
+msgstr "Не то чтобы у нас мало времени — просто мы много его теряем. — Сенека"
+
+#: desktop/src/widgets.cpp:580
+msgid "While we are postponing, life speeds by. — Seneca"
+msgstr "Пока мы откладываем, жизнь проходит. — Сенека"
+
+#: desktop/src/widgets.cpp:581
+msgid "Luck is what happens when preparation meets opportunity. — Seneca"
+msgstr "Удача — это когда подготовка встречается с возможностью. — Сенека"
+
+#: desktop/src/widgets.cpp:582
+msgid "We suffer more often in imagination than in reality. — Seneca"
+msgstr "Мы чаще страдаем в воображении, чем в действительности. — Сенека"
+
+#: desktop/src/widgets.cpp:583
+msgid "You have power over your mind, not outside events. Realize this, and you will find strength. — Marcus Aurelius"
+msgstr "У тебя есть власть над своим разумом, но не над внешними событиями. Осознай это — и обретёшь силу. — Марк Аврелий"
+
+#: desktop/src/widgets.cpp:584
+msgid "Waste no more time arguing what a good man should be. Be one. — Marcus Aurelius"
+msgstr "Хватит рассуждать о том, каким должен быть хороший человек. Будь им. — Марк Аврелий"
+
+#: desktop/src/widgets.cpp:585
+msgid "What stands in the way becomes the way. — Marcus Aurelius"
+msgstr "То, что стоит на пути, становится путём. — Марк Аврелий"
+
+#: desktop/src/widgets.cpp:586
+msgid "The quality of your thoughts determines the quality of your life. — Marcus Aurelius"
+msgstr "Качество твоих мыслей определяет качество твоей жизни. — Марк Аврелий"
+
+#: desktop/src/widgets.cpp:587
+msgid "It's not what happens to you, but how you react to it that matters. — Epictetus"
+msgstr "Важно не то, что с тобой происходит, а то, как ты на это реагируешь. — Эпиктет"
+
+#: desktop/src/widgets.cpp:588
+msgid "First say to yourself what you would be, and then do what you have to do. — Epictetus"
+msgstr "Сначала скажи себе, кем хочешь быть, а затем делай то, что должен. — Эпиктет"
+
+#: desktop/src/widgets.cpp:589
+msgid "We are what we repeatedly do. — Aristotle"
+msgstr "Мы — то, что мы делаем постоянно. — Аристотель"
+
+#: desktop/src/widgets.cpp:590
+msgid "Well begun is half done. — Aristotle"
+msgstr "Хорошее начало — половина дела. — Аристотель"
+
+#: desktop/src/widgets.cpp:591
+msgid "The only constant in life is change. — Heraclitus"
+msgstr "Единственное постоянное в жизни — перемены. — Гераклит"
+
+#: desktop/src/widgets.cpp:592
+msgid "No man ever steps in the same river twice. — Heraclitus"
+msgstr "Нельзя дважды войти в одну и ту же реку. — Гераклит"
+
+#: desktop/src/widgets.cpp:593
+msgid "I know that I know nothing. — Socrates"
+msgstr "Я знаю, что ничего не знаю. — Сократ"
+
+#: desktop/src/widgets.cpp:594
+msgid "The unexamined life is not worth living. — Socrates"
+msgstr "Жизнь без размышления не стоит того, чтобы её жить. — Сократ"
+
+#: desktop/src/widgets.cpp:595
+msgid "The beginning is the most important part of the work. — Plato"
+msgstr "Начало — самая важная часть работы. — Платон"
+
+#: desktop/src/widgets.cpp:596
+msgid "He is rich who is content with little. — Epicurus"
+msgstr "Богат тот, кто доволен малым. — Эпикур"
+
+#: desktop/src/widgets.cpp:597
+msgid "Time is the wisest counselor of all. — Pericles"
+msgstr "Время — мудрейший из советников. — Перикл"
+
+#: desktop/src/widgets.cpp:598
+msgid "Dripping water hollows out stone. — Ovid"
+msgstr "Капля долбит камень. — Овидий"
+
+#: desktop/src/widgets.cpp:599
+msgid "Fortune favors the bold. — Virgil"
+msgstr "Судьба благоволит смелым. — Вергилий"
+
+#: desktop/src/widgets.cpp:600
+msgid "Seize the day. — Horace"
+msgstr "Лови момент. — Гораций"
+
+#: desktop/src/widgets.cpp:601
+msgid "Where there's a will there's a way; where there's none, there's an excuse. — proverb"
+msgstr "Кто хочет — ищет возможности, кто не хочет — ищет причины. — пословица"
+
+#: desktop/src/widgets.cpp:602
+msgid "A wise man doesn't say all he knows, but knows all he says. — proverb"
+msgstr "Мудрый не говорит всего, что знает, но знает всё, что говорит. — пословица"
+
+#: desktop/src/widgets.cpp:603
+msgid "Good things come to those who wait. — proverb"
+msgstr "Всё приходит вовремя для того, кто умеет ждать. — пословица"
+
+#: common/i18n.h:99
+msgid "English"
+msgstr "Английский"
+
+#: common/i18n.h:99
+msgid "German"
+msgstr "Немецкий"
+
+#: common/i18n.h:100
+msgid "Spanish"
+msgstr "Испанский"
+
+#: common/i18n.h:100
+msgid "French"
+msgstr "Французский"
+
+#: common/i18n.h:101
+msgid "Polish"
+msgstr "Польский"
+
+#: common/i18n.h:101
+msgid "Portuguese (Brazil)"
+msgstr "Португальский (Бразилия)"
+
+#: common/i18n.h:102
+msgid "Russian"
+msgstr "Русский"
+
+#: common/i18n.h:102
+msgid "Serbian (Latin script)"
+msgstr "Сербский (латиница)"
+
+#: common/i18n.h:103
+msgid "Serbian (Cyrillic script)"
+msgstr "Сербский (кириллица)"
+
+#: common/i18n.h:103
+msgid "Ukrainian"
+msgstr "Украинский"
+
+#: common/menu_defaults.h:12
+msgid "Files"
+msgstr "Файлы"
+
+#: common/menu_defaults.h:12
+#: crates/wm-core/src/runner/model.rs:197
+msgid "Settings"
+msgstr "Настройки"
+
+#: common/menu_defaults.h:12
+#: crates/wm-core/src/runner/model.rs:199
+msgid "Reload settings"
+msgstr "Перечитать настройки"
+
+#: common/shifts.h:35
+msgid "Day"
+msgstr "Дневная"
+
+#: common/shifts.h:36
+msgid "Night"
+msgstr "Ночная"
+
+#: common/shifts.h:37
+msgid "Morning"
+msgstr "Утренняя"
+
+#: common/shifts.h:38
+msgid "Afternoon"
+msgstr "Вечерняя"
+
+#: common/shifts.h:39
+msgid "24 hours"
+msgstr "Сутки"
+
+#: common/shifts.h:40
+msgid "After night"
+msgstr "Отсыпной"
+
+#: common/shifts.h:41
+msgid "Day off"
+msgstr "Выходной"
+
+#: common/shifts.h:42
+msgid "Vacation"
+msgstr "Отпуск"
+
+#: common/shifts.h:43
+msgid "Sick leave"
+msgstr "Больничный"
+
+#: common/shifts.h:218
+msgid "12-24-12-48 (day, night, after night, day off)"
+msgstr "12-24-12-48 (день, ночь, отсыпной, выходной)"
+
+#: common/shifts.h:219
+msgid "12 h day, 24 h off, 12 h night, 48 h off — a 4-day cycle."
+msgstr "12 ч день, 24 ч отдых, 12 ч ночь, 48 ч отдых — цикл из 4 дней."
+
+#: common/shifts.h:220
+msgid "12-24-12-72 (day, night, after night, 2 days off)"
+msgstr "12-24-12-72 (день, ночь, отсыпной, 2 выходных)"
+
+#: common/shifts.h:221
+msgid "Like 12-24-12-48 with one more day off — a 5-day cycle."
+msgstr "Как 12-24-12-48, но с ещё одним выходным — цикл из 5 дней."
+
+#: common/shifts.h:222
+msgid "2 days, 2 nights, 4 off"
+msgstr "2 дня, 2 ночи, 4 выходных"
+
+#: common/shifts.h:223
+msgid "An 8-day cycle; the first day after the second night is “after night”."
+msgstr "Цикл из 8 дней; первый день после второй ночи — «отсыпной»."
+
+#: common/shifts.h:224
+msgid "4 days on, 4 off"
+msgstr "4 дня работы, 4 выходных"
+
+#: common/shifts.h:224
+msgid "An 8-day cycle."
+msgstr "Цикл из 8 дней."
+
+#: common/shifts.h:225
+msgid "24 hours on, 48 off"
+msgstr "Сутки через двое"
+
+#: common/shifts.h:225
+msgid "A 24-hour duty (e.g. 08–08), then two days off."
+msgstr "Суточное дежурство (например, 08–08), затем два выходных."
+
+#: common/shifts.h:226
+msgid "24 hours on, 72 off"
+msgstr "Сутки через трое"
+
+#: common/shifts.h:226
+msgid "A 24-hour duty, then three days off."
+msgstr "Суточное дежурство, затем три выходных."
+
+#: common/shifts.h:227
+msgid "Three shifts, rotating weekly"
+msgstr "Три смены, чередование по неделям"
+
+#: common/shifts.h:228
+msgid "A week of mornings, a week of afternoons, a week of nights (Mon–Fri) — a 3-week cycle."
+msgstr "Неделя утренних, неделя вечерних, неделя ночных (пн–пт) — цикл из 3 недель."
+
+#: common/shifts.h:229
+msgid "Two shifts, rotating weekly"
+msgstr "Две смены, чередование по неделям"
+
+#: common/shifts.h:230
+msgid "A week of mornings, a week of afternoons (Mon–Fri)."
+msgstr "Неделя утренних, неделя вечерних (пн–пт)."
+
+#: common/shifts.h:231
+msgid "Weekdays (Mon–Fri)"
+msgstr "Будни (пн–пт)"
+
+#: common/shifts.h:231
+msgid "Monday to Friday, weekends off."
+msgstr "С понедельника по пятницу, выходные свободны."
+
+#: common/shifts.h:35
+msgctxt "shift"
+msgid "D"
+msgstr "Д"
+
+#: common/shifts.h:36
+msgctxt "shift"
+msgid "N"
+msgstr "Н"
+
+#: common/shifts.h:37
+msgctxt "shift"
+msgid "M"
+msgstr "У"
+
+#: common/shifts.h:38
+msgctxt "shift"
+msgid "A"
+msgstr "В"
+
+#: common/shifts.h:40
+msgctxt "shift"
+msgid "R"
+msgstr "О"
+
+#: common/shifts.h:41
+msgctxt "shift"
+msgid "O"
+msgstr "ВХ"
+
+#: common/shifts.h:42
+msgctxt "shift"
+msgid "V"
+msgstr "ОТ"
+
+#: common/shifts.h:43
+msgctxt "shift"
+msgid "SL"
+msgstr "Б"
+
+#: common/world_cities.h:14
+msgid "Belgrade"
+msgstr "Белград"
+
+#: common/world_cities.h:14
+msgid "London"
+msgstr "Лондон"
+
+#: common/world_cities.h:14
+msgid "Dublin"
+msgstr "Дублин"
+
+#: common/world_cities.h:15
+msgid "Lisbon"
+msgstr "Лиссабон"
+
+#: common/world_cities.h:15
+msgid "Paris"
+msgstr "Париж"
+
+#: common/world_cities.h:15
+msgid "Berlin"
+msgstr "Берлин"
+
+#: common/world_cities.h:16
+msgid "Vienna"
+msgstr "Вена"
+
+#: common/world_cities.h:16
+msgid "Zurich"
+msgstr "Цюрих"
+
+#: common/world_cities.h:16
+msgid "Rome"
+msgstr "Рим"
+
+#: common/world_cities.h:16
+msgid "Madrid"
+msgstr "Мадрид"
+
+#: common/world_cities.h:17
+msgid "Amsterdam"
+msgstr "Амстердам"
+
+#: common/world_cities.h:17
+msgid "Stockholm"
+msgstr "Стокгольм"
+
+#: common/world_cities.h:17
+msgid "Oslo"
+msgstr "Осло"
+
+#: common/world_cities.h:18
+msgid "Warsaw"
+msgstr "Варшава"
+
+#: common/world_cities.h:18
+msgid "Prague"
+msgstr "Прага"
+
+#: common/world_cities.h:18
+msgid "Budapest"
+msgstr "Будапешт"
+
+#: common/world_cities.h:19
+msgid "Zagreb"
+msgstr "Загреб"
+
+#: common/world_cities.h:19
+msgid "Ljubljana"
+msgstr "Любляна"
+
+#: common/world_cities.h:19
+msgid "Sarajevo"
+msgstr "Сараево"
+
+#: common/world_cities.h:20
+msgid "Podgorica"
+msgstr "Подгорица"
+
+#: common/world_cities.h:20
+msgid "Skopje"
+msgstr "Скопье"
+
+#: common/world_cities.h:20
+msgid "Sofia"
+msgstr "София"
+
+#: common/world_cities.h:21
+msgid "Bucharest"
+msgstr "Бухарест"
+
+#: common/world_cities.h:21
+msgid "Athens"
+msgstr "Афины"
+
+#: common/world_cities.h:21
+msgid "Istanbul"
+msgstr "Стамбул"
+
+#: common/world_cities.h:22
+msgid "Kyiv"
+msgstr "Киев"
+
+#: common/world_cities.h:22
+msgid "Moscow"
+msgstr "Москва"
+
+#: common/world_cities.h:22
+msgid "Dubai"
+msgstr "Дубай"
+
+#: common/world_cities.h:22
+msgid "Delhi"
+msgstr "Дели"
+
+#: common/world_cities.h:23
+msgid "Bangkok"
+msgstr "Бангкок"
+
+#: common/world_cities.h:23
+msgid "Singapore"
+msgstr "Сингапур"
+
+#: common/world_cities.h:23
+msgid "Beijing"
+msgstr "Пекин"
+
+#: common/world_cities.h:24
+msgid "Hong Kong"
+msgstr "Гонконг"
+
+#: common/world_cities.h:24
+msgid "Tokyo"
+msgstr "Токио"
+
+#: common/world_cities.h:24
+msgid "Seoul"
+msgstr "Сеул"
+
+#: common/world_cities.h:25
+msgid "Sydney"
+msgstr "Сидней"
+
+#: common/world_cities.h:25
+msgid "Perth"
+msgstr "Перт"
+
+#: common/world_cities.h:25
+msgid "Auckland"
+msgstr "Окленд"
+
+#: common/world_cities.h:26
+msgid "Cairo"
+msgstr "Каир"
+
+#: common/world_cities.h:26
+msgid "Johannesburg"
+msgstr "Йоханнесбург"
+
+#: common/world_cities.h:26
+msgid "New York"
+msgstr "Нью-Йорк"
+
+#: common/world_cities.h:27
+msgid "Toronto"
+msgstr "Торонто"
+
+#: common/world_cities.h:27
+msgid "Chicago"
+msgstr "Чикаго"
+
+#: common/world_cities.h:27
+msgid "Denver"
+msgstr "Денвер"
+
+#: common/world_cities.h:28
+msgid "Los Angeles"
+msgstr "Лос-Анджелес"
+
+#: common/world_cities.h:28
+msgid "Vancouver"
+msgstr "Ванкувер"
+
+#: common/world_cities.h:28
+msgid "Mexico City"
+msgstr "Мехико"
+
+#: common/world_cities.h:29
+msgid "Sao Paulo"
+msgstr "Сан-Паулу"
+
+#: common/world_cities.h:29
+msgid "Buenos Aires"
+msgstr "Буэнос-Айрес"
+
+#: crates/wm-capture/src/main.rs:194
+#: crates/wm-core/src/shot.rs:306
+#: crates/wm-core/src/runner/model.rs:198
+msgid "Screenshot"
+msgstr "Снимок экрана"
+
+#: crates/wm-capture/src/main.rs:195
+msgid "Screen recording in progress"
+msgstr "Идёт запись экрана"
+
+#: crates/wm-capture/src/main.rs:196
+msgid "Stop (Enter)"
+msgstr "Остановить (Enter)"
+
+#: crates/wm-capture/src/main.rs:197
+msgid "What to capture"
+msgstr "Что снимать"
+
+#: crates/wm-capture/src/main.rs:198
+msgid "Whole screen"
+msgstr "Весь экран"
+
+#: crates/wm-capture/src/main.rs:199
+msgid "all monitors"
+msgstr "все мониторы"
+
+#: crates/wm-capture/src/main.rs:200
+msgid "Active window"
+msgstr "Активное окно"
+
+#: crates/wm-capture/src/main.rs:201
+#: crates/wm-core/src/shot.rs:220
+msgid "no active window"
+msgstr "нет активного окна"
+
+#: crates/wm-capture/src/main.rs:202
+msgid "Area"
+msgstr "Область"
+
+#: crates/wm-capture/src/main.rs:203
+msgid "select with the mouse"
+msgstr "выбор мышью"
+
+#: crates/wm-capture/src/main.rs:205
+msgid "Picture  (S)"
+msgstr "Снимок  (S)"
+
+#: crates/wm-capture/src/main.rs:206
+msgid "Video  (V)"
+msgstr "Видео  (V)"
+
+#: crates/wm-capture/src/main.rs:207
+msgid "Video — ffmpeg missing"
+msgstr "Видео — нет ffmpeg"
+
+#: crates/wm-capture/src/main.rs:208
+msgid "Delay"
+msgstr "Задержка"
+
+#: crates/wm-capture/src/main.rs:209
+msgid "now"
+msgstr "сразу"
+
+#: crates/wm-capture/src/main.rs:210
+msgid "1 2 3 mode · S/V · ↑↓ delay · Esc"
+msgstr "1 2 3 режим · S/V · ↑↓ задержка · Esc"
+
+#: crates/wm-capture/src/main.rs:212
+msgid "Stop video"
+msgstr "Остановить видео"
+
+#: crates/wm-capture/src/main.rs:213
+msgid "Record video"
+msgstr "Записать видео"
+
+#: crates/wm-capture/src/main.rs:214
+msgid "Capture"
+msgstr "Снять"
+
+#: crates/wm-capture/src/main.rs:221
+msgid "untitled"
+msgstr "без названия"
+
+#: crates/wm-core/src/osd.rs:247
+msgid "Muted"
+msgstr "Без звука"
+
+#: crates/wm-core/src/shot.rs:113
+#, qt-format
+msgid "no X server: %1"
+msgstr "нет X-сервера: %1"
+
+#: crates/wm-core/src/shot.rs:221
+msgid "area selection was cancelled"
+msgstr "выбор области отменён"
+
+#: crates/wm-core/src/shot.rs:231
+#, qt-format
+msgid "unsupported image format (%1 bytes per pixel)"
+msgstr "неподдерживаемый формат изображения (%1 байт на пиксель)"
+
+#: crates/wm-core/src/shot.rs:319
+msgid "Screenshot saved"
+msgstr "Снимок экрана сохранён"
+
+#: crates/wm-core/src/shot.rs:322
+msgid "Screenshot failed"
+msgstr "Не удалось сделать снимок экрана"
+
+#: crates/wm-core/src/shot.rs:356
+msgid "Screen recording stopped"
+msgstr "Запись экрана остановлена"
+
+#: crates/wm-core/src/shot.rs:356
+msgid "The file was saved"
+msgstr "Файл сохранён"
+
+#: crates/wm-core/src/shot.rs:370
+#: crates/wm-core/src/shot.rs:371
+msgid "Screen recording"
+msgstr "Запись экрана"
+
+#: crates/wm-core/src/shot.rs:370
+msgid "the area is too small"
+msgstr "область слишком мала"
+
+#: crates/wm-core/src/shot.rs:387
+msgid "Screen recording started"
+msgstr "Запись экрана начата"
+
+#: crates/wm-core/src/shot.rs:387
+#, qt-format
+msgid "%1 (the same shortcut stops it)"
+msgstr "%1 (то же сочетание остановит её)"
+
+#: crates/wm-core/src/shot.rs:392
+msgid "Screen recording failed"
+msgstr "Не удалось записать экран"
+
+#: crates/wm-core/src/shot.rs:392
+#, qt-format
+msgid "needs ffmpeg (%1)"
+msgstr "нужен ffmpeg (%1)"
+
+#: crates/wm-core/src/switcher.rs:308
+msgid "Alt+` windows of the application · Q close · Esc cancel"
+msgstr "Alt+` окна приложения · Q закрыть · Esc отмена"
+
+#: crates/wm-core/src/switcher.rs:308
+msgid "Q close · ←→ select · Esc cancel"
+msgstr "Q закрыть · ←→ выбор · Esc отмена"
+
+#: crates/wm-core/src/weather.rs:72
+#, qt-format
+msgid "Feels like %1 · humidity %2% · wind %3"
+msgstr "Ощущается как %1 · влажность %2% · ветер %3"
+
+#: crates/wm-core/src/weather.rs:83
+msgid "Clear"
+msgstr "Ясно"
+
+#: crates/wm-core/src/weather.rs:84
+msgid "Mostly clear"
+msgstr "Преимущественно ясно"
+
+#: crates/wm-core/src/weather.rs:85
+msgid "Partly cloudy"
+msgstr "Переменная облачность"
+
+#: crates/wm-core/src/weather.rs:86
+msgid "Overcast"
+msgstr "Пасмурно"
+
+#: crates/wm-core/src/weather.rs:87
+msgid "Fog"
+msgstr "Туман"
+
+#: crates/wm-core/src/weather.rs:88
+msgid "Drizzle"
+msgstr "Морось"
+
+#: crates/wm-core/src/weather.rs:89
+msgid "Rain"
+msgstr "Дождь"
+
+#: crates/wm-core/src/weather.rs:90
+msgid "Heavy rain"
+msgstr "Сильный дождь"
+
+#: crates/wm-core/src/weather.rs:91
+msgid "Snow"
+msgstr "Снег"
+
+#: crates/wm-core/src/weather.rs:92
+msgid "Heavy snow"
+msgstr "Сильный снег"
+
+#: crates/wm-core/src/weather.rs:93
+msgid "Showers"
+msgstr "Ливни"
+
+#: crates/wm-core/src/weather.rs:94
+msgid "Heavy showers"
+msgstr "Сильные ливни"
+
+#: crates/wm-core/src/weather.rs:95
+msgid "Snow showers"
+msgstr "Снегопады"
+
+#: crates/wm-core/src/weather.rs:96
+msgid "Thunderstorm"
+msgstr "Гроза"
+
+#: crates/wm-core/src/weather.rs:97
+msgid "Thunderstorm with hail"
+msgstr "Гроза с градом"
+
+#: crates/wm-core/src/weather.rs:98
+msgid "Unknown"
+msgstr "Неизвестно"
+
+#: crates/wm-core/src/weather.rs:595
+msgid "No location: enter a city in Settings → Weather (or in the WavePanel weather applet)."
+msgstr "Нет местоположения: введите город в Настройки → Погода (или в апплете погоды WavePanel)."
+
+#: crates/wm-core/src/weather.rs:602
+msgid "City not found (or no internet)."
+msgstr "Город не найден (или нет интернета)."
+
+#: crates/wm-core/src/weather.rs:607
+msgid "Download failed (needs curl and internet)."
+msgstr "Не удалось загрузить (нужны curl и интернет)."
+
+#: crates/wm-core/src/runner/calc.rs:42
+#, qt-format
+msgid "invalid number “%1”"
+msgstr "неверное число «%1»"
+
+#: crates/wm-core/src/runner/calc.rs:60
+#, qt-format
+msgid "unknown character “%1”"
+msgstr "неизвестный символ «%1»"
+
+#: crates/wm-core/src/runner/calc.rs:91
+msgid "division by zero"
+msgstr "деление на ноль"
+
+#: crates/wm-core/src/runner/calc.rs:140
+msgid "missing “)”"
+msgstr "не хватает «)»"
+
+#: crates/wm-core/src/runner/calc.rs:159
+#, qt-format
+msgid "unknown function “%1”"
+msgstr "неизвестная функция «%1»"
+
+#: crates/wm-core/src/runner/calc.rs:167
+msgid "unexpected “;”"
+msgstr "неожиданная «;»"
+
+#: crates/wm-core/src/runner/calc.rs:168
+msgid "extra “)”"
+msgstr "лишняя «)»"
+
+#: crates/wm-core/src/runner/calc.rs:169
+#, qt-format
+msgid "unexpected “%1”"
+msgstr "неожиданное «%1»"
+
+#: crates/wm-core/src/runner/calc.rs:170
+msgid "incomplete expression"
+msgstr "неполное выражение"
+
+#: crates/wm-core/src/runner/calc.rs:178
+msgid "empty expression"
+msgstr "пустое выражение"
+
+#: crates/wm-core/src/runner/calc.rs:181
+msgid "unexpected text at the end"
+msgstr "лишний текст в конце"
+
+#: crates/wm-core/src/runner/calc.rs:182
+msgid "the result is not a number"
+msgstr "результат — не число"
+
+#: crates/wm-core/src/runner/mod.rs:143
+msgid "No weather data yet"
+msgstr "Данных о погоде пока нет"
+
+#: crates/wm-core/src/runner/mod.rs:144
+msgid "Needs internet (curl) and a city: Settings → Weather, or the weather applet in WavePanel"
+msgstr "Нужны интернет (curl) и город: Настройки → Погода или апплет погоды в WavePanel"
+
+#: crates/wm-core/src/runner/mod.rs:152
+#, qt-format
+msgid "Looking up the weather for “%1”…"
+msgstr "Ищу погоду для «%1»…"
+
+#: crates/wm-core/src/runner/mod.rs:153
+#, qt-format
+msgid "No weather for “%1”"
+msgstr "Нет погоды для «%1»"
+
+#: crates/wm-core/src/runner/mod.rs:154
+msgid "City not found, or no internet"
+msgstr "Город не найден или нет интернета"
+
+#: crates/wm-core/src/runner/mod.rs:155
+#, qt-format
+msgid "Weather for “%1”"
+msgstr "Погода для «%1»"
+
+#: crates/wm-core/src/runner/mod.rs:156
+msgid "Enter: look up the temperature and forecast"
+msgstr "Enter: узнать температуру и прогноз"
+
+#: crates/wm-core/src/runner/mod.rs:478
+msgid "Search applications, windows, files…"
+msgstr "Поиск приложений, окон, файлов…"
+
+#: crates/wm-core/src/runner/mod.rs:496
+msgid "Type the name of an application, window or action (e.g. “log out”)."
+msgstr "Введите название приложения, окна или действия (например, «выйти»)."
+
+#: crates/wm-core/src/runner/mod.rs:501
+msgid "=  calculator:  = 15*1.2   (3+4)^2   20% of 150"
+msgstr "=  калькулятор:  = 15*1,2   (3+4)^2   20% от 150"
+
+#: crates/wm-core/src/runner/mod.rs:502
+msgid ">  command in a terminal:  > htop"
+msgstr ">  команда в терминале:  > htop"
+
+#: crates/wm-core/src/runner/mod.rs:503
+msgid "~/  or  /  files and folders (Tab completes)"
+msgstr "~/  или  /  файлы и папки (Tab дополняет)"
+
+#: crates/wm-core/src/runner/mod.rs:567
+msgid "Enter launch · → application actions · ↑↓ select · Esc close"
+msgstr "Enter запустить · → действия приложения · ↑↓ выбор · Esc закрыть"
+
+#: crates/wm-core/src/runner/mod.rs:568
+msgid "Enter copies the result · Esc close"
+msgstr "Enter копирует результат · Esc закрыть"
+
+#: crates/wm-core/src/runner/mod.rs:569
+msgid "Enter copies · “weather City” for another city · Esc close"
+msgstr "Enter копирует · «погода Город» для другого города · Esc закрыть"
+
+#: crates/wm-core/src/runner/mod.rs:570
+msgid "Enter look up the weather · Esc close"
+msgstr "Enter узнать погоду · Esc закрыть"
+
+#: crates/wm-core/src/runner/mod.rs:571
+msgid "Enter in a terminal · Shift+Enter without a terminal · Esc close"
+msgstr "Enter в терминале · Shift+Enter без терминала · Esc закрыть"
+
+#: crates/wm-core/src/runner/mod.rs:572
+msgid "Enter open · Tab complete · ↑↓ select · Esc close"
+msgstr "Enter открыть · Tab дополнить · ↑↓ выбор · Esc закрыть"
+
+#: crates/wm-core/src/runner/mod.rs:573
+msgid "Enter switch to the window · ↑↓ select · Esc close"
+msgstr "Enter перейти к окну · ↑↓ выбор · Esc закрыть"
+
+#: crates/wm-core/src/runner/mod.rs:574
+msgid "Enter launch · ← back · Esc back"
+msgstr "Enter запустить · ← назад · Esc назад"
+
+#: crates/wm-core/src/runner/mod.rs:575
+msgid "Enter launch · ↑↓ select · = calculator · > command · ~/ files · Esc close"
+msgstr "Enter запустить · ↑↓ выбор · = калькулятор · > команда · ~/ файлы · Esc закрыть"
+
+#: crates/wm-core/src/runner/model.rs:197
+msgid "Themes, shortcuts, mouse, keyboard…"
+msgstr "Темы, сочетания клавиш, мышь, клавиатура…"
+
+#: crates/wm-core/src/runner/model.rs:198
+msgid "Whole screen, window or area"
+msgstr "Весь экран, окно или область"
+
+#: crates/wm-core/src/runner/model.rs:199
+msgid "Reload the theme and settings"
+msgstr "Перезагрузить тему и настройки"
+
+#: crates/wm-core/src/runner/model.rs:201
+msgid "End the WaveWM session"
+msgstr "Завершить сеанс WaveWM"
+
+#: crates/wm-core/src/runner/model.rs:202
+msgid "Suspend"
+msgstr "Ждущий режим"
+
+#: crates/wm-core/src/runner/model.rs:203
+msgid "Restart"
+msgstr "Перезагрузка"
+
+#: crates/wm-core/src/runner/model.rs:204
+msgid "Shut down"
+msgstr "Выключение"
+
+#: crates/wm-core/src/runner/model.rs:259
+#: crates/wm-core/src/runner/model.rs:259
+#: crates/wm-core/src/runner/model.rs:272
+msgid "Application"
+msgstr "Приложение"
+
+#: crates/wm-core/src/runner/model.rs:269
+#, qt-format
+msgid "Launch %1"
+msgstr "Запустить %1"
+
+#: crates/wm-core/src/runner/model.rs:280
+msgid "Action"
+msgstr "Действие"
+
+#: crates/wm-core/src/runner/model.rs:341
+msgid "Type a command"
+msgstr "Введите команду"
+
+#: crates/wm-core/src/runner/model.rs:342
+msgid "e.g. > htop  (Enter = in a terminal, Shift+Enter = without a terminal)"
+msgstr "например, > htop  (Enter = в терминале, Shift+Enter = без терминала)"
+
+#: crates/wm-core/src/runner/model.rs:346
+msgid "Run in a terminal"
+msgstr "Запустить в терминале"
+
+#: crates/wm-core/src/runner/model.rs:348
+msgid "Run without a terminal"
+msgstr "Запустить без терминала"
+
+#: crates/wm-core/src/runner/model.rs:369
+msgid "Recent command (in a terminal)"
+msgstr "Недавняя команда (в терминале)"
+
+#: crates/wm-core/src/runner/model.rs:402
+#, qt-format
+msgid "Open window · %1 · minimized"
+msgstr "Открытое окно · %1 · свёрнуто"
+
+#: crates/wm-core/src/runner/model.rs:403
+#, qt-format
+msgid "Open window · %1"
+msgstr "Открытое окно · %1"
+
+#: crates/wm-core/src/runner/model.rs:405
+msgid "Window"
+msgstr "Окно"
+
+#: crates/wm-core/src/runner/model.rs:431
+#, qt-format
+msgid "%1   ·   Enter copies the result"
+msgstr "%1   ·   Enter копирует результат"
+
+#: crates/wm-core/src/runner/model.rs:432
+#: crates/wm-core/src/runner/model.rs:436
+msgid "Calculator"
+msgstr "Калькулятор"
+
+#: crates/wm-core/src/runner/model.rs:434
+msgid "Type a calculation"
+msgstr "Введите выражение"
+
+#: crates/wm-core/src/runner/model.rs:435
+msgid "e.g. = 15*1.2   (3+4)^2   20% of 150   sqrt(2)"
+msgstr "например, = 15*1,2   (3+4)^2   20% от 150   sqrt(2)"
+
+#: crates/wm-core/src/wm/frames.rs:66
+#, qt-format
+msgid "%1 (not responding)"
+msgstr "%1 (не отвечает)"
+
+#: crates/wm-core/src/wm/pointer.rs:241
+msgid "Minimize"
+msgstr "Свернуть"
+
+#: crates/wm-core/src/wm/pointer.rs:251
+#, qt-format
+msgid "Move to: %1"
+msgstr "Переместить на: %1"
+
+#: crates/wm-lock/src/auth.rs:83
+#, qt-format
+msgid "%1 lacks the required functions"
+msgstr "в %1 нет нужных функций"
+
+#: crates/wm-lock/src/auth.rs:94
+msgid "libpam not found (package pam)"
+msgstr "libpam не найдена (пакет pam)"
+
+#: crates/wm-lock/src/auth.rs:100
+msgid "invalid user name"
+msgstr "недопустимое имя пользователя"
+
+#: crates/wm-lock/src/auth.rs:115
+#, qt-format
+msgid "pam_start failed (%1)"
+msgstr "ошибка pam_start (%1)"
+
+#: crates/wm-lock/src/view.rs:110
+msgid "Type your password and press Enter  ·  Esc clears"
+msgstr "Введите пароль и нажмите Enter  ·  Esc очищает"
+
+#: crates/wm-lock/src/view.rs:237
+#, qt-format
+msgid "Verification failed: %1"
+msgstr "Проверка не удалась: %1"
+
+#: crates/wm-lock/src/view.rs:241
+msgid "Locked"
+msgstr "Заблокировано"
+
+#: crates/wm-notify/src/main.rs:579
+msgid "This is how a notification looks in your theme. <b>Bold</b>, <i>italic</i> and buttons below."
+msgstr "Так выглядит уведомление в вашей теме. <b>Жирный</b>, <i>курсив</i> и кнопки ниже."
+
+#: crates/wm-notify/src/render.rs:200
+msgid "Notification"
+msgstr "Уведомление"

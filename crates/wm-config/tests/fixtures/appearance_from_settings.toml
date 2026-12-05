@@ -1,0 +1,56 @@
+# Piše wavewm-settings. Ručne izmjene su dozvoljene; WM ih čita pri reloadu.
+theme = "dracula"
+
+[wallpaper]
+path = "/home/a/slike/sl ika \"x\".jpg"
+mode = "fill"
+
+[font]
+family = "Inter"
+size = 11.0
+render = true
+antialias = true
+hinting = "full"
+subpixel = "bgr"
+lcd_filter = "light"
+dpi = 110
+
+[icons]
+theme = "Papirus"
+
+[mouse]
+apply = false
+speed = 0.00
+natural_scroll = false
+left_handed = false
+tap_to_click = true
+
+[cursor]
+theme = ""
+size = 0
+
+[autostart]
+apps = ["sh -c 'sleep 2; wavepanel, x]'", "feh --bg-fill \"$HOME/a b.jpg\""]
+
+[shortcuts]
+"super+b" = "exec:firefox"
+"super+f" = "exec:sh -c 'thunar \"$HOME/a b\"'"
+"super+h" = "none"
+
+[keyboard]
+apply = true
+layouts = "us,rs"
+variants = ",latin"
+options = "grp:alt_shift_toggle,caps:escape"
+
+[desktop]
+icons = true
+mode = "free"
+size = 72
+folder = "/tmp/Desk top"
+
+[behavior]
+focus_follows_mouse = false
+click_to_focus = true
+snap_on_drag = false
+root_menu = true

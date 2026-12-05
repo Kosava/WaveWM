@@ -1,0 +1,43 @@
+#!/bin/sh
+# WaveWM X sesija. Pokreće WM; kad WM izađe (Super+Shift+Q) sesija se završava i
+# login manager te vraća na prijavu. Log: ~/.local/state/wavewm/wavewm.log
+
+STATE="${XDG_STATE_HOME:-$HOME/.local/state}/wavewm"
+mkdir -p "$STATE"
+LOG="$STATE/wavewm.log"
+if [ -f "$LOG" ] && [ "$(wc -c < "$LOG")" -gt 1048576 ]; then
+    mv -f "$LOG" "$LOG.old"
+fi
+
+export XDG_CURRENT_DESKTOP=WaveWM
+export XDG_SESSION_TYPE=x11
+
+# Qt programi (WavePanel) u X sesiji koriste xcb
+export QT_QPA_PLATFORM="${QT_QPA_PLATFORM:-xcb}"
+
+# Aplikacije pokrenute iz autostarta (dunst, nm-applet…) i D-Bus servisi moraju znati DISPLAY
+# Ako WM padne (izlaz != 0), pokreće se ponovo: prozori preživljavaju (save-set ih vrati na root,
+# a novi WM ih preuzme), pa se ne gubi cela sesija. Čist izlaz (Super+Shift+Q, kod 0) završava
+# sesiju. Više od 5 padova u minuti = odustani (da se ne vrti u krug).
+INIT='dbus-update-activation-environment --systemd DISPLAY XAUTHORITY XDG_CURRENT_DESKTOP XDG_SESSION_TYPE >/dev/null 2>&1
+crashes=0; window=$(date +%s)
+while :; do
+    wavewm; code=$?
+    [ "$code" -eq 0 ] && exit 0
+    # 143/130 = ugašen signalom TERM/INT (odjava, gašenje sistema): ne pokreći ponovo
+    [ "$code" -eq 143 ] || [ "$code" -eq 130 ] && exit "$code"
+    # X server više ne postoji (odjava): nema šta da se pokreće
+    xprop -root >/dev/null 2>&1 || exit "$code"
+    now=$(date +%s)
+    if [ $((now - window)) -gt 60 ]; then crashes=0; window=$now; fi
+    crashes=$((crashes + 1))
+    echo "wavewm-session: WM je izašao sa kodom $code ($crashes. put u minuti) — ponovo pokrećem" >&2
+    [ "$crashes" -ge 5 ] && { echo "wavewm-session: previše padova, odustajem" >&2; exit "$code"; }
+    export WAVEWM_RESTARTED=1      # autostart (panel, dunst…) već radi
+    sleep 1
+done'
+
+if [ -z "$DBUS_SESSION_BUS_ADDRESS" ] && command -v dbus-run-session >/dev/null 2>&1; then
+    exec dbus-run-session -- sh -c "$INIT" >>"$LOG" 2>&1
+fi
+exec sh -c "$INIT" >>"$LOG" 2>&1

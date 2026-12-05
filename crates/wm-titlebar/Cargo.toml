@@ -1,0 +1,16 @@
+[package]
+name    = "wm-titlebar"
+version.workspace = true
+license.workspace = true
+edition.workspace = true
+
+[dependencies]
+x11rb      = { workspace = true, features = ["shape"] }
+log        = { workspace = true }
+anyhow     = { workspace = true }
+wm-theme   = { path = "../wm-theme" }
+
+# Cairo + Pango za quality rendering
+cairo-rs    = { version = "0.20", features = ["png"] }
+pango       = "0.20"
+pangocairo  = "0.20"
