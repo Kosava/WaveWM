@@ -18,7 +18,9 @@ link against comes from a package in `depends`.
    `git tag -a v0.3.0 -m "WaveWM 0.3.0" && git push origin main --tags`
 3. In `packaging/aur/wavewm/`: `updpkgsums && makepkg --printsrcinfo > .SRCINFO && makepkg -f`
    (on a machine without pacman: `tools/packaging/srcinfo.sh packaging/aur/wavewm`).
-4. Publish to the AUR (once: `ssh-keygen`, add the public key in your AUR account):
+4. Publish to the AUR (once: `ssh-keygen`, add the public key in your AUR account).
+   `wavewm` depends on `wavepanel-qt`, so the panel has to be on the AUR first: its AUR files are in the
+   WavePanel repository (`packaging/aur/wavepanel-qt` and `wavepanel-qt-git`) and go up the same way.
    ```sh
    git clone ssh://aur@aur.archlinux.org/wavewm.git aur-wavewm
    cp packaging/aur/wavewm/{PKGBUILD,.SRCINFO,wavewm.install} aur-wavewm/

@@ -76,8 +76,9 @@ njegovom skriptom: `makepkg -si --nodeps` (ostale zavisnosti onda instaliraj sam
 
 Iz AUR-a (kad bude objavljen): `wavewm` gradi poslednje izdanje, `wavewm-git` poslednji `main`
 (`yay -S wavewm` ili `paru -S wavewm`). Fajlovi za AUR su u [`packaging/aur/`](packaging/aur/).
+Panel `wavepanel-qt` (takođe iz AUR-a) instalira se uz njega i pokreće iz podrazumevanog autostarta.
 
-Korisni dodatni paketi (cela lista je u `PKGBUILD`-u): `wavepanel-qt` (panel), `picom` (providnost i
+Korisni dodatni paketi (cela lista je u `PKGBUILD`-u): `picom` (providnost i
 senke), `xss-lock`, `ffmpeg` (snimanje videa), `qt6ct`/`kvantum`, `papirus-icon-theme`, `inter-font`.
 
 ### Ostale distribucije (iz izvornog koda)
