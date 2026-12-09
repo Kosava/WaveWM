@@ -4,6 +4,30 @@ All notable changes to WaveWM are listed here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and versions follow
 [Semantic Versioning](https://semver.org/) (pre-1.0: minor versions may change behavior).
 
+## [Unreleased]
+
+### Fixed
+- After the window manager was restarted (or crashed and was restarted by the session), applications that were
+  already running — e.g. the WavePanel panel — kept the old cursor theme. The XSETTINGS window now survives WM
+  restarts, so Qt (≥ 6.5) and GTK applications follow cursor, font and icon changes live
+  (`tests/cursor_theme_smoke.sh`).
+- **Settings → Wallpaper** (BUG-015): the page scrolls in a small window; clicking a picture now selects it
+  ("Single image": it becomes the wallpaper; "From folders": the slideshow starts from it) and "Apply" puts it on
+  screen; the Order and Fit boxes show the saved value instead of always the first item.
+
+### Changed
+- Settings → Wallpaper redesigned: a preview on a miniature monitor that shows the fit mode and background color,
+  a source toggle, color presets, a folders card, and a gallery that fills the width with "On screen" and
+  "selected" marks. In "Single image" mode the gallery offers pictures from your folders and the bundled
+  wallpapers.
+- The wallpaper folders are one row with a drop-down: switch folders on and off (they stay on the list,
+  `[wallpaper] folders_off`), see how many pictures each has, remove them, add new ones.
+- Folder and image choosers are now part of the settings app and follow the theme (places, clickable path,
+  thumbnails, picture count), instead of Qt's fallback dialog painted in the accent color.
+
+### Added
+- `wavewm --wallpaper set IMAGE`: show this picture now and continue the slideshow from it.
+
 ## [0.3.0] — 2026-12-05 — first public release
 
 ### Added

@@ -57,6 +57,11 @@ int main(int argc, char* argv[]) {
     engine.load(QUrl(QStringLiteral("qrc:/ui/Main.qml")));
     if (engine.rootObjects().isEmpty()) return 1;
     auto* window = qobject_cast<QQuickWindow*>(engine.rootObjects().first());
+    // otvori zadatu stranicu (testovi i snimci ekrana): WAVEWM_SETTINGS_PAGE=1 = Pozadina
+    if (bool ok = false; window) {
+        const int page = qEnvironmentVariableIntValue("WAVEWM_SETTINGS_PAGE", &ok);
+        if (ok) QMetaObject::invokeMethod(window, "openPage", Q_ARG(QVariant, page));
+    }
     QObject::connect(&server, &QLocalServer::newConnection, &app, [&server, window] {
         while (QLocalSocket* c = server.nextPendingConnection()) {
             QObject::connect(c, &QLocalSocket::disconnected, c, &QObject::deleteLater);

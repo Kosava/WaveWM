@@ -45,8 +45,8 @@ Usage: wavewm [OPTION]
   --launch ROLE [--print]
                     start the default application: terminal, browser, files
                     (--print only prints the command)
-  --wallpaper next|current|list
-                    next wallpaper, current pictures, folder categories
+  --wallpaper next|current|list|set IMAGE
+                    next wallpaper, current pictures, folder categories, use this picture now
   --screen blank|saver|status
                     blank the screen now, try the screensaver, show settings and idle time
   --migrate         move old LinuxWM settings to WaveWM (done automatically on start)

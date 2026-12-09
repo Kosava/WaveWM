@@ -74,10 +74,30 @@ pub fn serialize(settings: &[(String, Value)], serial: u32) -> Vec<u8> {
     out
 }
 
+/// Serijski broj iz postojećeg `_XSETTINGS_SETTINGS` (bajt 0 = redosled bajtova, 4..8 = serial).
+pub fn parse_serial(data: &[u8]) -> Option<u32> {
+    if data.len() < 12 { return None; }
+    let b = [data[4], data[5], data[6], data[7]];
+    Some(if data[0] == 0 { u32::from_le_bytes(b) } else { u32::from_be_bytes(b) })
+}
+
+/// Ime svojstva na rootu (i na samom prozoru, kao potvrda) za prozor koji nosi XSETTINGS.
+const PERSIST_ATOM: &[u8] = b"_WAVEWM_XSETTINGS_WINDOW";
+
 /// Vlasnik selekcije `_XSETTINGS_S<ekran>`.
+///
+/// Podešavanja su svojstvo jednog prozora. Qt taj prozor nađe **samo jednom**, pri pokretanju programa,
+/// i posle samo sluša njegove promene (ne prati nove XSETTINGS managere). Kad bi prozor pripadao vezi
+/// WM-a, nestao bi sa svakim restartom WM-a (pad, nova verzija), a programi koji već rade — npr.
+/// WavePanel — ostali bi zauvek na starim vrednostima: stara tema kursora nad panelom. Zato se prozor
+/// pravi na posebnoj vezi koja ga ostavlja posle zatvaranja (`RetainPermanent`, kao pixmap pozadine),
+/// njegov ID se pamti na rootu, a novi WM nastavi sa istim prozorom i serijskim brojem.
 pub struct XSettings {
+    root:   Window,
     window: Window,
+    sel:    Atom,
     prop:   Atom,
+    persist: Atom,
     serial: u32,
     last:   Vec<(String, Value)>,
 }
@@ -86,36 +106,65 @@ impl XSettings {
     /// Preuzmi selekciju. `None` ako je već ima drugi manager (npr. xsettingsd).
     pub fn acquire<C: Connection>(conn: &C, screen_num: usize) -> Option<Self> {
         let root = conn.setup().roots[screen_num].root;
-        let sel = conn.intern_atom(false, format!("_XSETTINGS_S{}", screen_num).as_bytes()).ok()?.reply().ok()?.atom;
-        let prop = conn.intern_atom(false, b"_XSETTINGS_SETTINGS").ok()?.reply().ok()?.atom;
-        let manager = conn.intern_atom(false, b"MANAGER").ok()?.reply().ok()?.atom;
+        let atom = |n: &[u8]| conn.intern_atom(false, n).ok()?.reply().ok().map(|r| r.atom);
+        let sel = atom(format!("_XSETTINGS_S{}", screen_num).as_bytes())?;
+        let prop = atom(b"_XSETTINGS_SETTINGS")?;
+        let manager = atom(b"MANAGER")?;
+        let persist = atom(PERSIST_ATOM)?;
 
         if conn.get_selection_owner(sel).ok()?.reply().ok()?.owner != x11rb::NONE {
             log::info!("XSETTINGS: another program already owns the selection — not taking it");
             return None;
         }
-        let window = conn.generate_id().ok()?;
-        conn.create_window(0, window, root, -10, -10, 1, 1, 0, WindowClass::INPUT_ONLY, 0,
-            &CreateWindowAux::new().event_mask(EventMask::PROPERTY_CHANGE)).ok()?;
+        let (window, reused) = match Self::persisted_window(conn, root, persist) {
+            Some(w) => (w, true),
+            None => (Self::create_persistent_window(screen_num, persist)?, false),
+        };
         conn.set_selection_owner(window, sel, CURRENT_TIME).ok()?;
         if conn.get_selection_owner(sel).ok()?.reply().ok()?.owner != window {
-            let _ = conn.destroy_window(window);
+            if !reused { let _ = conn.destroy_window(window); }
             return None;
         }
-        // obavijesti programe da manager postoji
+        let _ = conn.change_property32(PropMode::REPLACE, root, persist, AtomEnum::WINDOW, &[window]);
+        // serijski broj nastavlja odakle je stao prethodni WM (programi vide samo rastuće brojeve)
+        let serial = conn.get_property(false, window, prop, prop, 0, 1 << 16).ok()
+            .and_then(|c| c.reply().ok()).and_then(|r| parse_serial(&r.value)).unwrap_or(0);
+        // obavesti programe da manager postoji
         let ev = ClientMessageEvent::new(32, root, manager, [CURRENT_TIME, sel, window, 0, 0]);
         let _ = conn.send_event(false, root, EventMask::STRUCTURE_NOTIFY, ev);
         let _ = conn.flush();
-        log::info!("XSETTINGS manager active");
-        Some(Self { window, prop, serial: 0, last: Vec::new() })
+        log::info!("XSETTINGS manager active ({} window 0x{window:x})", if reused { "kept" } else { "new" });
+        Some(Self { root, window, sel, prop, persist, serial, last: Vec::new() })
     }
 
-    /// Objavi nove vrijednosti (ništa se ne šalje ako se nisu promijenile).
+    /// Prozor koji je ostavio prethodni WM: ID sa roota, ako prozor postoji i nosi istu oznaku
+    /// (ID nekog nestalog prozora je mogao dobiti tuđi prozor).
+    fn persisted_window<C: Connection>(conn: &C, root: Window, persist: Atom) -> Option<Window> {
+        let id = |w: Window| conn.get_property(false, w, persist, AtomEnum::WINDOW, 0, 1).ok()?
+            .reply().ok()?.value32()?.next();
+        let w = id(root).filter(|&w| w != x11rb::NONE)?;
+        (id(w) == Some(w)).then_some(w)
+    }
+
+    /// Nov prozor na posebnoj vezi koja ga ostavlja i posle izlaska WM-a.
+    fn create_persistent_window(screen_num: usize, persist: Atom) -> Option<Window> {
+        let (c, _) = x11rb::connect(None).ok()?;
+        let root = c.setup().roots[screen_num].root;
+        let window = c.generate_id().ok()?;
+        c.create_window(0, window, root, -10, -10, 1, 1, 0, WindowClass::INPUT_ONLY, 0,
+            &CreateWindowAux::new()).ok()?;
+        c.change_property32(PropMode::REPLACE, window, persist, AtomEnum::WINDOW, &[window]).ok()?;
+        c.set_close_down_mode(CloseDown::RETAIN_PERMANENT).ok()?;
+        c.get_input_focus().ok()?.reply().ok()?;      // sve obrađeno pre zatvaranja veze
+        Some(window)
+    }
+
+    /// Objavi nove vrednosti (ništa se ne šalje ako se nisu promenile).
     pub fn update<C: Connection>(&mut self, conn: &C, settings: Vec<(String, Value)>) {
-        if settings == self.last && self.serial > 0 {
+        if settings == self.last && !self.last.is_empty() {
             return;
         }
-        self.serial += 1;
+        self.serial = self.serial.wrapping_add(1);
         let data = serialize(&settings, self.serial);
         let _ = conn.change_property8(PropMode::REPLACE, self.window, self.prop, self.prop, &data);
         let _ = conn.flush();
@@ -124,8 +173,10 @@ impl XSettings {
 
     pub fn owns(&self, window: Window) -> bool { self.window == window }
 
-    /// Otpusti selekciju (isključeno u postavkama).
+    /// Otpusti selekciju (isključeno u postavkama): prozor se briše, programi više nemaju manager.
     pub fn release<C: Connection>(self, conn: &C) {
+        let _ = conn.set_selection_owner(x11rb::NONE, self.sel, CURRENT_TIME);
+        let _ = conn.delete_property(self.root, self.persist);
         let _ = conn.destroy_window(self.window);
         let _ = conn.flush();
     }
@@ -134,6 +185,14 @@ impl XSettings {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn serial_continues_from_the_previous_manager() {
+        let data = serialize(&[("Gtk/CursorThemeName".into(), Value::Str("Adwaita".into()))], 41);
+        assert_eq!(parse_serial(&data), Some(41));
+        assert_eq!(parse_serial(&[]), None);
+        assert_eq!(parse_serial(&[1, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0]), Some(7));   // MSB
+    }
 
     /// Minimalni parser po specifikaciji, da test provjeri stvarni raspored bajtova.
     fn parse(d: &[u8]) -> (u32, Vec<(String, Value, u32)>) {

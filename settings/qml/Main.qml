@@ -1,6 +1,5 @@
 import QtQuick
 import QtQuick.Controls
-import QtQuick.Dialogs
 import QtQuick.Layouts
 
 ApplicationWindow {
@@ -151,6 +150,14 @@ ApplicationWindow {
     function openGroup(g) {
         var p = lastTab[g]
         page = p !== undefined ? p : groups[g].tabs[0].page
+    }
+    function addWallpaperFolder() {
+        picker.pick("folder", qsTr("Choose a wallpapers folder"), "", p => backend.addWallpaperFolder(p))
+    }
+    function pickWallpaperImage() {
+        // kreće od trenutne slike, pa od prvog foldera sa pozadinama, pa od ličnog foldera
+        const start = backend.wallpaperPath !== "" ? backend.wallpaperPath : (backend.wallpaperFolders.length > 0 ? backend.wallpaperFolders[0] : "")
+        picker.pick("image", qsTr("Choose a wallpaper image"), start, p => backend.wallpaperPath = p)
     }
     function openPage(p) {
         page = p
@@ -665,215 +672,469 @@ ApplicationWindow {
                 }
 
                 // ===== Pozadina =====
+                // Raspored (BUG-015): gore pregled na umanjenom monitoru i podešavanja, ispod folderi, pa galerija.
+                // Cela stranica se pomera (i u malom prozoru), galerija nema svoj skrol.
+                // Klik na sličicu: „Jedna slika“ → ta slika; „Iz foldera“ → slajd-šou kreće od nje. Važi posle „Primeni“.
                 Page {
                     id: wpPage
-                    spacing: 12
+                    spacing: 0
                     readonly property bool folderMode: backend.wallpaperSource === "folder"
                     // zavisnosti: kad se promene folderi ili kategorija, liste se računaju ponovo
-                    readonly property var cats: { backend.wallpaperFolders; return backend.wallpaperCategories() }
-                    readonly property var images: { backend.wallpaperFolders; backend.wallpaperCategory;
-                                                    return folderMode ? backend.wallpaperImages(backend.wallpaperCategory, 600) : [] }
+                    readonly property var cats: { backend.wallpaperFolders; backend.wallpaperFoldersOff; return backend.wallpaperCategories() }
+                    readonly property var images: { backend.wallpaperFolders; backend.wallpaperFoldersOff; backend.wallpaperCategory;
+                                                    return folderMode ? backend.wallpaperImages(backend.wallpaperCategory, 600)
+                                                                      : backend.wallpaperGallery(300) }
                     property var current: []
+                    // šta pokazuje pregled: izabrana slika, pa ona koja je na ekranu
+                    readonly property string previewPath: !folderMode ? backend.wallpaperPath
+                        : (backend.wallpaperPick !== "" ? backend.wallpaperPick : (current.length > 0 ? current[0] : (images.length > 0 ? images[0] : "")))
+                    readonly property bool previewPending: folderMode ? backend.wallpaperPick !== "" : backend.dirty
                     Timer {
                         interval: 2000; repeat: true; triggeredOnStart: true
-                        running: wpPage.visible && wpPage.folderMode
+                        running: wpPage.visible
                         onTriggered: wpPage.current = backend.currentWallpapers()
                     }
+                    function fileName(p) { return p.split("/").pop() }
 
                     Heading { text: qsTr("Desktop wallpaper") }
-                    Hint { text: qsTr("The WM sets the wallpaper itself (no feh needed), separately for each monitor; transparent terminals and the panel see it too. With no image or folder chosen, the WM leaves the background alone.") }
-                    RowLayout {
-                        spacing: 8
-                        FlatButton { text: qsTr("Single image"); highlighted: !wpPage.folderMode; onClicked: backend.wallpaperSource = "image" }
-                        FlatButton { text: qsTr("From folders"); highlighted: wpPage.folderMode; onClicked: backend.wallpaperSource = "folder" }
-                    }
-
-                    // --- jedna slika ---
-                    RowLayout {
-                        Layout.fillWidth: true
-                        visible: !wpPage.folderMode
-                        TextField {
-                            Layout.fillWidth: true
-                            text: backend.wallpaperPath
-                            placeholderText: qsTr("/path/to/image.jpg")
-                            color: root.cFg
-                            placeholderTextColor: root.cDim
-                            onTextEdited: backend.wallpaperPath = text
-                            background: Rectangle { radius: 7; color: root.cAlt; border.color: root.cBorder }
-                        }
-                        FlatButton { text: qsTr("Choose…"); onClicked: fileDialog.open() }
-                        FlatButton { text: qsTr("Remove"); onClicked: backend.wallpaperPath = "" }
-                    }
-
-                    // --- folderi ---
-                    ColumnLayout {
-                        Layout.fillWidth: true
-                        visible: wpPage.folderMode
-                        spacing: 6
-                        Repeater {
-                            model: backend.wallpaperFolders
-                            RowLayout {
-                                Layout.fillWidth: true
-                                Rectangle { width: 4; height: 22; radius: 2; color: root.cAccent }
-                                Label { Layout.fillWidth: true; text: modelData; color: root.cFg; elide: Text.ElideMiddle }
-                                FlatButton { text: qsTr("Remove"); implicitWidth: 80; onClicked: backend.removeWallpaperFolder(index) }
-                            }
-                        }
-                        RowLayout {
-                            FlatButton { text: qsTr("Add folder…"); implicitWidth: 140; onClicked: wallpaperFolderDialog.open() }
-                            FlatButton {
-                                objectName: "addBundledWallpapers"
-                                visible: backend.bundledWallpapers !== "" && backend.wallpaperFolders.indexOf(backend.bundledWallpapers) < 0
-                                text: qsTr("Add WaveWM wallpapers"); implicitWidth: 190
-                                onClicked: backend.addWallpaperFolder(backend.bundledWallpapers)
-                            }
-                            Hint {
-                                text: backend.wallpaperFolders.length === 0
-                                      ? qsTr("Add a folder with images. Every subfolder is its own category (e.g. Nature / Mountains).")
-                                      : qsTr("Images: JPEG, PNG, WebP, BMP. Subfolders are categories.")
-                            }
-                        }
-                        RowLayout {
-                            spacing: 10
-                            Label { text: qsTr("Category"); color: root.cFg }
-                            ComboBox {
-                                Layout.preferredWidth: 300
-                                model: wpPage.cats.map(c => c.label + "  (" + c.count + ")")
-                                currentIndex: { count; return Math.max(0, wpPage.cats.findIndex(c => c.path === backend.wallpaperCategory)) }
-                                onActivated: i => backend.wallpaperCategory = wpPage.cats[i].path
-                            }
-                            Label { text: qsTr("Order"); color: root.cFg; leftPadding: 8 }
-                            ComboBox {
-                                Layout.preferredWidth: 150
-                                textRole: "label"; valueRole: "value"
-                                model: [{ label: qsTr("Random"), value: "random" }, { label: qsTr("In order"), value: "sequential" }]
-                                currentIndex: Math.max(0, indexOfValue(backend.wallpaperOrder))
-                                onActivated: backend.wallpaperOrder = currentValue
-                            }
-                        }
-                        RowLayout {
-                            spacing: 10
-                            Label { text: qsTr("Change image"); color: root.cFg }
-                            ComboBox {
-                                id: intervalBox
-                                Layout.preferredWidth: 240
-                                textRole: "label"; valueRole: "value"
-                                readonly property var base: [
-                                    { label: qsTr("Never (change by hand)"), value: 0 }, { label: qsTr("every 5 minutes"), value: 5 },
-                                    { label: qsTr("every 15 minutes"), value: 15 }, { label: qsTr("every 30 minutes"), value: 30 },
-                                    { label: qsTr("every hour"), value: 60 }, { label: qsTr("every 3 hours"), value: 180 },
-                                    { label: qsTr("every 12 hours"), value: 720 }, { label: qsTr("once a day"), value: 1440 }]
-                                // vrednost upisana ručno (npr. 45) se i dalje vidi
-                                model: base.some(o => o.value === backend.wallpaperInterval) ? base
-                                       : base.concat([{ label: qsTr("every %1 min").arg(backend.wallpaperInterval), value: backend.wallpaperInterval }])
-                                // `count`: ponovo izračunaj kad se lista napravi (model je i sam izraz)
-                                currentIndex: { count; return Math.max(0, indexOfValue(backend.wallpaperInterval)) }
-                                onActivated: backend.wallpaperInterval = currentValue
-                            }
-                            Check {
-                                text: qsTr("A different image on each monitor")
-                                checked: backend.wallpaperPerMonitor
-                                onToggled: backend.wallpaperPerMonitor = checked
-                            }
-                        }
-                    }
-
-                    // --- zajedničko ---
-                    RowLayout {
-                        spacing: 10
-                        Label { text: qsTr("Fit"); color: root.cFg }
-                        ComboBox {
-                            id: modeBox
-                            Layout.preferredWidth: 200
-                            textRole: "label"
-                            valueRole: "value"
-                            model: [
-                                { label: qsTr("Fill"), value: "fill" },
-                                { label: qsTr("Stretch"), value: "scale" },
-                                { label: qsTr("Fit (max)"), value: "max" },
-                                { label: qsTr("Center"), value: "center" },
-                                { label: qsTr("Tile"), value: "tile" }
-                            ]
-                            currentIndex: Math.max(0, indexOfValue(backend.wallpaperMode))
-                            onActivated: backend.wallpaperMode = currentValue
-                        }
-                        Label { text: qsTr("Background color"); color: root.cFg; leftPadding: 8 }
-                        Rectangle { width: 22; height: 22; radius: 5; color: backend.wallpaperColor; border.color: root.cBorder }
-                        Field {
-                            Layout.preferredWidth: 96
-                            text: backend.wallpaperColor
-                            onEditingFinished: { backend.wallpaperColor = text; text = Qt.binding(() => backend.wallpaperColor) }
-                        }
-                        Item { Layout.fillWidth: true }
-                        FlatButton {
-                            visible: wpPage.folderMode
-                            text: qsTr("Next image")
-                            implicitWidth: 130
-                            enabled: !backend.dirty
-                            ToolTip.visible: hovered
-                            ToolTip.text: backend.dirty ? qsTr("\"Apply\" first") : qsTr("Shortcut: the \"Next wallpaper\" action on the Shortcuts tab")
-                            onClicked: { backend.nextWallpaper(); wpRefresh.restart() }
-                            Timer { id: wpRefresh; interval: 1500; onTriggered: wpPage.current = backend.currentWallpapers() }
-                        }
-                    }
-
-                    Card {
+                    ScrollView {
+                        id: wpScroll
                         Layout.fillWidth: true
                         Layout.fillHeight: true
+                        contentWidth: availableWidth
                         clip: true
-                        // jedna slika: pregled
-                        Image {
-                            visible: !wpPage.folderMode
-                            anchors.fill: parent
-                            anchors.margins: 8
-                            fillMode: Image.PreserveAspectFit
-                            asynchronous: true
-                            source: !wpPage.folderMode && backend.wallpaperPath !== "" ? "file://" + backend.wallpaperPath : ""
-                        }
-                        // folder: sličice izabrane kategorije; trenutne su uokvirene
-                        GridView {
-                            id: thumbs
-                            visible: wpPage.folderMode
-                            anchors.fill: parent
-                            anchors.margins: 8
-                            cellWidth: 172; cellHeight: 112
-                            model: wpPage.images
-                            boundsBehavior: Flickable.StopAtBounds
-                            ScrollBar.vertical: ScrollBar {}
-                            delegate: Item {
-                                width: thumbs.cellWidth; height: thumbs.cellHeight
-                                readonly property bool isCurrent: wpPage.current.indexOf(modelData) >= 0
-                                Rectangle {
-                                    anchors.fill: parent; anchors.margins: 3
-                                    radius: 6
-                                    color: root.cBg
-                                    border.width: isCurrent ? 3 : (ma.containsMouse ? 1 : 0)
-                                    border.color: isCurrent ? root.cAccent : root.cBorder
-                                    Image {
-                                        anchors.fill: parent; anchors.margins: 4
-                                        source: "file://" + modelData
-                                        sourceSize: Qt.size(160, 100)
-                                        fillMode: Image.PreserveAspectCrop
-                                        asynchronous: true
-                                        cache: true
+                        ColumnLayout {
+                            width: wpScroll.availableWidth - 4
+                            spacing: 14
+
+                            // ── pregled + podešavanja ──
+                            Card {
+                                Layout.fillWidth: true
+                                implicitHeight: hero.implicitHeight + 32
+                                GridLayout {
+                                    id: hero
+                                    anchors { fill: parent; margins: 16 }
+                                    columns: width > 640 ? 2 : 1
+                                    columnSpacing: 24
+                                    rowSpacing: 16
+
+                                    // umanjen monitor
+                                    ColumnLayout {
+                                        Layout.alignment: Qt.AlignTop | Qt.AlignHCenter
+                                        spacing: 0
+                                        Rectangle {
+                                            id: monitor
+                                            objectName: "wallpaperPreview"
+                                            Layout.preferredWidth: 300
+                                            Layout.preferredHeight: 188
+                                            radius: 8
+                                            color: "#111318"
+                                            Rectangle {
+                                                id: screenArea
+                                                anchors { fill: parent; margins: 6 }
+                                                radius: 4
+                                                color: backend.wallpaperColor
+                                                clip: true
+                                                Image {
+                                                    anchors.fill: parent
+                                                    source: wpPage.previewPath !== "" ? "file://" + wpPage.previewPath : ""
+                                                    asynchronous: true
+                                                    cache: true
+                                                    // isto kao WM: fill seče, scale razvlači, max uklapa, center bez skaliranja, tile ponavlja
+                                                    fillMode: ({ fill: Image.PreserveAspectCrop, scale: Image.Stretch, max: Image.PreserveAspectFit,
+                                                                 center: Image.Pad, tile: Image.Tile })[backend.wallpaperMode] ?? Image.PreserveAspectCrop
+                                                    // center/tile: slika u razmeri ~1:6 kao 1920 px ekran na 300 px pregledu
+                                                    sourceSize: backend.wallpaperMode === "center" || backend.wallpaperMode === "tile"
+                                                                ? Qt.size(screenArea.width * 0.55, 0) : Qt.size(600, 400)
+                                                }
+                                                Label {
+                                                    anchors.centerIn: parent
+                                                    visible: wpPage.previewPath === ""
+                                                    text: qsTr("No wallpaper — the WM leaves the background alone")
+                                                    color: "#c8ccd4"; font.pixelSize: 12
+                                                    width: parent.width - 24; wrapMode: Text.WordWrap
+                                                    horizontalAlignment: Text.AlignHCenter
+                                                }
+                                            }
+                                        }
+                                        Rectangle { Layout.alignment: Qt.AlignHCenter; width: 40; height: 16; color: "#1c1f26" }
+                                        Rectangle { Layout.alignment: Qt.AlignHCenter; width: 120; height: 6; radius: 3; color: "#1c1f26" }
+                                        Label {
+                                            Layout.topMargin: 10
+                                            Layout.preferredWidth: 300
+                                            horizontalAlignment: Text.AlignHCenter
+                                            elide: Text.ElideMiddle
+                                            text: wpPage.previewPath === "" ? "" : wpPage.fileName(wpPage.previewPath)
+                                            color: root.cFg; font.bold: true
+                                        }
+                                        Label {
+                                            Layout.preferredWidth: 300
+                                            horizontalAlignment: Text.AlignHCenter
+                                            text: wpPage.previewPath === "" ? "" : wpPage.previewPending ? qsTr("Selected — \"Apply\" puts it on screen")
+                                                                                                         : qsTr("On screen now")
+                                            color: wpPage.previewPending ? root.cAccent : root.cDim
+                                            font.pixelSize: 12
+                                        }
+                                    }
+
+                                    // podešavanja
+                                    GridLayout {
+                                        Layout.fillWidth: true
+                                        Layout.alignment: Qt.AlignTop
+                                        columns: 2
+                                        columnSpacing: 14
+                                        rowSpacing: 10
+
+                                        Label { text: qsTr("Source"); color: root.cDim }
+                                        Rectangle {          // segmentno dugme: dva izbora u jednom okviru
+                                            Layout.fillWidth: true
+                                            Layout.maximumWidth: 380
+                                            implicitHeight: 38
+                                            radius: 8
+                                            color: root.cBg
+                                            border.color: root.cBorder
+                                            Row {
+                                                anchors { fill: parent; margins: 3 }
+                                                Repeater {
+                                                    model: [{ v: "image", t: qsTr("Single image") }, { v: "folder", t: qsTr("From folders") }]
+                                                    Rectangle {
+                                                        required property var modelData
+                                                        readonly property bool on: backend.wallpaperSource === modelData.v
+                                                        width: (parent.width) / 2; height: parent.height
+                                                        radius: 6
+                                                        color: on ? root.cAccent : (segMa.containsMouse ? root.cAlt : "transparent")
+                                                        Label {
+                                                            anchors.centerIn: parent
+                                                            text: modelData.t
+                                                            color: on ? root.cOnAccent : root.cFg
+                                                            font.bold: on
+                                                        }
+                                                        MouseArea {
+                                                            id: segMa
+                                                            anchors.fill: parent
+                                                            hoverEnabled: true
+                                                            cursorShape: Qt.PointingHandCursor
+                                                            onClicked: backend.wallpaperSource = modelData.v
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                        }
+
+                                        Label { text: qsTr("Fit"); color: root.cDim }
+                                        CardCombo {
+                                            Layout.fillWidth: true
+                                            Layout.maximumWidth: 380
+                                            textRole: "label"; valueRole: "value"
+                                            model: [
+                                                { label: qsTr("Fill"), value: "fill" },
+                                                { label: qsTr("Stretch"), value: "scale" },
+                                                { label: qsTr("Fit (max)"), value: "max" },
+                                                { label: qsTr("Center"), value: "center" },
+                                                { label: qsTr("Tile"), value: "tile" }
+                                            ]
+                                            currentIndex: { count; return Math.max(0, indexOfValue(backend.wallpaperMode)) }
+                                            onActivated: backend.wallpaperMode = currentValue
+                                        }
+
+                                        Label { text: qsTr("Background color"); color: root.cDim }
+                                        RowLayout {
+                                            spacing: 6
+                                            Repeater {
+                                                model: ["#000000", "#1a1b26", "#2e3440", "#3b4252", "#5e81ac", "#d8dee9", "#ffffff"]
+                                                Rectangle {
+                                                    required property string modelData
+                                                    width: 24; height: 24; radius: 12
+                                                    color: modelData
+                                                    border.width: backend.wallpaperColor.toLowerCase() === modelData ? 3 : 1
+                                                    border.color: backend.wallpaperColor.toLowerCase() === modelData ? root.cAccent : root.cBorder
+                                                    MouseArea {
+                                                        anchors.fill: parent
+                                                        cursorShape: Qt.PointingHandCursor
+                                                        onClicked: backend.wallpaperColor = parent.modelData
+                                                    }
+                                                }
+                                            }
+                                            Field {
+                                                Layout.preferredWidth: 92
+                                                text: backend.wallpaperColor
+                                                onEditingFinished: { backend.wallpaperColor = text; text = Qt.binding(() => backend.wallpaperColor) }
+                                            }
+                                        }
+
+                                        Label { text: qsTr("Folders"); color: root.cDim }
+                                        Rectangle {          // padajući meni: folderi sa uključi/isključi, dodaj, ukloni
+                                            id: foldersBox
+                                            objectName: "wallpaperFoldersBox"
+                                            Layout.fillWidth: true
+                                            Layout.maximumWidth: 380
+                                            implicitHeight: 36
+                                            radius: 7
+                                            color: root.cBg
+                                            border.color: foldersPopup.visible || fbMa.containsMouse ? root.cAccent : root.cBorder
+                                            readonly property int onCount: { backend.wallpaperFoldersOff; return backend.wallpaperFolders.filter((f, i) => backend.wallpaperFolderOn(i)).length }
+                                            Label {
+                                                anchors { verticalCenter: parent.verticalCenter; left: parent.left; leftMargin: 12; right: arrow.left; rightMargin: 8 }
+                                                text: backend.wallpaperFolders.length === 0 ? qsTr("No folders — add one")
+                                                      : foldersBox.onCount === backend.wallpaperFolders.length ? qsTr("%n folder(s)", "", backend.wallpaperFolders.length)
+                                                      : qsTr("%1 of %2 folders on").arg(foldersBox.onCount).arg(backend.wallpaperFolders.length)
+                                                color: backend.wallpaperFolders.length === 0 ? root.cDim : root.cFg
+                                                elide: Text.ElideRight
+                                            }
+                                            Label { id: arrow; anchors.verticalCenter: parent.verticalCenter; anchors.right: parent.right; anchors.rightMargin: 12; text: "▾"; color: root.cDim }
+                                            MouseArea { id: fbMa; anchors.fill: parent; hoverEnabled: true; cursorShape: Qt.PointingHandCursor; onClicked: foldersPopup.open() }
+                                            Popup {
+                                                id: foldersPopup
+                                                objectName: "wallpaperFoldersPopup"
+                                                y: foldersBox.height + 4
+                                                width: Math.max(foldersBox.width, 500)
+                                                x: foldersBox.width - width          // poravnat desno: ne izlazi iz prozora
+                                                padding: 6
+                                                background: Rectangle { color: root.cBg; radius: 9; border.color: root.cBorder }
+                                                contentItem: ColumnLayout {
+                                                    spacing: 2
+                                                    Label {
+                                                        visible: backend.wallpaperFolders.length > 0
+                                                        Layout.margins: 8; Layout.bottomMargin: 2
+                                                        text: qsTr("Switched-off folders stay on the list but their pictures are not used.")
+                                                        color: root.cDim; font.pixelSize: 12; wrapMode: Text.WordWrap; Layout.fillWidth: true
+                                                    }
+                                                    Repeater {
+                                                        model: backend.wallpaperFolders
+                                                        Rectangle {
+                                                            id: frow
+                                                            required property string modelData
+                                                            required property int index
+                                                            readonly property bool on: { backend.wallpaperFoldersOff; return backend.wallpaperFolderOn(index) }
+                                                            Layout.fillWidth: true
+                                                            implicitHeight: 46
+                                                            radius: 7
+                                                            color: frowMa.containsMouse ? root.cAlt : "transparent"
+                                                            MouseArea { id: frowMa; anchors.fill: parent; hoverEnabled: true; cursorShape: Qt.PointingHandCursor
+                                                                        onClicked: backend.setWallpaperFolderOn(frow.index, !frow.on) }
+                                                            RowLayout {
+                                                                anchors { fill: parent; leftMargin: 10; rightMargin: 4 }
+                                                                spacing: 10
+                                                                Rectangle {          // kvadratić za uključi/isključi
+                                                                    implicitWidth: 20; implicitHeight: 20; radius: 5
+                                                                    color: frow.on ? root.cAccent : "transparent"
+                                                                    border.color: frow.on ? root.cAccent : root.cDim
+                                                                    border.width: 1.5
+                                                                    Label { anchors.centerIn: parent; visible: frow.on; text: "✓"; color: root.cOnAccent; font.bold: true; font.pixelSize: 13 }
+                                                                }
+                                                                ColumnLayout {
+                                                                    Layout.fillWidth: true
+                                                                    spacing: 0
+                                                                    Label { Layout.fillWidth: true; text: frow.modelData.split("/").filter(x => x !== "").pop() || "/"
+                                                                            color: frow.on ? root.cFg : root.cDim; font.bold: true; elide: Text.ElideRight }
+                                                                    Label { Layout.fillWidth: true; text: frow.modelData; color: root.cDim; font.pixelSize: 11; elide: Text.ElideMiddle }
+                                                                }
+                                                                Label { text: qsTr("%n picture(s)", "", backend.imageCount(frow.modelData)); color: root.cDim; font.pixelSize: 12 }
+                                                                Rectangle {          // ukloni sa liste
+                                                                    implicitWidth: 30; implicitHeight: 30; radius: 6
+                                                                    color: rmMa.containsMouse ? Qt.rgba(root.cDanger.r, root.cDanger.g, root.cDanger.b, 0.15) : "transparent"
+                                                                    Label { anchors.centerIn: parent; text: "✕"; color: rmMa.containsMouse ? root.cDanger : root.cDim }
+                                                                    MouseArea { id: rmMa; anchors.fill: parent; hoverEnabled: true; cursorShape: Qt.PointingHandCursor
+                                                                                ToolTip.visible: containsMouse; ToolTip.delay: 500; ToolTip.text: qsTr("Remove from the list (files are not touched)")
+                                                                                onClicked: backend.removeWallpaperFolder(frow.index) }
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                    Rectangle { visible: backend.wallpaperFolders.length > 0; Layout.fillWidth: true; Layout.topMargin: 4; Layout.bottomMargin: 4; height: 1; color: root.cBorder }
+                                                    RowLayout {
+                                                        Layout.fillWidth: true
+                                                        Layout.margins: 4
+                                                        spacing: 8
+                                                        FlatButton { text: qsTr("+ Add folder…"); implicitWidth: 150; onClicked: { foldersPopup.close(); root.addWallpaperFolder() } }
+                                                        FlatButton {
+                                                            objectName: "addBundledWallpapers"
+                                                            visible: backend.bundledWallpapers !== "" && backend.wallpaperFolders.indexOf(backend.bundledWallpapers) < 0
+                                                            text: qsTr("Add WaveWM wallpapers"); implicitWidth: 200
+                                                            onClicked: backend.addWallpaperFolder(backend.bundledWallpapers)
+                                                        }
+                                                        Item { Layout.fillWidth: true }
+                                                    }
+                                                }
+                                            }
+                                        }
+
+                                        // --- samo „Iz foldera“ ---
+                                        Label { visible: wpPage.folderMode; text: qsTr("Order"); color: root.cDim }
+                                        CardCombo {
+                                            visible: wpPage.folderMode
+                                            Layout.fillWidth: true
+                                            Layout.maximumWidth: 380
+                                            textRole: "label"; valueRole: "value"
+                                            model: [{ label: qsTr("Random"), value: "random" }, { label: qsTr("In order"), value: "sequential" }]
+                                            currentIndex: { count; return Math.max(0, indexOfValue(backend.wallpaperOrder)) }
+                                            onActivated: backend.wallpaperOrder = currentValue
+                                        }
+                                        Label { visible: wpPage.folderMode; text: qsTr("Change image"); color: root.cDim }
+                                        CardCombo {
+                                            id: intervalBox
+                                            visible: wpPage.folderMode
+                                            Layout.fillWidth: true
+                                            Layout.maximumWidth: 380
+                                            textRole: "label"; valueRole: "value"
+                                            readonly property var base: [
+                                                { label: qsTr("Never (change by hand)"), value: 0 }, { label: qsTr("every 5 minutes"), value: 5 },
+                                                { label: qsTr("every 15 minutes"), value: 15 }, { label: qsTr("every 30 minutes"), value: 30 },
+                                                { label: qsTr("every hour"), value: 60 }, { label: qsTr("every 3 hours"), value: 180 },
+                                                { label: qsTr("every 12 hours"), value: 720 }, { label: qsTr("once a day"), value: 1440 }]
+                                            // vrednost upisana ručno (npr. 45) se i dalje vidi
+                                            model: base.some(o => o.value === backend.wallpaperInterval) ? base
+                                                   : base.concat([{ label: qsTr("every %1 min").arg(backend.wallpaperInterval), value: backend.wallpaperInterval }])
+                                            // `count`: ponovo izračunaj kad se lista napravi (model je i sam izraz)
+                                            currentIndex: { count; return Math.max(0, indexOfValue(backend.wallpaperInterval)) }
+                                            onActivated: backend.wallpaperInterval = currentValue
+                                        }
+                                        Item { visible: wpPage.folderMode; implicitWidth: 1 }
+                                        Check {
+                                            visible: wpPage.folderMode
+                                            text: qsTr("A different image on each monitor")
+                                            checked: backend.wallpaperPerMonitor
+                                            onToggled: backend.wallpaperPerMonitor = checked
+                                        }
+                                        Item { visible: wpPage.folderMode; implicitWidth: 1 }
+                                        FlatButton {
+                                            visible: wpPage.folderMode
+                                            text: qsTr("Next image")
+                                            implicitWidth: 150
+                                            enabled: !backend.dirty
+                                            ToolTip.visible: hovered
+                                            ToolTip.text: backend.dirty ? qsTr("\"Apply\" first") : qsTr("Shortcut: the \"Next wallpaper\" action on the Shortcuts tab")
+                                            onClicked: { backend.nextWallpaper(); wpRefresh.restart() }
+                                            Timer { id: wpRefresh; interval: 1500; onTriggered: wpPage.current = backend.currentWallpapers() }
+                                        }
+
+                                        // --- samo „Jedna slika“ ---
+                                        Label { visible: !wpPage.folderMode; text: qsTr("Image"); color: root.cDim }
+                                        Field {
+                                            visible: !wpPage.folderMode
+                                            Layout.fillWidth: true
+                                            Layout.maximumWidth: 380
+                                            text: backend.wallpaperPath
+                                            placeholderText: qsTr("/path/to/image.jpg")
+                                            onTextEdited: backend.wallpaperPath = text
+                                        }
+                                        Item { visible: !wpPage.folderMode; implicitWidth: 1 }
+                                        RowLayout {
+                                            visible: !wpPage.folderMode
+                                            spacing: 8
+                                            FlatButton { text: qsTr("Choose…"); implicitWidth: 120; onClicked: root.pickWallpaperImage() }
+                                            FlatButton { text: qsTr("Remove"); implicitWidth: 100; enabled: backend.wallpaperPath !== ""; onClicked: backend.wallpaperPath = "" }
+                                        }
                                     }
                                 }
-                                MouseArea {
-                                    id: ma
-                                    anchors.fill: parent
-                                    hoverEnabled: true
-                                    onDoubleClicked: backend.useWallpaperImage(modelData)
-                                    ToolTip.visible: containsMouse
-                                    ToolTip.delay: 600
-                                    ToolTip.text: modelData.split("/").pop() + "\n" + qsTr("Double-click: use only this image")
+                            }
+
+                            // ── galerija ──
+                            RowLayout {
+                                Layout.fillWidth: true
+                                Layout.topMargin: 4
+                                spacing: 10
+                                Section { text: wpPage.folderMode ? qsTr("Pictures") : qsTr("Pick a picture"); Layout.topMargin: 0 }
+                                Label {
+                                    text: qsTr("%n picture(s)", "", wpPage.images.length)
+                                    color: root.cDim
+                                }
+                                Item { Layout.fillWidth: true }
+                                Label { visible: wpPage.folderMode && wpPage.cats.length > 1; text: qsTr("Category"); color: root.cDim }
+                                CardCombo {
+                                    visible: wpPage.folderMode && wpPage.cats.length > 1
+                                    Layout.preferredWidth: 280
+                                    model: wpPage.cats.map(c => c.label + "  (" + c.count + ")")
+                                    currentIndex: { count; return Math.max(0, wpPage.cats.findIndex(c => c.path === backend.wallpaperCategory)) }
+                                    onActivated: i => backend.wallpaperCategory = wpPage.cats[i].path
                                 }
                             }
-                        }
-                        Label {
-                            anchors.centerIn: parent
-                            visible: wpPage.folderMode ? wpPage.images.length === 0 : backend.wallpaperPath === ""
-                            text: wpPage.folderMode ? qsTr("No images in the chosen folders") : qsTr("No image chosen")
-                            color: root.cDim
+                            Hint {
+                                text: wpPage.folderMode
+                                      ? qsTr("Click a picture to start the slideshow with it; \"Apply\" puts it on screen. Double-click: use only this picture.")
+                                      : qsTr("Click a picture to use it as the wallpaper, then \"Apply\".")
+                            }
+                            Flow {
+                                id: thumbs
+                                objectName: "wallpaperGallery"
+                                Layout.fillWidth: true
+                                spacing: 10
+                                // sličice popunjavaju red: koliko staje od ~170 px, pa jednako razvučene (16:10)
+                                readonly property int cols: Math.max(1, Math.floor((width + spacing) / (170 + spacing)))
+                                readonly property real tileW: Math.floor((width - (cols - 1) * spacing) / cols)
+                                Repeater {
+                                    model: wpPage.images
+                                    delegate: Rectangle {
+                                        id: thumb
+                                        required property string modelData
+                                        readonly property bool isCurrent: wpPage.current.indexOf(modelData) >= 0
+                                        readonly property bool isPicked: wpPage.folderMode ? backend.wallpaperPick === modelData
+                                                                                         : backend.wallpaperPath === modelData
+                                        objectName: "wallpaperThumb"
+                                        width: thumbs.tileW; height: Math.round(thumbs.tileW * 0.625)
+                                        radius: 8
+                                        color: root.cAlt
+                                        border.width: isPicked ? 3 : (thumbMa.containsMouse ? 2 : 1)
+                                        border.color: isPicked ? root.cAccent : (thumbMa.containsMouse ? Qt.lighter(root.cBorder, 1.4) : root.cBorder)
+                                        Image {
+                                            anchors { fill: parent; margins: 3 }
+                                            source: "file://" + thumb.modelData
+                                            sourceSize: Qt.size(320, 200)
+                                            fillMode: Image.PreserveAspectCrop
+                                            asynchronous: true
+                                            cache: true
+                                            clip: true
+                                        }
+                                        Rectangle {           // „na ekranu“
+                                            visible: thumb.isCurrent
+                                            anchors { left: parent.left; bottom: parent.bottom; margins: 8 }
+                                            width: onScreen.implicitWidth + 12; height: 20; radius: 10
+                                            color: "#cc000000"
+                                            Label { id: onScreen; anchors.centerIn: parent; text: qsTr("On screen"); color: "white"; font.pixelSize: 11 }
+                                        }
+                                        Rectangle {           // izabrana
+                                            visible: thumb.isPicked
+                                            anchors { right: parent.right; top: parent.top; margins: 8 }
+                                            width: 24; height: 24; radius: 12
+                                            color: root.cAccent
+                                            Label { anchors.centerIn: parent; text: "✓"; color: root.cOnAccent; font.bold: true }
+                                        }
+                                        MouseArea {
+                                            id: thumbMa
+                                            anchors.fill: parent
+                                            hoverEnabled: true
+                                            cursorShape: Qt.PointingHandCursor
+                                            onClicked: backend.pickWallpaperImage(thumb.modelData)
+                                            onDoubleClicked: backend.useWallpaperImage(thumb.modelData)
+                                            ToolTip.visible: containsMouse
+                                            ToolTip.delay: 600
+                                            ToolTip.text: wpPage.fileName(thumb.modelData)
+                                        }
+                                    }
+                                }
+                            }
+                            // prazno stanje
+                            Card {
+                                visible: wpPage.images.length === 0
+                                Layout.fillWidth: true
+                                implicitHeight: 120
+                                ColumnLayout {
+                                    anchors.centerIn: parent
+                                    spacing: 8
+                                    Label {
+                                        Layout.alignment: Qt.AlignHCenter
+                                        text: wpPage.folderMode ? qsTr("No images in the chosen folders") : qsTr("No pictures to pick from yet")
+                                        color: root.cDim
+                                    }
+                                    FlatButton {
+                                        Layout.alignment: Qt.AlignHCenter
+                                        text: wpPage.folderMode || backend.wallpaperFolders.length === 0 ? qsTr("Add folder…") : qsTr("Choose…")
+                                        implicitWidth: 150
+                                        onClicked: wpPage.folderMode || backend.wallpaperFolders.length === 0 ? root.addWallpaperFolder() : root.pickWallpaperImage()
+                                    }
+                                }
+                            }
+                            Item { implicitHeight: 4 }
                         }
                     }
                 }
@@ -1866,7 +2127,7 @@ ApplicationWindow {
                             placeholderText: qsTr("~/Pictures/Screenshots (default)")
                             onTextEdited: backend.shotDir = text
                         }
-                        FlatButton { text: qsTr("Choose…"); onClicked: shotFolderDialog.open() }
+                        FlatButton { text: qsTr("Choose…"); onClicked: picker.pick("folder", qsTr("Choose the screenshots folder"), backend.shotDir, p => backend.shotDir = p) }
                         FlatButton { text: qsTr("Default"); implicitWidth: 140; onClicked: backend.shotDir = "" }
                     }
                     RowLayout {
@@ -3007,7 +3268,7 @@ ApplicationWindow {
                                 placeholderText: qsTr("~/Desktop (default)")
                                 onTextEdited: backend.desktopFolder = text
                             }
-                            FlatButton { text: qsTr("Choose…"); onClicked: folderDialog.open() }
+                            FlatButton { text: qsTr("Choose…"); onClicked: picker.pick("folder", qsTr("Choose the icons folder"), backend.desktopFolder, p => backend.desktopFolder = p) }
                             FlatButton { text: qsTr("Default"); implicitWidth: 140; onClicked: backend.desktopFolder = "" }
                         }
                     }
@@ -3172,29 +3433,257 @@ ApplicationWindow {
         }
     }
 
-    FolderDialog {
-        id: folderDialog
-        title: qsTr("Choose the icons folder")
-        onAccepted: backend.desktopFolder = backend.localPath(selectedFolder.toString())
-    }
+    // ===== Birač foldera / slike =====
+    // Umesto Qt-ovog dijaloga (bez platformske teme dobija se Basic stil u boji akcenta): u bojama teme, kao ostatak
+    // postavki. picker.pick("folder" | "image", naslov, početni folder, funkcija(putanja))
+    Popup {
+        id: picker
+        objectName: "pathPicker"
+        property string mode: "folder"
+        property string title: ""
+        property string dir: ""
+        property string selected: ""
+        property var done: null
+        readonly property var entries: { dir; return visible ? backend.listDirectory(dir, mode === "image") : [] }
+        readonly property string target: selected !== "" ? selected : (mode === "folder" ? dir : "")
+        property int targetCount: -1
+        function pick(m, t, start, cb) {
+            mode = m; title = t; done = cb; selected = ""
+            const s = start && start !== "" ? (backend.isDirectory(start) ? start : backend.parentDirectory(start)) : ""
+            dir = s !== "" && backend.isDirectory(s) ? s : backend.places()[0].path
+            open()
+        }
+        function go(d) { dir = d; selected = ""; list.positionViewAtBeginning() }
+        function accept() {
+            if (target === "" || (mode === "image" && backend.isDirectory(target))) return
+            const cb = done; const t = target
+            close()
+            if (cb) cb(t)
+        }
+        onTargetChanged: { targetCount = -1; countTimer.restart() }
+        Timer { id: countTimer; interval: 250; onTriggered: picker.targetCount = picker.mode === "folder" && picker.target !== "/" ? backend.imageCount(picker.target) : -1 }
 
-    FolderDialog {
-        id: shotFolderDialog
-        title: qsTr("Choose the screenshots folder")
-        onAccepted: backend.shotDir = backend.localPath(selectedFolder.toString())
-    }
+        modal: true
+        focus: true
+        anchors.centerIn: Overlay.overlay
+        width: Math.min(820, root.width - 60)
+        height: Math.min(580, root.height - 60)
+        padding: 0
+        Overlay.modal: Rectangle { color: "#66000000" }
+        background: Rectangle { color: root.cBg; radius: 12; border.color: root.cBorder }
 
-    FolderDialog {
-        id: wallpaperFolderDialog
-        title: qsTr("Choose a wallpapers folder")
-        onAccepted: backend.addWallpaperFolder(backend.localPath(selectedFolder.toString()))
-    }
-
-    FileDialog {
-        id: fileDialog
-        title: qsTr("Choose a wallpaper image")
-        nameFilters: [qsTr("Images (*.png *.jpg *.jpeg *.webp *.bmp)")]
-        onAccepted: backend.wallpaperPath = backend.localPath(selectedFile.toString())
+        contentItem: ColumnLayout {
+            spacing: 0
+            Keys.onPressed: e => {
+                if (e.key === Qt.Key_Backspace) { picker.go(backend.parentDirectory(picker.dir)); e.accepted = true }
+                else if (e.key === Qt.Key_Return || e.key === Qt.Key_Enter) { picker.accept(); e.accepted = true }
+            }
+            // naslov
+            RowLayout {
+                Layout.fillWidth: true
+                Layout.margins: 16
+                Layout.bottomMargin: 10
+                Label { text: picker.title; color: root.cFg; font.pixelSize: 17; font.bold: true; Layout.fillWidth: true; elide: Text.ElideRight }
+                FlatButton { text: "✕"; implicitWidth: 34; implicitHeight: 34; onClicked: picker.close() }
+            }
+            // putanja: nazad + delovi putanje (klik = idi tamo)
+            RowLayout {
+                Layout.fillWidth: true
+                Layout.leftMargin: 16; Layout.rightMargin: 16
+                spacing: 8
+                FlatButton {
+                    text: "↑"; implicitWidth: 36; implicitHeight: 34
+                    enabled: picker.dir !== "/"
+                    ToolTip.visible: hovered; ToolTip.text: qsTr("Up one folder (Backspace)")
+                    onClicked: picker.go(backend.parentDirectory(picker.dir))
+                }
+                Rectangle {
+                    Layout.fillWidth: true
+                    implicitHeight: 34
+                    radius: 7
+                    color: root.cAlt
+                    border.color: root.cBorder
+                    ListView {
+                        id: crumbs
+                        anchors { fill: parent; leftMargin: 6; rightMargin: 6 }
+                        orientation: ListView.Horizontal
+                        clip: true
+                        interactive: contentWidth > width
+                        model: { const p = picker.dir.split("/").filter(x => x !== ""); return [""].concat(p) }
+                        onCountChanged: positionViewAtEnd()
+                        delegate: Row {
+                            required property string modelData
+                            required property int index
+                            height: crumbs.height
+                            Label { visible: index > 1; text: "›"; color: root.cDim; anchors.verticalCenter: parent.verticalCenter; rightPadding: 2 }
+                            Rectangle {
+                                anchors.verticalCenter: parent.verticalCenter
+                                width: crumbLbl.implicitWidth + 14; height: 26; radius: 5
+                                color: crumbMa.containsMouse ? root.cBg : "transparent"
+                                Label {
+                                    id: crumbLbl
+                                    anchors.centerIn: parent
+                                    text: index === 0 ? "/" : modelData
+                                    color: index === crumbs.count - 1 ? root.cFg : root.cDim
+                                    font.bold: index === crumbs.count - 1
+                                }
+                                MouseArea {
+                                    id: crumbMa
+                                    anchors.fill: parent
+                                    hoverEnabled: true
+                                    cursorShape: Qt.PointingHandCursor
+                                    onClicked: picker.go("/" + picker.dir.split("/").filter(x => x !== "").slice(0, index).join("/"))
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+            // mesta + sadržaj foldera
+            RowLayout {
+                Layout.fillWidth: true
+                Layout.fillHeight: true
+                Layout.margins: 16
+                Layout.topMargin: 12
+                spacing: 12
+                ColumnLayout {
+                    Layout.preferredWidth: 170
+                    Layout.minimumWidth: 170
+                    Layout.maximumWidth: 170
+                    Layout.fillWidth: false
+                    Layout.fillHeight: true
+                    spacing: 2
+                    Label { text: qsTr("Places"); color: root.cDim; font.pixelSize: 12; font.bold: true; Layout.leftMargin: 10; Layout.bottomMargin: 4 }
+                    Repeater {
+                        model: picker.visible ? backend.places() : []
+                        Rectangle {
+                            required property var modelData
+                            readonly property bool here: picker.dir === modelData.path
+                            Layout.fillWidth: true
+                            implicitHeight: 34
+                            radius: 7
+                            color: here ? Qt.rgba(root.cAccent.r, root.cAccent.g, root.cAccent.b, 0.16) : (placeMa.containsMouse ? root.cAlt : "transparent")
+                            Label {
+                                anchors { verticalCenter: parent.verticalCenter; left: parent.left; leftMargin: 10; right: parent.right; rightMargin: 6 }
+                                text: modelData.label
+                                color: here ? root.cAccent : root.cFg
+                                font.bold: here
+                                elide: Text.ElideRight
+                            }
+                            MouseArea { id: placeMa; anchors.fill: parent; hoverEnabled: true; cursorShape: Qt.PointingHandCursor; onClicked: picker.go(modelData.path) }
+                        }
+                    }
+                    Item { Layout.fillHeight: true }
+                }
+                Rectangle {
+                    Layout.fillWidth: true
+                    Layout.fillHeight: true
+                    radius: 9
+                    color: root.cAlt
+                    border.color: root.cBorder
+                    ListView {
+                        id: list
+                        anchors { fill: parent; margins: 4 }
+                        clip: true
+                        model: picker.entries
+                        boundsBehavior: Flickable.StopAtBounds
+                        ScrollBar.vertical: ScrollBar { }
+                        delegate: Rectangle {
+                            id: row
+                            required property var modelData
+                            readonly property bool isSel: picker.selected === modelData.path
+                            width: list.width - 10
+                            height: picker.mode === "image" && !modelData.dir ? 56 : 38
+                            radius: 7
+                            color: isSel ? Qt.rgba(root.cAccent.r, root.cAccent.g, root.cAccent.b, 0.18)
+                                         : (rowMa.containsMouse ? Qt.rgba(root.cFg.r, root.cFg.g, root.cFg.b, 0.06) : "transparent")
+                            RowLayout {
+                                anchors { fill: parent; leftMargin: 10; rightMargin: 10 }
+                                spacing: 10
+                                Item {          // ikonica foldera, crtana (bez emoji fonta i teme ikona)
+                                    visible: row.modelData.dir
+                                    implicitWidth: 20; implicitHeight: 15
+                                    Rectangle { x: 0; y: 0; width: 9; height: 5; radius: 1.5; color: root.cAccent; opacity: 0.85 }
+                                    Rectangle { x: 0; y: 2; width: 20; height: 13; radius: 2.5; color: root.cAccent }
+                                }
+                                Image {
+                                    visible: !row.modelData.dir
+                                    Layout.preferredWidth: 72; Layout.preferredHeight: 44
+                                    source: row.modelData.dir ? "" : "file://" + row.modelData.path
+                                    sourceSize: Qt.size(144, 88)
+                                    fillMode: Image.PreserveAspectCrop
+                                    asynchronous: true
+                                    clip: true
+                                }
+                                Label {
+                                    Layout.fillWidth: true
+                                    text: row.modelData.name
+                                    color: row.isSel ? root.cAccent : root.cFg
+                                    font.bold: row.isSel
+                                    elide: Text.ElideMiddle
+                                }
+                                Label { visible: row.modelData.dir; text: "›"; color: root.cDim; font.pixelSize: 16 }
+                            }
+                            MouseArea {
+                                id: rowMa
+                                anchors.fill: parent
+                                hoverEnabled: true
+                                cursorShape: Qt.PointingHandCursor
+                                onClicked: {
+                                    if (row.modelData.dir && picker.mode === "image") picker.go(row.modelData.path)
+                                    else picker.selected = row.modelData.path
+                                }
+                                onDoubleClicked: row.modelData.dir ? picker.go(row.modelData.path) : picker.accept()
+                            }
+                        }
+                        Label {
+                            anchors.centerIn: parent
+                            visible: list.count === 0
+                            text: picker.mode === "image" ? qsTr("No folders or images here") : qsTr("No subfolders here")
+                            color: root.cDim
+                        }
+                    }
+                }
+            }
+            // dno: šta će biti izabrano + dugmad
+            Rectangle {
+                Layout.fillWidth: true
+                implicitHeight: 64
+                color: root.cAlt
+                radius: 12
+                Rectangle { anchors.left: parent.left; anchors.right: parent.right; anchors.top: parent.top; height: 12; color: root.cAlt }   // gornji uglovi ravni
+                Rectangle { anchors.left: parent.left; anchors.right: parent.right; anchors.top: parent.top; height: 1; color: root.cBorder }
+                RowLayout {
+                    anchors { fill: parent; leftMargin: 16; rightMargin: 16 }
+                    spacing: 10
+                    ColumnLayout {
+                        Layout.fillWidth: true
+                        spacing: 0
+                        Label {
+                            Layout.fillWidth: true
+                            text: picker.target === "" ? (picker.mode === "image" ? qsTr("Click an image") : "") : picker.target.split("/").pop() || "/"
+                            color: root.cFg; font.bold: true; elide: Text.ElideMiddle
+                        }
+                        Label {
+                            Layout.fillWidth: true
+                            visible: picker.mode === "folder"
+                            text: picker.targetCount < 0 ? picker.target
+                                  : picker.targetCount === 0 ? qsTr("No images here yet")
+                                  : qsTr("%n image(s), subfolders included", "", picker.targetCount)
+                            color: picker.targetCount === 0 ? root.cDanger : root.cDim
+                            font.pixelSize: 12; elide: Text.ElideMiddle
+                        }
+                    }
+                    FlatButton { text: qsTr("Cancel"); implicitWidth: 110; onClicked: picker.close() }
+                    PrimaryButton {
+                        text: picker.mode === "image" ? qsTr("Use image") : qsTr("Choose folder")
+                        implicitWidth: 150
+                        enabled: picker.target !== "" && !(picker.mode === "image" && backend.isDirectory(picker.target))
+                        onClicked: picker.accept()
+                    }
+                }
+            }
+        }
     }
 
     Popup {

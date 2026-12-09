@@ -690,6 +690,11 @@ impl WindowManager {
             crate::wallpaper::next(&self.config.appearance.wallpaper);
             return Ok(());
         }
+        // `wavewm --wallpaper set SLIKA` je već upisao izbor u stanje: iscrtaj trenutne slike ponovo
+        if ev.atom == a._WAVEWM_WALLPAPER_SET && ev.window == self.conn.setup().roots[self.screen_num].root {
+            crate::wallpaper::refresh(&self.config.appearance.wallpaper);
+            return Ok(());
+        }
         // `wavewm --screen saver` (Postavke → Ekran → Probaj)
         if ev.atom == a._WAVEWM_SAVER_NOW && ev.window == self.conn.setup().roots[self.screen_num].root {
             crate::screen::saver_now();

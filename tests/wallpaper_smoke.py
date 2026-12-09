@@ -79,6 +79,15 @@ p4 = pixmap(); cli("next")
 check("… pa ukrug ponovo prva (crvena)", wait_change(p4) and near(color(*L), RED), str(color(*L)))
 p5 = pixmap(); reload(); time.sleep(3)
 check("reload bez izmena ne menja sliku", pixmap() == p5 and near(color(*L), RED))
+# BUG-015: slika izabrana u postavkama (klik u galeriji + Primeni = `--wallpaper set`)
+p5b = pixmap(); r = cli("set", f"{wp}/Priroda/Planine/zelena.png")
+check("--wallpaper set: izabrana slika odmah (zelena)", r.returncode == 0 and wait_change(p5b) and near(color(*L), GREEN), r.stderr.strip())
+p5c = pixmap(); cli("next")
+check("… slajd-šou nastavlja od nje (sledeća je opet crvena)", wait_change(p5c) and near(color(*L), RED), str(color(*L)))
+r = cli("set", f"{wp}/Grad/plava.webp")
+check("--wallpaper set: slika van izabrane kategorije se odbija", r.returncode == 1 and "not in the chosen" in r.stderr, r.stderr.strip())
+r = cli("set", "/nema/slike.jpg")
+check("--wallpaper set: nepostojeća slika se odbija", r.returncode == 1, r.stderr.strip())
 lst = cli("list").stdout
 check("--wallpaper list: kategorije sa brojem slika",
       all(x in lst for x in ("Priroda / Planine", "Grad", "Lose")) and "    4  " in lst and "    2  " in lst, lst.replace("\n", " | ")[:200])
@@ -119,6 +128,14 @@ check("… nasumično, ali ne ista kao prethodna", changed and not near(color(*L
 write(f'[wallpaper]\npath = "{wp}/Grad/plava.webp"\nmode = "fill"\n'); reload()
 wait_change(pixmap()); time.sleep(1); pb = pixmap(); time.sleep(4)
 check("posle promene postavki stari slajd-šou staje", pixmap() == pb and near(color(*L), BLUE))
+
+# 5b) isključen folder (folders_off): ostaje na listi, ali se iz njega ne bira — samo plava iz Grad
+pd = pixmap()
+write(f'[wallpaper]\nsource = "folder"\nfolders = ["{wp}/Grad", "{wp}/Priroda"]\nfolders_off = ["{wp}/Priroda/"]\norder = "sequential"\nmode = "fill"\n'); reload()
+wait_change(pd); ok = near(color(*L), BLUE)
+for _ in range(2):
+    pe = pixmap(); cli("next"); time.sleep(1.5); ok = ok and near(color(*L), BLUE)
+check("folders_off: slike iz isključenog foldera se ne biraju", ok, str(color(*L)))
 
 # 6) pokvarena slika / prazan folder: WM ne pada, pozadina ostaje
 pc = pixmap()

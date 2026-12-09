@@ -140,12 +140,15 @@ pub fn categories(folders: &[String]) -> Vec<Category> {
 /// Slike iz kojih se bira: izabrana kategorija (folder sa podfolderima) ili svi folderi.
 pub fn candidates(cfg: &WallpaperConfig) -> Vec<PathBuf> {
     let cat = cfg.category.trim();
+    let active = cfg.active_folders();
+    // kategorija važi samo ako je u nekom uključenom folderu (isključen folder = ni njegove kategorije)
+    let in_active = |dir: &Path| active.iter().any(|f| dir.starts_with(expand_home(f)));
     if !cat.is_empty() {
         let dir = PathBuf::from(expand_home(cat));
-        if dir.is_dir() { return images_in(&dir); }
+        if dir.is_dir() && in_active(&dir) { return images_in(&dir); }
         log::warn!("Wallpaper: category '{}' does not exist — using all folders", cat);
     }
-    let mut all: Vec<PathBuf> = cfg.folders.iter().map(|f| f.trim()).filter(|f| !f.is_empty())
+    let mut all: Vec<PathBuf> = active.iter()
         .flat_map(|f| images_in(Path::new(&expand_home(f)))).collect();
     all.sort_by_key(|p| p.to_string_lossy().to_lowercase());
     all.dedup();
@@ -217,7 +220,7 @@ fn state_path() -> PathBuf {
 
 /// Ključ izbora: kad se promene folderi, kategorija, redosled ili „po monitoru“, trenutne slike ne važe.
 fn selection_key(cfg: &WallpaperConfig) -> String {
-    format!("{}|{}|{}|{}", cfg.folders.join(":"), cfg.category.trim(), cfg.order, cfg.per_monitor)
+    format!("{}|{}|{}|{}", cfg.active_folders().join(":"), cfg.category.trim(), cfg.order, cfg.per_monitor)
 }
 
 pub fn parse_state(text: &str) -> (String, Vec<PathBuf>) {
@@ -506,12 +509,49 @@ fn run_once(cfg: &WallpaperConfig, advance: bool, g: u64) -> anyhow::Result<()> 
 const CLI_HELP: &str = "wavewm --wallpaper next       sledeća slika (izvor „folder“; WM mora da radi)
 wavewm --wallpaper current    trenutne slike
 wavewm --wallpaper list       kategorije iz postavki, sa brojem slika
+wavewm --wallpaper set SLIKA  ova slika odmah (izvor „folder“: slajd-šou nastavlja od nje)
 ";
+
+/// Novo stanje kad korisnik izabere sliku iz foldera: ona ide na prvi monitor, ostali zadržavaju svoje.
+/// `None` ako slika nije među slikama izabranih foldera/kategorije (WM bi je ionako odbacio).
+pub fn state_with_image(cfg: &WallpaperConfig, old_key: &str, old_cur: &[PathBuf], img: &Path) -> Option<(String, Vec<PathBuf>)> {
+    let cands = candidates(cfg);
+    // ista slika i kad je putanja zadata drugačije (simbolička veza, `..`): u stanje ide oblik iz foldera
+    let canon = |p: &Path| std::fs::canonicalize(p).unwrap_or_else(|_| p.to_path_buf());
+    let wanted = canon(img);
+    let img = cands.iter().find(|c| c.as_path() == img || canon(c) == wanted)?.clone();
+    let key = selection_key(cfg);
+    let mut cur: Vec<PathBuf> = if old_key == key { old_cur.to_vec() } else { Vec::new() };
+    cur.retain(|c| cands.contains(c) && *c != img);
+    cur.insert(0, img);
+    Some((key, cur))
+}
 
 pub fn cli(args: &[String]) -> i32 {
     match args.first().map(String::as_str) {
         Some("next") => {
             crate::signals::poke_now("_WAVEWM_WALLPAPER");
+            0
+        }
+        Some("set") => {
+            let Some(arg) = args.get(1) else { eprint!("{CLI_HELP}"); return 2 };
+            let img = PathBuf::from(expand_home(arg));
+            if !img.is_file() || !is_image(&img) {
+                eprintln!("wavewm --wallpaper set: '{}' is not an image ({})", img.display(), EXTENSIONS.join(", "));
+                return 1;
+            }
+            let cfg = wm_config::Appearance::load_from(&wm_config::Appearance::path()).wallpaper;
+            if cfg.source != "folder" {
+                eprintln!("wavewm --wallpaper set: the source is a single image — set `path` in appearance.toml (Settings → Wallpaper)");
+                return 1;
+            }
+            let (old_key, old_cur) = load_state();
+            let Some((key, cur)) = state_with_image(&cfg, &old_key, &old_cur, &img) else {
+                eprintln!("wavewm --wallpaper set: '{}' is not in the chosen folders/category", img.display());
+                return 1;
+            };
+            save_state(&key, &cur);
+            crate::signals::poke_now("_WAVEWM_WALLPAPER_SET");
             0
         }
         Some("current") => {
@@ -520,8 +560,8 @@ pub fn cli(args: &[String]) -> i32 {
         }
         Some("list") => {
             let cfg = wm_config::Appearance::load_from(&wm_config::Appearance::path()).wallpaper;
-            if cfg.folders.is_empty() { eprintln!("No wallpaper folders (Settings → Wallpaper)."); return 1; }
-            for c in categories(&cfg.folders) { println!("{:5}  {}  ({})", c.count, c.label, c.path.display()); }
+            if cfg.active_folders().is_empty() { eprintln!("No wallpaper folders (Settings → Wallpaper)."); return 1; }
+            for c in categories(&cfg.active_folders()) { println!("{:5}  {}  ({})", c.count, c.label, c.path.display()); }
             0
         }
         _ => { eprint!("{CLI_HELP}"); 2 }
@@ -634,9 +674,19 @@ mod tests {
         assert_eq!(candidates(&cfg).len(), 3);
         cfg.category = "/nema/kategorije".into();               // obrisana kategorija → svi folderi
         assert_eq!(candidates(&cfg).len(), 5);
-        cfg.folders.push(root);                                  // isti folder dvaput: bez duplikata
+        cfg.folders.push(root.clone());                          // isti folder dvaput: bez duplikata
         cfg.category.clear();
         assert_eq!(candidates(&cfg).len(), 5);
+        // isključen folder: ni njegove slike ni kategorije (folders_off, `/` na kraju ne smeta)
+        cfg.folders = vec![root.clone(), d.join("Planine").display().to_string()];
+        cfg.folders_off = vec![format!("{root}/")];
+        assert_eq!(cfg.active_folders(), [d.join("Planine").display().to_string()]);
+        assert_eq!(candidates(&cfg).len(), 3);
+        cfg.category = root.clone();                             // kategorija iz isključenog foldera se ne koristi
+        assert_eq!(candidates(&cfg).len(), 3);
+        cfg.folders_off.push(d.join("Planine").display().to_string());
+        cfg.source = "folder".into();
+        assert!(candidates(&cfg).is_empty() && !cfg.is_set(), "svi isključeni: WM ne dira pozadinu");
         std::fs::remove_dir_all(&d).ok();
     }
 
@@ -668,6 +718,29 @@ mod tests {
         // samo jedna slika, tri monitora: ponavlja se
         assert_eq!(choose(&c[..1], &[], 3, false, true, &mut rng).len(), 3);
         assert!(choose(&[], &[], 1, false, true, &mut rng).is_empty());
+    }
+
+    #[test]
+    fn choosing_an_image_by_hand_keeps_the_slideshow_and_other_monitors() {
+        let d = tmpdir("set");
+        for f in ["a.jpg", "b.jpg", "c.jpg", "Druga/x.jpg"] {
+            let p = d.join(f);
+            std::fs::create_dir_all(p.parent().unwrap()).unwrap();
+            std::fs::write(p, b"x").unwrap();
+        }
+        let mut cfg = WallpaperConfig { source: "folder".into(), folders: vec![d.display().to_string()],
+                                        per_monitor: true, ..Default::default() };
+        let key = selection_key(&cfg);
+        let (a, b, c) = (d.join("a.jpg"), d.join("b.jpg"), d.join("c.jpg"));
+        // drugi monitor zadržava svoju sliku, izabrana ide na prvi; bez duplikata
+        assert_eq!(state_with_image(&cfg, &key, &[a.clone(), b.clone()], &c), Some((key.clone(), vec![c.clone(), a.clone(), b.clone()])));
+        assert_eq!(state_with_image(&cfg, &key, &[a.clone(), b.clone()], &b), Some((key.clone(), vec![b.clone(), a.clone()])));
+        // promenjeni folderi/kategorija: staro stanje ne važi
+        assert_eq!(state_with_image(&cfg, "drugi kljuc", std::slice::from_ref(&a), &c), Some((key.clone(), vec![c.clone()])));
+        // slika van izabrane kategorije se odbija
+        cfg.category = d.join("Druga").display().to_string();
+        assert_eq!(state_with_image(&cfg, &key, &[], &a), None);
+        std::fs::remove_dir_all(&d).ok();
     }
 
     #[test]

@@ -500,6 +500,8 @@ pub struct WallpaperConfig {
     pub source: String,
     /// Folderi sa slikama; svaki folder i podfolder je kategorija
     pub folders: Vec<String>,
+    /// Folderi iz `folders` koji su isključeni (ostaju na listi u postavkama, ali se slike iz njih ne biraju)
+    pub folders_off: Vec<String>,
     /// Izabrana kategorija: putanja foldera (sa podfolderima); prazno = sve slike iz svih foldera
     pub category: String,
     /// "random" | "sequential"
@@ -514,7 +516,7 @@ pub struct WallpaperConfig {
 impl Default for WallpaperConfig {
     fn default() -> Self {
         Self {
-            path: String::new(), mode: "fill".into(), source: "image".into(), folders: Vec::new(),
+            path: String::new(), mode: "fill".into(), source: "image".into(), folders: Vec::new(), folders_off: Vec::new(),
             category: String::new(), order: "random".into(), interval: 0, per_monitor: false,
             color: "#000000".into(),
         }
@@ -531,7 +533,15 @@ pub fn expand_home(p: &str) -> String {
 impl WallpaperConfig {
     /// Da li WM uopšte postavlja pozadinu (inače je ne dira — npr. postavlja je neko drugi).
     pub fn is_set(&self) -> bool {
-        if self.source == "folder" { self.folders.iter().any(|f| !f.trim().is_empty()) } else { !self.path.trim().is_empty() }
+        if self.source == "folder" { !self.active_folders().is_empty() } else { !self.path.trim().is_empty() }
+    }
+
+    /// Uključeni folderi: `folders` bez praznih i bez onih iz `folders_off` (poređenje posle `~` i `/` na kraju).
+    pub fn active_folders(&self) -> Vec<String> {
+        let norm = |f: &str| expand_home(f.trim()).trim_end_matches('/').to_string();
+        let off: Vec<String> = self.folders_off.iter().map(|f| norm(f)).collect();
+        self.folders.iter().map(|f| f.trim()).filter(|f| !f.is_empty() && !off.contains(&norm(f)))
+            .map(str::to_string).collect()
     }
 }
 
@@ -779,6 +789,8 @@ pub fn check_paths(config_path: &std::path::Path, appearance_path: &std::path::P
     if wp.source == "folder" {
         if wp.folders.iter().all(|f| f.trim().is_empty()) {
             r.warnings.push("wallpaper: the source is \"folder\" but no folder is set".into());
+        } else if wp.active_folders().is_empty() {
+            r.warnings.push("wallpaper: every folder is switched off (folders_off) — the WM leaves the background alone".into());
         }
         for f in wp.folders.iter().map(|f| f.trim()).filter(|f| !f.is_empty()) {
             if !std::path::Path::new(&expand_home(f)).is_dir() {

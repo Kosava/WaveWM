@@ -21,12 +21,16 @@ class Backend : public QObject {
     // izvor: "image" (jedna slika) ili "folder" (folderi/kategorije, slajd-šou); v. wallpapers.h
     Q_PROPERTY(QString wallpaperSource READ wallpaperSource WRITE setWallpaperSource NOTIFY changed)
     Q_PROPERTY(QStringList wallpaperFolders READ wallpaperFolders NOTIFY changed)
+    // folderi sa liste koji su isključeni (`[wallpaper] folders_off`)
+    Q_PROPERTY(QStringList wallpaperFoldersOff READ wallpaperFoldersOff NOTIFY changed)
     Q_PROPERTY(QString bundledWallpapers READ bundledWallpapers CONSTANT)   // pozadine iz paketa ili ""
     Q_PROPERTY(QString wallpaperCategory READ wallpaperCategory WRITE setWallpaperCategory NOTIFY changed)
     Q_PROPERTY(QString wallpaperOrder READ wallpaperOrder WRITE setWallpaperOrder NOTIFY changed)
     Q_PROPERTY(int wallpaperInterval READ wallpaperInterval WRITE setWallpaperInterval NOTIFY changed)
     Q_PROPERTY(bool wallpaperPerMonitor READ wallpaperPerMonitor WRITE setWallpaperPerMonitor NOTIFY changed)
     Q_PROPERTY(QString wallpaperColor READ wallpaperColor WRITE setWallpaperColor NOTIFY changed)
+    // „Iz foldera“: slika izabrana klikom u galeriji, od nje kreće slajd-šou posle „Primeni“ ("" = nijedna)
+    Q_PROPERTY(QString wallpaperPick READ wallpaperPick NOTIFY changed)
     // [screen]: gašenje ekrana, zaključavanje i čuvar ekrana (minuti, 0 = nikad)
     Q_PROPERTY(int screenBlankAfter READ screenBlankAfter WRITE setScreenBlankAfter NOTIFY changed)
     Q_PROPERTY(int screenLockAfter READ screenLockAfter WRITE setScreenLockAfter NOTIFY changed)
@@ -189,6 +193,24 @@ public:
     QString wallpaperSource() const { return m_wpSource; }
     void setWallpaperSource(const QString& v) { if (v == u"image" || v == u"folder") set(m_wpSource, v); }
     QStringList wallpaperFolders() const { return m_wpFolders; }
+    QStringList wallpaperFoldersOff() const { return m_wpFoldersOff; }
+    /// Uključeni folderi (iz njih se biraju slike, kategorije i galerija)
+    QStringList activeWallpaperFolders() const;
+    Q_INVOKABLE bool wallpaperFolderOn(int index) const;
+    /// Uključi/isključi folder sa liste (ostaje na listi)
+    Q_INVOKABLE void setWallpaperFolderOn(int index, bool on);
+    /// Broj slika u folderu (i podfolderima)
+    Q_INVOKABLE int imageCount(const QString& dir) const;
+
+    // ── birač foldera/slike (umesto Qt-ovog dijaloga, u bojama teme) ──
+    /// Sadržaj foldera: [{name, path, dir}], folderi prvi, bez skrivenih; `images` = i slike
+    Q_INVOKABLE QVariantList listDirectory(const QString& dir, bool images) const;
+    /// Brza mesta: [{label, path}] (lično, Slike, Radna površina, Preuzimanja, WaveWM pozadine, ceo disk)
+    Q_INVOKABLE QVariantList places() const;
+    Q_INVOKABLE QString parentDirectory(const QString& dir) const;
+    Q_INVOKABLE bool isDirectory(const QString& path) const;
+    /// `wavewm` pored ovog programa ili iz PATH-a ("" ako ga nema)
+    static QString wavewmBin();
     /// Folder sa pozadinama koje dolaze uz WaveWM (WAVEWM_WALLPAPERS, /usr/share/backgrounds/wavewm…), "" ako ga nema
     static QString bundledWallpapers() {
         QStringList dirs{qEnvironmentVariable("WAVEWM_WALLPAPERS"), QStringLiteral("/usr/share/backgrounds/wavewm"),
@@ -218,6 +240,12 @@ public:
     Q_INVOKABLE QStringList currentWallpapers() const;
     /// `wavewm --wallpaper next` (važi za primenjene postavke)
     Q_INVOKABLE bool nextWallpaper();
+    QString wallpaperPick() const { return m_wpPick; }
+    /// Klik na sličicu: „Jedna slika“ → ta slika postaje pozadina; „Iz foldera“ → slajd-šou kreće od nje.
+    /// Važi posle „Primeni“ (folderi: `wavewm --wallpaper set`).
+    Q_INVOKABLE void pickWallpaperImage(const QString& path);
+    /// Galerija za „Jedna slika“: slike iz foldera i pozadine koje dolaze uz WaveWM (bez duplikata)
+    Q_INVOKABLE QStringList wallpaperGallery(int limit) const;
     int screenBlankAfter() const { return m_scrBlank; }
     void setScreenBlankAfter(int v) { set(m_scrBlank, std::clamp(v, 0, 1080)); }
     int screenLockAfter() const { return m_scrLock; }
@@ -232,7 +260,7 @@ public:
     void setScreenBlankOnLock(bool v) { set(m_scrBlankOnLock, v); }
     /// `wavewm --screen saver|blank` (važi za primenjene postavke)
     Q_INVOKABLE bool screenAction(const QString& what);
-    /// Sličica iz foldera → izvor „jedna slika“
+    /// Sličica iz foldera → izvor „jedna slika“ (dvoklik: samo ova slika, bez slajd-šoua)
     Q_INVOKABLE void useWallpaperImage(const QString& path);
     QString fontFamily() const { return m_font; }
     void setFontFamily(const QString& v) { set(m_font, v); }
@@ -591,8 +619,8 @@ private:
     QVariantList m_themes;
     QString m_theme, m_wpPath, m_wpMode = QStringLiteral("fill"), m_font, m_cursor, m_status;
     QString m_wpSource = QStringLiteral("image"), m_wpCategory, m_wpOrder = QStringLiteral("random"),
-            m_wpColor = QStringLiteral("#000000");
-    QStringList m_wpFolders;
+            m_wpColor = QStringLiteral("#000000"), m_wpPick;
+    QStringList m_wpFolders, m_wpFoldersOff;
     int m_wpInterval = 0;
     bool m_wpPerMonitor = false;
     int m_scrBlank = 10, m_scrLock = 0, m_scrSaver = 0;

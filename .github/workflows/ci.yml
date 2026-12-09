@@ -20,7 +20,8 @@ jobs:
             cairo pango fontconfig libx11 libxcursor libxi libxkbcommon-x11 pam dbus curl \
             qt6-base qt6-declarative \
             xorg-server-xvfb xorg-xprop xorg-xrandr xdotool python python-xlib python-pillow \
-            ffmpeg imagemagick glib2 procps-ng ttf-dejavu polkit python-gobject gtk3 cargo-audit
+            ffmpeg imagemagick glib2 procps-ng ttf-dejavu polkit python-gobject gtk3 cargo-audit \
+            pyside6 adwaita-cursors
 
       - uses: actions/checkout@v4
 
@@ -82,6 +83,7 @@ jobs:
           WAVEWM_DESKTOP_DIR=build/desktop sh tests/startup_flicker_smoke.sh
           WAVEWM_DESKTOP_DIR=build/desktop sh tests/desktop_socket_smoke.sh
           dbus-run-session -- sh tests/memory_smoke.sh
+          sh tests/cursor_theme_smoke.sh
 
       - name: Packaging (three PKGBUILDs agree, .SRCINFO fresh, every linked library is in depends)
         run: BIN_DIRS="target/debug build/settings build/desktop" bash tests/packaging_check.sh

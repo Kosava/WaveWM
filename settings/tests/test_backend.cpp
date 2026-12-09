@@ -1314,6 +1314,71 @@ private slots:
             QCOMPARE(be.wallpaperSource(), QStringLiteral("image"));
             QCOMPARE(be.wallpaperPath(), wp + "/a.jpg");
         }
+        // BUG-015: klik na sličicu — „Iz foldera“ pamti izbor (slajd-šou ostaje), „Jedna slika“ menja putanju
+        {
+            Backend be(path, {});
+            QCOMPARE(be.wallpaperSource(), QStringLiteral("folder"));
+            QVERIFY(!be.dirty());
+            be.pickWallpaperImage(wp + "/Planine/v1.webp");
+            QCOMPARE(be.wallpaperPick(), wp + "/Planine/v1.webp");
+            QCOMPARE(be.wallpaperSource(), QStringLiteral("folder"));
+            QVERIFY(be.dirty());
+            be.revert();                                                       // „Odbaci“ briše i izbor
+            QVERIFY(be.wallpaperPick().isEmpty());
+            be.setWallpaperSource("image");
+            be.pickWallpaperImage(wp + "/a.jpg");
+            QCOMPARE(be.wallpaperPath(), wp + "/a.jpg");
+            QVERIFY(be.wallpaperPick().isEmpty());
+            // galerija za „Jedna slika“: folderi + pozadine iz paketa, bez duplikata
+            QDir().mkpath(dir.filePath("bundled"));
+            { QFile b(dir.filePath("bundled/wavewm-dusk.jpg")); QVERIFY(b.open(QIODevice::WriteOnly)); b.write("x"); }
+            qputenv("WAVEWM_WALLPAPERS", dir.filePath("bundled").toUtf8());
+            const QStringList g = be.wallpaperGallery(0);
+            qunsetenv("WAVEWM_WALLPAPERS");
+            QVERIFY(g.contains(wp + "/a.jpg"));
+            QVERIFY(g.contains(dir.filePath("bundled/wavewm-dusk.jpg")));
+            QCOMPARE(g.size(), QSet<QString>(g.begin(), g.end()).size());
+            QCOMPARE(be.wallpaperGallery(1).size(), 1);
+        }
+        // folderi se uključuju/isključuju (ostaju na listi): folders_off, kategorije i slike samo iz uključenih
+        {
+            Backend be(path, {});
+            QVERIFY(be.addWallpaperFolder(dir.filePath("bundled")) || be.wallpaperFolders().contains(dir.filePath("bundled")));
+            const int bi = be.wallpaperFolders().indexOf(dir.filePath("bundled"));
+            QVERIFY(bi >= 0 && be.wallpaperFolderOn(bi));
+            const int before = be.wallpaperImages(QString(), 0).size();
+            be.setWallpaperCategory(dir.filePath("bundled"));
+            be.setWallpaperFolderOn(bi, false);
+            QVERIFY(!be.wallpaperFolderOn(bi));
+            QVERIFY(be.wallpaperCategory().isEmpty());                         // kategorija iz isključenog foldera
+            QCOMPARE(be.wallpaperImages(QString(), 0).size(), before - 1);
+            QVERIFY(be.wallpaperFolders().contains(dir.filePath("bundled")));  // i dalje na listi
+            QVERIFY(be.save());
+            QFile saved(path); QVERIFY(saved.open(QIODevice::ReadOnly));
+            const auto doc = minitoml::parse(QString::fromUtf8(saved.readAll()));
+            QCOMPARE(doc.value("wallpaper").value("folders_off").toStringList(), QStringList{dir.filePath("bundled")});
+            Backend again(path, {});
+            QVERIFY(!again.wallpaperFolderOn(again.wallpaperFolders().indexOf(dir.filePath("bundled"))));
+            again.setWallpaperFolderOn(again.wallpaperFolders().indexOf(dir.filePath("bundled")), true);
+            QVERIFY(again.wallpaperFoldersOff().isEmpty());
+            // uklanjanje isključenog foldera ga briše i iz folders_off
+            again.setWallpaperFolderOn(again.wallpaperFolders().indexOf(dir.filePath("bundled")), false);
+            again.removeWallpaperFolder(again.wallpaperFolders().indexOf(dir.filePath("bundled")));
+            QVERIFY(again.wallpaperFoldersOff().isEmpty());
+            QCOMPARE(again.imageCount(wp + "/Planine"), 3);
+            // birač foldera: folderi prvi, bez skrivenih; slike samo kad se traže
+            QDir().mkpath(wp + "/.skriven");
+            const QVariantList ls = again.listDirectory(wp, false);
+            QVERIFY(!ls.isEmpty());
+            QVERIFY(std::all_of(ls.begin(), ls.end(), [](const QVariant& v) { return v.toMap().value("dir").toBool(); }));
+            QVERIFY(std::none_of(ls.begin(), ls.end(), [](const QVariant& v) { return v.toMap().value("name").toString().startsWith('.'); }));
+            const QVariantList li = again.listDirectory(wp, true);
+            QVERIFY(li.size() > ls.size());
+            QVERIFY(li.first().toMap().value("dir").toBool());                 // folderi pre slika
+            QCOMPARE(again.parentDirectory(wp + "/Planine"), wp);
+            QCOMPARE(again.parentDirectory("/"), QStringLiteral("/"));
+            QVERIFY(!again.places().isEmpty());
+        }
         // trenutne slike iz stanja WM-a
         { QFile f(dir.filePath("state")); QVERIFY(f.open(QIODevice::WriteOnly));
           f.write("key=x\ncurrent=/a/1.jpg\ncurrent=/b/2.png\n"); }

@@ -1,6 +1,8 @@
 #include "backend.h"
 #include "defaultapps.h"
 
+#include <QTimer>
+#include <utility>
 #include <QJsonObject>
 #include <QJsonDocument>
 #include <functional>
@@ -251,8 +253,8 @@ void Backend::load() {
     // Prvo podrazumijevane vrijednosti: nepostojeći fajl (ili „Vrati“) mora poništiti izmjene
     const QString langBefore = m_language;
     m_language = QStringLiteral("auto");
-    m_wpPath.clear(); m_wpMode = QStringLiteral("fill");
-    m_wpSource = QStringLiteral("image"); m_wpFolders.clear(); m_wpCategory.clear();
+    m_wpPath.clear(); m_wpMode = QStringLiteral("fill"); m_wpPick.clear();
+    m_wpSource = QStringLiteral("image"); m_wpFolders.clear(); m_wpFoldersOff.clear(); m_wpCategory.clear();
     m_wpOrder = QStringLiteral("random"); m_wpInterval = 0; m_wpPerMonitor = false; m_wpColor = QStringLiteral("#000000");
     m_scrBlank = 10; m_scrLock = 0; m_scrSaver = 0; m_scrSaverCmd.clear(); m_scrInhibitFs = true; m_scrBlankOnLock = false;
     m_font.clear(); m_fontSize = 0.0;
@@ -324,6 +326,7 @@ void Backend::load() {
         m_wpSource = wp.value(QStringLiteral("source"), QStringLiteral("image")).toString() == u"folder"
                          ? QStringLiteral("folder") : QStringLiteral("image");
         m_wpFolders = wp.value(QStringLiteral("folders")).toStringList();
+        m_wpFoldersOff = wp.value(QStringLiteral("folders_off")).toStringList();
         m_wpCategory = wp.value(QStringLiteral("category")).toString();
         m_wpOrder = wp.value(QStringLiteral("order"), QStringLiteral("random")).toString() == u"sequential"
                         ? QStringLiteral("sequential") : QStringLiteral("random");
@@ -592,8 +595,8 @@ QString Backend::toToml() const {
     s += QStringLiteral("\n[wallpaper]\npath = %1\nmode = %2\nsource = %3\nfolders = %4\ncategory = %5\norder = %6\n")
              .arg(minitoml::quote(m_wpPath), minitoml::quote(m_wpMode), minitoml::quote(m_wpSource),
                   minitoml::quoteList(m_wpFolders), minitoml::quote(m_wpCategory), minitoml::quote(m_wpOrder));
-    s += QStringLiteral("interval = %1\nper_monitor = %2\ncolor = %3\n")
-             .arg(m_wpInterval).arg(b(m_wpPerMonitor), minitoml::quote(m_wpColor));
+    s += QStringLiteral("interval = %1\nper_monitor = %2\ncolor = %3\nfolders_off = %4\n")
+             .arg(m_wpInterval).arg(b(m_wpPerMonitor), minitoml::quote(m_wpColor), minitoml::quoteList(m_wpFoldersOff));
     s += QStringLiteral("\n[screen]\nblank_after = %1\nlock_after = %2\nsaver_command = %3\nsaver_after = %4\n"
                         "inhibit_fullscreen = %5\nblank_on_lock = %6\n")
              .arg(m_scrBlank).arg(m_scrLock).arg(minitoml::quote(m_scrSaverCmd)).arg(m_scrSaver)
@@ -717,6 +720,16 @@ bool Backend::apply() {
     if (!p.waitForFinished(3000) || p.exitCode() != 0) {
         setStatus(tr("Saved, but the window manager was not notified (needs xprop and a running WaveWM). Restart the WM or press the reload shortcut."));
         return false;
+    }
+    // slika izabrana u galeriji („Iz foldera“): posle reload-a, da WM već ima nove foldere/kategoriju
+    if (m_wpSource == u"folder" && !m_wpPick.isEmpty()) {
+        const QString pick = std::exchange(m_wpPick, QString());
+        const QString bin = wavewmBin();
+        if (!bin.isEmpty())
+            QTimer::singleShot(300, this, [bin, pick] {
+                QProcess::startDetached(bin, {QStringLiteral("--wallpaper"), QStringLiteral("set"), pick});
+            });
+        emit changed();
     }
     setStatus(tr("Applied"));
     return true;
@@ -1244,8 +1257,82 @@ bool Backend::addWallpaperFolder(const QString& path) {
     return true;
 }
 
+static QString normDir(const QString& f) { return QDir::cleanPath(wallpapers::expandHome(f.trimmed())); }
+
+QStringList Backend::activeWallpaperFolders() const {
+    QStringList off;
+    for (const QString& f : m_wpFoldersOff) off << normDir(f);
+    QStringList out;
+    for (const QString& f : m_wpFolders)
+        if (!f.trimmed().isEmpty() && !off.contains(normDir(f))) out << f;
+    return out;
+}
+
+bool Backend::wallpaperFolderOn(int index) const {
+    if (index < 0 || index >= m_wpFolders.size()) return false;
+    return activeWallpaperFolders().contains(m_wpFolders[index]);
+}
+
+void Backend::setWallpaperFolderOn(int index, bool on) {
+    if (index < 0 || index >= m_wpFolders.size() || wallpaperFolderOn(index) == on) return;
+    const QString d = normDir(m_wpFolders[index]);
+    m_wpFoldersOff.erase(std::remove_if(m_wpFoldersOff.begin(), m_wpFoldersOff.end(),
+                                        [&](const QString& f) { return normDir(f) == d; }), m_wpFoldersOff.end());
+    if (!on) {
+        m_wpFoldersOff << m_wpFolders[index];
+        // kategorija iz isključenog foldera više nije izbor
+        const QString cat = normDir(m_wpCategory);
+        if (!m_wpCategory.isEmpty() && (cat == d || cat.startsWith(d + u'/'))) m_wpCategory.clear();
+        if (!m_wpPick.isEmpty() && normDir(m_wpPick).startsWith(d + u'/')) m_wpPick.clear();
+    }
+    m_dirty = true;
+    emit changed();
+}
+
+int Backend::imageCount(const QString& dir) const {
+    return static_cast<int>(wallpapers::imagesIn(normDir(dir), 5000).size());
+}
+
+QVariantList Backend::listDirectory(const QString& dir, bool images) const {
+    QVariantList out;
+    const QDir d(normDir(dir));
+    const auto filters = QDir::AllDirs | QDir::NoDotAndDotDot | (images ? QDir::Files : QDir::Filter(0));
+    for (const QFileInfo& fi : d.entryInfoList(filters, QDir::DirsFirst | QDir::Name | QDir::IgnoreCase)) {
+        if (fi.fileName().startsWith(u'.')) continue;
+        if (!fi.isDir() && !wallpapers::isImage(fi.filePath())) continue;
+        out << QVariantMap{{QStringLiteral("name"), fi.fileName()}, {QStringLiteral("path"), fi.absoluteFilePath()},
+                           {QStringLiteral("dir"), fi.isDir()}};
+    }
+    return out;
+}
+
+QVariantList Backend::places() const {
+    QVariantList out;
+    QStringList seen;
+    auto add = [&](const QString& label, const QString& path) {
+        if (path.isEmpty() || seen.contains(path) || !QFileInfo(path).isDir()) return;
+        seen << path;
+        out << QVariantMap{{QStringLiteral("label"), label}, {QStringLiteral("path"), path}};
+    };
+    add(tr("Home"), QDir::homePath());
+    add(tr("Pictures"), QStandardPaths::writableLocation(QStandardPaths::PicturesLocation));
+    add(tr("Desktop"), QStandardPaths::writableLocation(QStandardPaths::DesktopLocation));
+    add(tr("Downloads"), QStandardPaths::writableLocation(QStandardPaths::DownloadLocation));
+    add(tr("WaveWM wallpapers"), bundledWallpapers());
+    add(tr("Computer"), QStringLiteral("/"));
+    return out;
+}
+
+QString Backend::parentDirectory(const QString& dir) const {
+    const QString d = normDir(dir);
+    return d == u"/" ? d : QFileInfo(d).absolutePath();
+}
+
+bool Backend::isDirectory(const QString& path) const { return QFileInfo(normDir(path)).isDir(); }
+
 void Backend::removeWallpaperFolder(int index) {
     if (index < 0 || index >= m_wpFolders.size()) return;
+    if (!wallpaperFolderOn(index)) setWallpaperFolderOn(index, true);      // skini i iz folders_off
     const QString gone = QDir::cleanPath(wallpapers::expandHome(m_wpFolders.takeAt(index)));
     // izabrana kategorija iz tog foldera više ne postoji
     const QString cat = QDir::cleanPath(wallpapers::expandHome(m_wpCategory));
@@ -1256,10 +1343,11 @@ void Backend::removeWallpaperFolder(int index) {
 
 QVariantList Backend::wallpaperCategories() const {
     QVariantList out;
-    const auto cats = wallpapers::categories(m_wpFolders);
+    const QStringList active = activeWallpaperFolders();
+    const auto cats = wallpapers::categories(active);
     int total = 0;
     QStringList seen;
-    for (const auto& f : m_wpFolders) {
+    for (const auto& f : active) {
         const QString d = QDir::cleanPath(wallpapers::expandHome(f.trimmed()));
         if (!seen.contains(d)) { seen << d; total += static_cast<int>(wallpapers::imagesIn(d).size()); }
     }
@@ -1274,7 +1362,7 @@ QVariantList Backend::wallpaperCategories() const {
 QStringList Backend::wallpaperImages(const QString& category, int limit) const {
     if (!category.trimmed().isEmpty()) return wallpapers::imagesIn(category, limit);
     QStringList all;
-    for (const auto& f : m_wpFolders) all += wallpapers::imagesIn(f);
+    for (const auto& f : activeWallpaperFolders()) all += wallpapers::imagesIn(f);
     all.removeDuplicates();
     std::sort(all.begin(), all.end(), [](const QString& a, const QString& b) { return a.toLower() < b.toLower(); });
     if (limit > 0 && all.size() > limit) all = all.mid(0, limit);
@@ -1287,10 +1375,34 @@ QStringList Backend::currentWallpapers() const {
     return wallpapers::currentImages(state + QStringLiteral("/wavewm/wallpaper-state"));
 }
 
-bool Backend::nextWallpaper() {
+QString Backend::wavewmBin() {
     const QString own = QCoreApplication::applicationDirPath() + QStringLiteral("/wavewm");
-    const QString bin = QFileInfo(own).isExecutable() ? own : QStandardPaths::findExecutable(QStringLiteral("wavewm"));
+    return QFileInfo(own).isExecutable() ? own : QStandardPaths::findExecutable(QStringLiteral("wavewm"));
+}
+
+bool Backend::nextWallpaper() {
+    const QString bin = wavewmBin();
     return !bin.isEmpty() && QProcess::startDetached(bin, {QStringLiteral("--wallpaper"), QStringLiteral("next")});
+}
+
+void Backend::pickWallpaperImage(const QString& path) {
+    if (path.isEmpty()) return;
+    if (m_wpSource == u"folder") {
+        if (m_wpPick == path) return;
+        m_wpPick = path;
+        m_dirty = true;
+        emit changed();
+    } else {
+        setWallpaperPath(path);
+    }
+}
+
+QStringList Backend::wallpaperGallery(int limit) const {
+    QStringList all = wallpaperImages(QString(), 0);
+    if (const QString b = bundledWallpapers(); !b.isEmpty()) all += wallpapers::imagesIn(b);
+    all.removeDuplicates();
+    if (limit > 0 && all.size() > limit) all = all.mid(0, limit);
+    return all;
 }
 
 void Backend::useWallpaperImage(const QString& path) {

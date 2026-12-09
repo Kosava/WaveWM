@@ -27,6 +27,7 @@ atom_manager! {
         _WAVEWM_WEATHER,
         _WAVEWM_OSD,
         _WAVEWM_WALLPAPER,
+        _WAVEWM_WALLPAPER_SET,
         _WAVEWM_SAVER_NOW,
         _NET_WM_USER_TIME,
         _NET_WM_USER_TIME_WINDOW,

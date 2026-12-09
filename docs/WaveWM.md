@@ -176,7 +176,13 @@ Objavljuje se `_NET_SUPPORTED` sa: `CLIENT_LIST`, `CLIENT_LIST_STACKING`, `NUMBE
   `themes.toml` čita i WavePanel, pa i panel dobija nove teme.
 - Slojevi tema (kasniji nadjačava raniji po imenu): `/usr/share/wavewm/themes.toml` → `~/.config/linuxpanel/themes.toml` → `~/.config/wavewm/themes.toml`.
 - Font naslova i veličina mogu se nadjačati iz postavki.
-- Kursor: Xcursor tema i veličina; WM ih koristi odmah, programi koji već rade tek nakon restarta. Tema se upisuje i u `~/.icons/default/index.theme` (i `~/.local/share/icons/default`), u X resurse i u okruženje D-Bus/systemd aktivacije, pa je imaju i programi koje ne pokreće WM (npr. panel iz drugog autostarta). Tuđi `default/index.theme` (lxappearance) se ne dira.
+- Kursor: Xcursor tema i veličina; WM ih koristi odmah. GTK programi i Qt programi (Qt ≥ 6.5, npr. WavePanel) koji
+  već rade prelaze na novu temu preko XSETTINGS (`Gtk/CursorThemeName`); ostali tek posle ponovnog pokretanja.
+  **Posle restarta ili pada WM-a** XSETTINGS i dalje stiže do njih: Qt prozor sa podešavanjima nađe samo jednom, pri
+  svom pokretanju, pa taj prozor preživljava restart WM-a (pravi se na posebnoj vezi sa `RetainPermanent`, ID se
+  pamti u `_WAVEWM_XSETTINGS_WINDOW` na rootu, novi WM nastavlja sa njim i sa istim serijskim brojem). Ranije je
+  posle restarta WM-a panel ostajao na staroj temi kursora (dugmad i strelica nad panelom), dok je ostatak ekrana
+  imao novu. Tema se upisuje i u `~/.icons/default/index.theme` (i `~/.local/share/icons/default`), u X resurse i u okruženje D-Bus/systemd aktivacije, pa je imaju i programi koje ne pokreće WM (npr. panel iz drugog autostarta). Tuđi `default/index.theme` (lxappearance) se ne dira.
 - Svetle teme (Nordic Light i još 9) imaju beli `fg_bright` za titlebar; za tekst runnera i Alt+Tab-a se tada uzima `fg`, pa se slova vide (test proverava kontrast svih tema, i naslova na oba kraja gradijenta naslovne trake).
 - Okrugla dugmad neaktivnog prozora se pretapaju ka boji naslovne trake (ranije su tamnela, što je na svetlim temama izgledalo teško).
 - Pozadina: postavlja je sam WM, bez feh-a (v. 1.7a).
@@ -208,10 +214,34 @@ Objavljuje se `_NET_SUPPORTED` sa: `CLIENT_LIST`, `CLIENT_LIST_STACKING`, `NUMBE
   reload-a RSS je rastao 53 → 266 MB. Sada ~20 MB i ne raste (v. `tests/memory_smoke.sh`).
 - **Redosled pri prijavi:** WM pokreće `wavewm-desktop` tek kad je pozadina postavljena (`wallpaper::wait_applied`,
   najviše 2 s), pa radna površina ne krene pre pozadine (v. 1.9, „bez treptaja“).
-- **Postavke → Pozadina:** „Jedna slika“ / „Iz foldera“, lista foldera (Dodaj folder…, Ukloni), kategorija sa
-  brojem slika, redosled, „Menjaj sliku“ (5 min … jednom dnevno), „Različita slika na svakom monitoru“, prikaz,
-  boja ispod, „Sledeća slika“, i sličice izabrane kategorije (trenutne su uokvirene; dvoklik = koristi samo tu sliku).
+- **Postavke → Pozadina** (preuređeno, BUG-015): cela stranica se pomera točkićem, pa radi i u malom prozoru.
+  - Gore je **pregled na umanjenom monitoru**: izabrana slika sa načinom prikaza i bojom ispod, kao što će je WM
+    nacrtati; ispod piše ime slike i „Sada na ekranu“ ili „Izabrano — Primeni je stavlja na ekran“.
+  - Pored pregleda: izvor (dugme sa dva dela „Jedna slika“ / „Iz foldera“), prikaz, boja ispod (7 gotovih boja ili
+    `#rrggbb`), **Folderi**, a za foldere redosled, „Menjaj sliku“, „Različita slika na svakom monitoru“ i „Sledeća slika“.
+  - **Folderi** su jedan red sa padajućim menijem („4 foldera“ / „uključeno 3 od 4 foldera“). U meniju je svaki folder
+    sa kvadratićem za uključi/isključi, imenom, putanjom i brojem slika, i ✕ za uklanjanje sa liste (fajlovi se ne
+    diraju); dole „+ Dodaj folder…“ i „Dodaj WaveWM pozadine“. Isključen folder ostaje na listi, ali se slike i
+    kategorije iz njega ne koriste (`[wallpaper] folders_off`).
+  - **Birač foldera i slike** je deo postavki, u bojama teme (ranije Qt-ov dijalog koji je bez platformske teme dobijao
+    plavu boju akcenta preko cele površine): mesta levo (lični folder, Slike, Radna površina, Preuzimanja, WaveWM
+    pozadine, Računar), putanja na vrhu (klik na deo = idi tamo, ↑ ili Backspace = folder iznad), folderi i — za
+    sliku — sličice; dole ime izabranog i, za folder, koliko slika ima (sa podfolderima). Klik bira, dvoklik otvara
+    folder ili uzima sliku, Enter potvrđuje, Esc odustaje. Isti birač koriste i folder ikonica i folder snimaka.
+  - **Galerija** (sličice popunjavaju širinu): u režimu „Iz foldera“ slike izabrane kategorije (izbor kategorije je
+    iznad galerije), a u režimu „Jedna slika“ slike iz svih foldera i pozadine koje dolaze uz WaveWM. Oznaka
+    „Na ekranu“ je na slikama koje WM sada prikazuje, kvačica na izabranoj.
+  - **Klik na sličicu:** „Jedna slika“ → ta slika postaje pozadina; „Iz foldera“ → slajd-šou kreće od nje (ostaje
+    redosled, interval i slike drugih monitora). Važi posle „Primeni“: postavke tada pokrenu
+    `wavewm --wallpaper set SLIKA`. Dvoklik: samo ova slika (prelazi na „Jedna slika“).
+  - Ranije: klik nije radio ništa (samo dvoklik), pa „Primeni“ posle klika nije menjao pozadinu; stranica se nije
+    pomerala, pa su u malom prozoru sličice nestajale; „Redosled“ i „Prikaz“ su posle otvaranja uvek pokazivali prvu
+    stavku (npr. „Nasumično“ iako je u podešavanjima `sequential`).
   WebP sličice u postavkama traže `qt6-imageformats` (WM ih čita i bez toga).
+- `folders_off = [...]`: folderi iz `folders` koji su isključeni (postavke ih tako pamte); svi isključeni = WM ne dira
+  pozadinu, a `--check-config` upozorava.
+- `wavewm --wallpaper set SLIKA`: izvor „folder“ — slika ide na prvi monitor (ostali zadržavaju svoje), slajd-šou
+  nastavlja od nje; slika mora biti u izabranim folderima/kategoriji, inače izlaz 1.
 
 ### 1.8 Aplikacija za postavke (`wavewm-settings`, Qt6/QML)
 
@@ -709,6 +739,7 @@ path = "/home/alen/slike/pozadina.jpg"   # izvor "image"
 mode = "fill"
 source = "folder"                        # ili "image"
 folders = ["/home/alen/Slike/Pozadine"]  # podfolderi su kategorije
+folders_off = []                         # folderi sa liste koji su isključeni
 category = ""                            # npr. "/home/alen/Slike/Pozadine/Priroda"; prazno = sve
 order = "random"                         # ili "sequential"
 interval = 30                            # minuta; 0 = ne menja se sama
@@ -743,7 +774,7 @@ folder = ""          # prazno = ~/Desktop
 
 | Sloj | Broj | Šta pokriva |
 |---|---|---|
-| Rust (`cargo test --release --workspace`) | 208 | PID fajl snimanja (veza na tuđi fajl, vlasnik), čekanje pozadine pre radne površine; prevodi (Plural-Forms za 2/3/4 oblika i neispravna pravila, oznake jezika, svi katalozi iz LINGUAS, msgctxt), geometrija, hit-test, teme, config, pozadina (načini, crtanje po monitoru, kategorije, izbor redom/nasumično, EXIF, JPEG/PNG/WebP/BMP), komande za xinput/setxkbmap, monitori, dijalozi; zaključavanje (PAM pomoćne, blur, datum, raspored kartice); obaveštenja (markup, hintovi, slike, trajanje, slaganje, kartica); vreme (Open-Meteo JSON, geokodiranje, WavePanel u bilo kom formatu, upiti runnera); kontrast teksta u svim temama (i naslova na gradijentu naslovne trake); bleđenje okruglih dugmadi neaktivnog prozora; `~/.icons/default`; OSD (komande, izlaz `pactl`/`wpctl`/`brightnessctl`, crtanje); zaštita od krađe fokusa i X vremena; ograničenje loga; podrazumevani programi (mimeapps.list, `.desktop` ID-evi, stari `config.toml`); pokretanje polkit agenta i preskakanje drugih |
+| Rust (`cargo test --release --workspace`) | 210 | PID fajl snimanja (veza na tuđi fajl, vlasnik), čekanje pozadine pre radne površine; prevodi (Plural-Forms za 2/3/4 oblika i neispravna pravila, oznake jezika, svi katalozi iz LINGUAS, msgctxt), geometrija, hit-test, teme, config, pozadina (načini, crtanje po monitoru, kategorije, izbor redom/nasumično, EXIF, JPEG/PNG/WebP/BMP), komande za xinput/setxkbmap, monitori, dijalozi; zaključavanje (PAM pomoćne, blur, datum, raspored kartice); obaveštenja (markup, hintovi, slike, trajanje, slaganje, kartica); vreme (Open-Meteo JSON, geokodiranje, WavePanel u bilo kom formatu, upiti runnera); kontrast teksta u svim temama (i naslova na gradijentu naslovne trake); bleđenje okruglih dugmadi neaktivnog prozora; `~/.icons/default`; OSD (komande, izlaz `pactl`/`wpctl`/`brightnessctl`, crtanje); zaštita od krađe fokusa i X vremena; ograničenje loga; podrazumevani programi (mimeapps.list, `.desktop` ID-evi, stari `config.toml`); pokretanje polkit agenta i preskakanje drugih |
 | Qt settings (`settings_tests`) | 54 | TOML nizovi i nizovi tabela, pravila, autostart, tastatura, ikonice, `.desktop` parser, meni (izmena na mestu, stilovi), obaveštenja, vreme i widgeti, OSD/fokus/ARGB opcije, „Primeni“ čuva komentare i nepoznate ključeve, podrazumevani programi (kandidati, tipovi, upis u mimeapps.list i xdg-terminals.list); folderi pozadina (slike, kategorije, upis `[wallpaper]`, trenutne slike); widgeti sistem/Pomodoro/odbrojavanje (granice, upis, provera datuma); redosled widgeta (▲▼, ivice, upis `order` uz očuvane komentare); beleška i zadaci (boja, „prikaži završene“); raspored widgeta (kolona/slobodno, broj pomerenih, „Poređaj ponovo“); svetski sat (zone, duplikati, najviše 8), smene (model rada, „danas je ovaj dan“, slaganje i brisanje dana uz isti današnji dan, radno vreme, kalendar od ponedeljka, izmene dana, brisanje starih izmena), vrste čaja, izvor citata |
 | Qt desktop (`desktop_tests`) | 44 | prevodi (spisak iz `:/i18n/LINGUAS`, Plural-Forms, svi katalozi), oznake smena po jeziku (engleski, nemački, ćirilica, jedinstvene u svakom jeziku), mreža, slobodni mod, pamćenje položaja, praćenje fajla, izbor, preimenovanje, svojstva, nepoverljivi pokretači, generator menija (kategorije, @kategorije/@programi), widgeti bez ikonica, boje teme, zaobljena maska, keš vremena uživo; polkit: redosled korisnika, poruke PAM-a, ko traži (`/proc/PID/cmdline`), boje teme; pozadina sa roota (ZPixmap LSB/MSB, isecanje po ekranu, `image://rootbg`); `/proc/stat`, `/proc/meminfo`, temperatura iz lažnog `/sys` (prioritet čipova), Pomodoro ciklus sa lažnim satom (pauza sama, duga pauza, preživi restart), formati datuma odbrojavanja, redosled widgeta iz `order` (nepoznati, duplikati, nedostajući); slobodan raspored (upis, čitanje posle restarta, nepoznat widget, „Poređaj ponovo“); beleška (odloženi upis, upis pri gašenju, spoljna izmena fajla, neupisano ima prednost), To-Do (dodaj, završi, pomeri, izmeni, prazno = ukloni, očisti, druga instanca prati fajl, pokvaren JSON); svetski sat (Tokio, Njujork, UTC+5:45, noć, nepoznata zona), smene (ukrug i unazad, formati; 12-24-12-48 sa stvarnim datumima, modeli, radno vreme, izmene dana), čaj (lažni sat, restart, jedno obaveštenje, otkaži), citat (ceo dan isti, „sledeći“, autor, svoj fajl) |
 | `tests/ewmh_smoke.py` (Xvfb) | 12 provera | dijalozi, ABOVE, attention, MOVERESIZE |
@@ -758,7 +789,7 @@ folder = ""          # prazno = ~/Desktop
 | `tests/lock_smoke.sh` (Xvfb, root) | 17 provera | pogrešna/tačna/prazna lozinka, Esc/Backspace, jedna instanca, ostaje na vrhu, Win+D ne radi dok je zaključano, bez tastature izlaz 1 bez prozora, poruka PAM-a, Win+L |
 | `tests/notify_smoke.sh` (Xvfb + D-Bus) | 31 provera | WM ga pokreće, druga instanca izlazi, metode, dole desno 8 px iznad panela (dock sa strutom), slaganje, `replaces_id`, Close (razlog 3), isticanje (1), × (2), akcije, pauza mišem, red, trajanje iz postavki, kritična, DND, položaj |
 | `tests/xi2_smoke.sh` (Xvfb + PyGObject/GTK3) | 4 provere | GTK3 program sa XInput2 (kao Firefox): klik, točkić i prevlačenje u aktivnom prozoru ne daju Leave/Enter; selekcija se crta dok se prevlači; skrol |
-| `tests/wallpaper_smoke.sh` (Xorg dummy, 2 monitora; ili Xvfb) | 23 provere | jedna slika (`_XROOTPMAP_ID` = `ESETROOT_PMAP_ID`, boja), `max` sa bojom ispod, stari pixmap oslobođen, folder + kategorija redom, `--wallpaper next/current/list`, reload ne menja sliku, različita slika po monitoru i `next`, iskopčan monitor (ista slika ostaje), slajd-šou nasumično i gašenje starog, pokvarena slika, prazan folder, bez pozadine WM ne dira root |
+| `tests/wallpaper_smoke.sh` (Xorg dummy, 2 monitora; ili Xvfb) | 28 provera | `folders_off` (isključen folder se ne koristi), `--wallpaper set` (izabrana slika odmah, slajd-šou nastavlja od nje, slika van kategorije i nepostojeća se odbijaju), jedna slika (`_XROOTPMAP_ID` = `ESETROOT_PMAP_ID`, boja), `max` sa bojom ispod, stari pixmap oslobođen, folder + kategorija redom, `--wallpaper next/current/list`, reload ne menja sliku, različita slika po monitoru i `next`, iskopčan monitor (ista slika ostaje), slajd-šou nasumično i gašenje starog, pokvarena slika, prazan folder, bez pozadine WM ne dira root |
 | `tests/screen_smoke.sh` (Xvfb + D-Bus, „minut“ = 1 s) | 20 provera | X tajmer gašenja i isključivanje, čuvar ekrana (pokreće se, gasi na pokret, ponovo), zaključavanje jednom po periodu, prozor preko celog ekrana sprečava (i resetuje brojač) a isključeno ne, D-Bus `Inhibit`/`UnInhibit` (obe putanje, program koji padne), „Probaj“, Win+L + gašenje ekrana, `--screen status` |
 | `tests/audit_smoke.sh` (Xvfb) | 42 provere | preporuke iz audita: krađa fokusa (`_NET_WM_USER_TIME`, dijalozi), vreme u `WM_TAKE_FOCUS`, `ReparentNotify`, dijalog dijaloga i sticky ABOVE, 32-bitni okvir providnog prozora; položaj koji traži program (naslov ne ide iznad ekrana ni ispod panela, prozor ne ide van ekrana); prozor „bio maksimizovan“ i prevelik prozor iznad panela, odgovor na odbijen zahtev, `_NET_REQUEST_FRAME_EXTENTS`, klik fokusira neaktivan prozor; početni položaj koji traži program (USPosition NorthWest/Static, PPosition, (0, 0), van ekrana, bez zastavica) i restart WM-a (prozori ostaju na mestu) |
 | `tests/polkit_smoke.sh` (Xvfb + **pravi polkitd i pkexec**, root) | 20 provera | kao root odbija, prijava, drugi agent odbijen, pkexec → prozor, pogrešna lozinka (pkexec čeka), tačna (komanda radi kao root), Esc (kod 126, ništa se ne izvrši), polkitd otkaže kad program nestane, dva zahteva redom, lozinka nije u izlazu |
@@ -769,6 +800,7 @@ folder = ""          # prazno = ~/Desktop
 | `tests/memory_smoke.sh` (Xvfb + D-Bus) | 4 provere | 10 krugova (30 prozora sa ikonom, Alt+Tab, runner, sledeća pozadina, SIGHUP, obaveštenje): RSS WM-a raste < 4 MB, isti broj fajlova i X resursa (bez ispravki: +40 MB i +10 kursora po krugu) |
 | `tests/desktop_socket_smoke.sh` (Xvfb) | 5 provera | socket radne površine u `$XDG_RUNTIME_DIR`, ništa novo u /tmp, `--rename`/`--properties` stižu, 100 KB smeća ne obara proces |
 | `tests/packaging_check.sh` | ~40 provera | tri PKGBUILD-a: iste zavisnosti i koraci, `pkgver` = Cargo.toml, `.SRCINFO` osvežen, svi instalirani fajlovi postoje, svaka biblioteka iz `readelf` (NEEDED) dolazi iz paketa u `depends`, dlopen biblioteke (pam, libxcursor, libxi, libxkbcommon-x11, qt6-svg) |
+| `tests/cursor_theme_smoke.sh` (Xvfb + PySide6/PyQt6, Qt ≥ 6.5) | 5 provera | lažni panel (Qt Quick, iz autostarta): kursor „ruka“, strelica i bez kursora; promena teme (crvena test-tema) stiže odmah, posle restarta WM-a i posle `kill -9`; isti XSETTINGS prozor posle oba restarta |
 | `tests/cli_smoke.sh` | 28 provera | `--version` (jedan izvor), `--help`, `--check-config` (greške, upozorenja, ništa se ne piše), `--launch` (mimeapps.list, `[apps]`, xdg-terminals.list, rezervni programi) |
 
 Testovi su proveravani mutacijom (namerno pokvarim kod i gledam da test padne).
