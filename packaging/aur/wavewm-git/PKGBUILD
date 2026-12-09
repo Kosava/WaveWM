@@ -25,12 +25,12 @@ depends=(
     'xdg-utils'                                     # xdg-open: opening files from the desktop
     'procps-ng'                                     # pgrep/pkill: the WM starts and stops wavewm-desktop
     'hicolor-icon-theme'                            # wavewm.svg application icon
+    'wavepanel-qt'                                  # the panel (taskbar, tray, menu), started from the default autostart
 )
 optdepends=(
     'xorg-server: the X server for the session'
     'xorg-xinit: startx (without a display manager)'
     'xorg-server-xephyr: try WaveWM in a window without logging out'
-    'wavepanel-qt: panel (taskbar, tray, menu)'
     'picom: transparency and shadows'
     'xss-lock: lock on screen blank and suspend (xss-lock -- wavewm-lock)'
     'ffmpeg: screen recording (Ctrl+Print, wavewm --record)'

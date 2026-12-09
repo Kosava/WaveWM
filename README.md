@@ -85,8 +85,9 @@ Add `--nocheck` to skip the tests.
 
 From the AUR (once published): `wavewm` builds the latest release, `wavewm-git` the latest `main`
 (`yay -S wavewm` or `paru -S wavewm`). The AUR files live in [`packaging/aur/`](packaging/aur/).
+The panel, `wavepanel-qt` (also from the AUR), is installed with it and starts from the default autostart.
 
-Useful optional packages (see `PKGBUILD` for the full list): `wavepanel-qt` (panel), `picom`
+Useful optional packages (see `PKGBUILD` for the full list): `picom`
 (transparency and shadows), `xss-lock`, `ffmpeg` (screen recording), `qt6ct`/`kvantum`,
 `papirus-icon-theme`, `inter-font`.
 

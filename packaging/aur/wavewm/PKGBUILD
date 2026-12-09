@@ -24,12 +24,12 @@ depends=(
     'xdg-utils'                                     # xdg-open: opening files from the desktop
     'procps-ng'                                     # pgrep/pkill: the WM starts and stops wavewm-desktop
     'hicolor-icon-theme'                            # wavewm.svg application icon
+    'wavepanel-qt'                                  # the panel (taskbar, tray, menu), started from the default autostart
 )
 optdepends=(
     'xorg-server: the X server for the session'
     'xorg-xinit: startx (without a display manager)'
     'xorg-server-xephyr: try WaveWM in a window without logging out'
-    'wavepanel-qt: panel (taskbar, tray, menu)'
     'picom: transparency and shadows'
     'xss-lock: lock on screen blank and suspend (xss-lock -- wavewm-lock)'
     'ffmpeg: screen recording (Ctrl+Print, wavewm --record)'
@@ -51,8 +51,8 @@ backup=('etc/pam.d/wavewm-lock')
 install=wavewm.install
 options=('!lto')
 source=("$pkgname-$pkgver.tar.gz::$url/archive/refs/tags/v$pkgver.tar.gz")
-# After the v$pkgver tag is pushed: `updpkgsums && makepkg --printsrcinfo > .SRCINFO`
-sha256sums=('SKIP')
+# For a new tag: `updpkgsums && makepkg --printsrcinfo > .SRCINFO`
+sha256sums=('70da491472ece8478286599ed8704278500ca4d3b5e551a5836fdc9f642fc6ef')
 # GitHub names the folder after the repository (WaveWM-0.3.0 or wavewm-0.3.0)
 _cd() { cd "$srcdir"/[Ww]ave[Ww][Mm]-"$pkgver"; }
 
